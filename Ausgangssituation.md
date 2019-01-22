@@ -8,6 +8,7 @@ Zu Beginn des Projekts standen folgende Artefakte für die weitere Entwicklung z
 * Spring Boot API Gateway (Zuul)
 * HoPS REST API
 * Jenkins Server
+* Confluence Dokumentation
 
 ***
 
