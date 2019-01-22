@@ -1,5 +1,5 @@
+# Vorhandene Artefakte
 Zu Beginn des Projekts standen folgende Artefakte für die weitere Entwicklung zur Verfügung:
-
 * Angular Web Application
 * Spring Boot Microservice für Projekte
 * Spring Boot Microservice für Module
@@ -11,8 +11,8 @@ Zu Beginn des Projekts standen folgende Artefakte für die weitere Entwicklung z
 
 ***
 
+# Nutzersicht
 Aus Nutzersicht stellte sich die Projektbörse folgendermaßen dar:
-
 * Einstiegspunkt stellte die Übersichtsseite der Projekte dar.
 
 ![Projektübersicht](https://github.com/Archi-Lab/ptb-documentation/blob/master/ausgangspunkt/ptb-projects.png)
@@ -37,7 +37,7 @@ Aus Nutzersicht stellte sich die Projektbörse folgendermaßen dar:
 
 ***
 
-* Es gab eine Übersichtsseite von Modulen.
+* Es gab eine Übersichtsseite für Module.
 
 ![Modulübersicht](https://github.com/Archi-Lab/ptb-documentation/blob/master/ausgangspunkt/ptb-modules.png)
 
@@ -68,7 +68,6 @@ Aus Nutzersicht stellte sich die Projektbörse folgendermaßen dar:
 ***
 
 # Probleme
-
 * 
 *
 * 
