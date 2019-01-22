@@ -64,3 +64,18 @@ Aus Nutzersicht stellte sich die Projektbörse folgendermaßen dar:
 * Man konnte Nutzer nach Rollen filtern.
 
 ![Nutzerfilterung](https://github.com/Archi-Lab/ptb-documentation/blob/master/ausgangspunkt/ptb-users-filter.png)
+
+***
+
+# Probleme
+
+* 
+*
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
