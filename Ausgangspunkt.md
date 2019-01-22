@@ -1,9 +1,48 @@
+Zu Beginn des Projekts standen folgende Artefakte für die weitere Entwicklung zur Verfügung:
+
+* Angular Web Application
+* Spring Boot Microservice für Projekte
+* Spring Boot Microservice für Module
+* Spring Boot Microservice für User
+* Spring Boot Service Discovery (Eureka)
+* Spring Boot API Gateway (Zuul)
+* HoPS REST API
+* Jenkins Server
+
+Aus Nutzersicht stellte sich die Projektbörse folgendermaßen dar:
+
+* Einstiegspunkt stellte die Übersichtsseite der Projekte dar.
+
 ![Projektübersicht](https://github.com/Archi-Lab/ptb-documentation/blob/master/ausgangspunkt/ptb-projects.png)
+
+* Hier konnte man einzelne Projekte ausklappen um deren Beschreibung zu lesen.
+
 ![Projektübersicht - ausgeklappt](https://github.com/Archi-Lab/ptb-documentation/blob/master/ausgangspunkt/ptb-projects-expanded.png)
+
+* Man konnte eine Detailansicht einzelner Projekte öffnen.
+
 ![Projektdetails](https://github.com/Archi-Lab/ptb-documentation/blob/master/ausgangspunkt/ptb-projects-details.png)
+
+* Man konnte neue Projekte erstellen.
+
 ![Projekterstellung](https://github.com/Archi-Lab/ptb-documentation/blob/master/ausgangspunkt/ptb-projects-create.png)
+
+* Es gab eine Übersichtsseite von Modulen.
+
 ![Modulübersicht](https://github.com/Archi-Lab/ptb-documentation/blob/master/ausgangspunkt/ptb-modules.png)
+
+* Es existierte eine triviale Filtermöglichkeit der Module nach Studiengang.
+
 ![Modulfilterung](https://github.com/Archi-Lab/ptb-documentation/blob/master/ausgangspunkt/ptb-modules-filter.png)
+
+* Man konnte eine Detailansicht einzelner Module öffnen.
+
 ![Moduldetails](https://github.com/Archi-Lab/ptb-documentation/blob/master/ausgangspunkt/ptb-modules-detail.png)
+
+* Man konnte eine Übersicht über eine statische Menge von Nutzern einsehen.
+
 ![Nutzerübersicht](https://github.com/Archi-Lab/ptb-documentation/blob/master/ausgangspunkt/ptb-users.png)
+
+* Man konnte Nutzer nach Rollen filtern.
+
 ![Nutzerfilterung](https://github.com/Archi-Lab/ptb-documentation/blob/master/ausgangspunkt/ptb-users-filter.png)
