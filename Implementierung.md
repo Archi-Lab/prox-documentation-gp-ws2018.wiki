@@ -1,0 +1,1 @@
+In diesem Abschnitt wird die Implementierung der einzelnen Komponenten des „PTB“-Projekts beschrieben.
