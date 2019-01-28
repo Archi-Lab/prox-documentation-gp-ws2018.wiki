@@ -65,9 +65,9 @@ Dies hat für uns in Bezug auf DDD zwei Probleme zur Folge:
 2. Da der "final" Modifier für persistierbare Instanz-Variablen nicht erlaubt ist, muss die laut DDD geforderte Immutability bspw. für IDs oder Value Objects anderweitig gewährleistet werden. Dies haben wir unter anderem dadurch gelöst, dass wir auf Setter prinzipiell verzichten und diese nur dann implementieren, wenn sie aus Domänensicht benötigt werden.
 
 Ein weiteres Problem, was bei der Implementierung von Entities aufgekommen ist, liegt in der Implementierung der [Java Collections](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html):
-* Gibt man die Referenz einer Collection bspw. über einen Getter nach außen, so ist es möglich, die Collection zu verändern, indem man darauf Methoden ausführt (add, remove, clear, ...). Um dies zu verhindern, haben wir uns entschieden, für Collections einen Getter zu implementieren, der eine unveränderbare Sicht auf die eigentliche Collection zurückliefert (siehe [Collections](https://docs.oracle.com/javase/8/docs/api/?java/util/Collections.html) und Business-Methoden für die Operationen zu schreiben, die aus Domänensicht gewünscht sind.
+* Gibt man die Referenz einer Collection bspw. über einen Getter nach außen, so ist es möglich, die Collection zu verändern, indem man darauf Methoden ausführt (add, remove, clear, ...). Um dies zu verhindern, haben wir uns entschieden, für Collections einen Getter zu implementieren, der eine unveränderbare Sicht auf die eigentliche Collection zurückliefert (siehe [Collections](https://docs.oracle.com/javase/8/docs/api/?java/util/Collections.html)) und Business-Methoden für die Operationen zu schreiben, die aus Domänensicht gewünscht sind.
 
-Um unnötigen Boilerplate-Code zu vermeiden wurden Lombok Annotationen verwendet um bspw. Standard-Getter, To-String-Methoden, etc. zu generieren. Dies ist ein generisches Beispiel, wie die Implementierung einer Entity nach unserer Empfehlung aussehen sollte:
+Um unnötigen Boilerplate-Code zu vermeiden wurden Lombok Annotationen verwendet um bspw. Standard-Getter, To-String-Methoden, etc. zu generieren. Hier ist ein generisches Beispiel, wie die Implementierung einer Entity nach unserer Empfehlung aussehen sollte:
 
 ```java
 @Entity
@@ -99,6 +99,31 @@ public class SomeEntity {
 
   public removeSomeOtherValueObject(SomeOtherValueObject someOtherValueObject) {
     this.someOtherValueObjects.remove(someOtherValueObject);
+  }
+}
+```
+
+## Value Objects
+
+Value Objects sind Objekte der Domäne, die lediglich der Beschreibung von Entities dienen. Sie haben keine eigene Identität und sind allein über ihre Attribute bestimmt. Da es laut Eric Evans theoretisch möglich wäre, dass sich zwei unterschiedliche Entities dasselbe Value Object teilen (z. B. zwei Personen mit der selben Adresse), müssen Value Objects zwingend immutable sein, da eine Änderung des Value Objects sonst Einfluss auf alle referenzierenden Entities hätte (z. B. Adressänderung einer der beiden Personen).
+
+Das Äquivalent zu Value Objects innerhalb der JPA-Spezifikation lautet Embeddable. Für Embeddables gelten die selben Kriterien wie für Entities, mit dem Unterschied, dass die Entity-Annotation durch die Embeddable-Annotation ersetzt wird.
+
+Da Value Objects rein über die Werte ihrer Attribute bestimmt sind, ist es erforderlich, die Equals- und Hashcode-Methoden zu überschreiben, da die standardmäßig von jedem Java-Objekt geerbten Implementierungen auf der Objekt-Identität beruhen. Die [Data-Annotation](https://projectlombok.org/features/Data) von Lombok generiert unter anderem diese beiden Methoden auf Basis der Attribute einer Klasse. Dies entspricht genau dem gewünschten Verhalten. Da diese Annotation jedoch standarmäßig auch Setter generiert und Value Objects zwingend immutable sein müssen, wird dies zusätzlich über die [Setter-Annotation](https://projectlombok.org/features/GetterSetter) mit "AccessLevel.NONE" verhindert.
+
+Hier ist ein generisches Beispiel, wie die Implementierung eines Value Objects nach unserer Empfehlung aussehen sollte:
+
+```java
+@Embeddable
+@Data
+@Setter(AccessLevel.NONE)
+@NoArgsConstructor(access = AccessLevel.PROTECTED)
+public class SomeValueObject {
+
+  private String value;
+
+  public SomeValueObject(String value) {
+    this.value = value;
   }
 }
 ```
