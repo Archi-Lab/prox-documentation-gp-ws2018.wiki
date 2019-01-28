@@ -2,11 +2,14 @@ Dieses Wiki dient als Dokumentation des Guided Projects "Weiterentwicklung der P
 
 # Table of Contents
 1. [[Ausgangssituation]]
-2. [Konzept](#konzept)
-3. [Implementierung]
+2. [[Konzept]]
+3. [[Implementierung]]
 4. [Infrastruktur]
 5. [[Teamprozess]]
-6. [Entscheidungsprotokoll]
+6. [[Entscheidungsprotokoll]]
+7. [[Bewertung und Reflexion]]
+8. [[Offene Fragen und Ausblick]]
+9. [[Glossar]]
 
 
 ## Example
