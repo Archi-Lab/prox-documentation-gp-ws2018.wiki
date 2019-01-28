@@ -8,4 +8,4 @@ Zu Beginn des Projektes hatten wir ein initiales Treffen (28.09.2018) mit intere
 
 # Erste Version des Product Backlogs
 
-Unter Anbetracht der im Rahmen des Initialtreffens generierten Anforderungen und den im Ausgangsprojekt identifizierten Problemen wurden beim ersten Sprint Planning (05.11.2018) vom gesamten Team (Developer, Product Owner und Scrum Master) erste Product Backlog Items generiert, auf deren Basis wir mit der Planung begonnen haben.
+Unter Anbetracht der im Rahmen des Initialtreffens generierten Anforderungen und den im Ausgangsprojekt identifizierten Problemen wurden beim ersten Sprint Planning (05.11.2018) vom gesamten Team (Development Team, Product Owner und Scrum Master) erste Product Backlog Items generiert, auf deren Basis wir mit der Planung begonnen haben.
