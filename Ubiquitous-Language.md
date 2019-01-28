@@ -3,7 +3,7 @@ Damit Entwicklerng und Anwendern sich gegenseitig verstehen, ist es erforderlich
 Definitionen:
 ------------
 
-- _Akademischer Grad_ (engl. Academic Degree):
+- **Akademischer Grad** (engl. _Academic Degree_):
 Lorem Ipsum
 
 
