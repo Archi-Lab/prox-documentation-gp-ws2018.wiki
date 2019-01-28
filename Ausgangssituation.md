@@ -69,13 +69,7 @@ Aus Nutzersicht stellte sich die Projektbörse folgendermaßen dar:
 ***
 
 # Probleme
-* 
-*
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Projekte können zwar angelegt werden, bestehen aber bis jetzt nur aus einem Titel, einer Beschreibung und einem Status. Sie können nicht mit Modulen oder sonstigen relevanten Informationen (Professoren, Studiengänge, etc.) aus dem HoPS verknüpft werden.
+* Module werden zwar aus dem HoPS via REST geladen, jedoch spiegelt die Implementierung sehr stark das zugrunde liegende Datenbankschema des HoPS wieder. Es existieren Module, Studiengänge und eine Zwischentabelle für die m-zu-n-Beziehung inkl. beschreibendem Attribut der Beziehung)
+* Nutzer inkl. Rollen werden nur in Form von Testdaten statisch angelegt und können in der Webapplikation angezeigt werden. Es wird keinerlei nützliche Funktionalität angeboten, die man von einem Nutzer-/Rollensystem erwarten würde.
+* Es wurde sehr viel Infrastruktur- und Utility-Code geschrieben, der sich mithilfe von Spring Boot oder anderen Spring-Projekten deutlich weniger komplex, wartbarer und einheitlicher hätte implementieren lassen.
