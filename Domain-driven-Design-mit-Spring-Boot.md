@@ -64,8 +64,10 @@ Dies hat für uns in Bezug auf DDD zwei Probleme zur Folge:
 1. Da zwangsläufig ein No-Arg-Konstruktor vorhanden sein muss, wäre es möglich über diesen Entities zu erzeugen, die aus Sicht der Domäne einen invaliden (uninitialisierten) Zustand erzeugen. Daher haben wir uns für "protected" Konstruktoren entschieden, die niemals im Code verwendet werden dürfen, da dies der höchsten erlaubten Kapselung entspricht. JPA-Provider verwenden [Reflection](https://docs.oracle.com/javase/tutorial/reflect/index.html), um über den No-Arg-Konstruktor Entities zu erzeugen und im Anschluss Attribute zu setzen.
 2. Da der "final" Modifier für persistierbare Instanz-Variablen nicht erlaubt ist, muss die laut DDD geforderte Immutability bspw. für IDs oder Value Objects anderweitig gewährleistet werden. Dies haben wir unter anderem dadurch gelöst, dass wir auf Setter prinzipiell verzichten und diese nur dann implementieren, wenn sie aus Domänensicht benötigt werden.
 
-Ein weiteres Problem, was bei der Implementierung von Entities aufgekommen ist, liegt in der Implementierung der Java [Collections](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html):
-* Gibt man die Referenz einer Collection bspw. über einen Getter nach außen, so ist es möglich, die Collection zu verändern, indem man darauf Methoden ausführt (add, remove, clear, ...). Um dies zu verhindern, haben wir uns entschieden, für Collections einen Getter zu implementieren, der eine unveränderbare Sicht auf die eigentliche Collection zurückliefert (siehe 
+Ein weiteres Problem, was bei der Implementierung von Entities aufgekommen ist, liegt in der Implementierung der [Java Collections](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html):
+* Gibt man die Referenz einer Collection bspw. über einen Getter nach außen, so ist es möglich, die Collection zu verändern, indem man darauf Methoden ausführt (add, remove, clear, ...). Um dies zu verhindern, haben wir uns entschieden, für Collections einen Getter zu implementieren, der eine unveränderbare Sicht auf die eigentliche Collection zurückliefert (siehe [Collections](https://docs.oracle.com/javase/8/docs/api/?java/util/Collections.html) und Business-Methoden für die Operationen zu schreiben, die aus Domänensicht gewünscht sind.
+
+Um unnötigen Boilerplate-Code zu vermeiden wurden Lombok Annotationen verwendet um bspw. Standard-Getter, To-String-Methoden, etc. zu generieren. Dies ist ein generisches Beispiel, wie die Implementierung einer Entity nach unserer Empfehlung aussehen sollte:
 
 ```java
 @Entity
