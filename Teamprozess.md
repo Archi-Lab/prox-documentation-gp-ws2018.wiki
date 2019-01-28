@@ -1,0 +1,1 @@
+Um komplexe Produkte, insbesondere bei Software, zu entwickeln, ausliefern und zu erhalten, bedarf es einen Rahmenwerk mit dem Menschen im Team zusammen den höchstmöglichen Wert dieses Produkts erschaffen können. „Scrum“ ist ein solches Wertschöpfungs- wie auch Teamprozess, bei dem in unserem Projekt vorgegangen wurde. 
