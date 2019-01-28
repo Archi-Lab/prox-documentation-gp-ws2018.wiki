@@ -1,4 +1,4 @@
-Dieses Wiki dient als Dokumentation des Guided Projects "Weiterentwicklung der Projektbörse am Campus Gummersbach als Microservice-Architektur" im WS18/19.
+Dieses Wiki dient als Dokumentation des Guided Projects "Weiterentwicklung der Projektbörse am Campus Gummersbach als Microservice-Architektur" im WS18/19. jskdfj
 
 # Inhaltsverzeichnis
 1. [[Ausgangssituation]]
