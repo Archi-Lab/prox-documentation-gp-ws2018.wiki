@@ -1,6 +1,6 @@
 Dieses Wiki dient als Dokumentation des Guided Projects "Weiterentwicklung der Projektbörse am Campus Gummersbach als Microservice-Architektur" im WS18/19.
 
-# Inhaltsverzeicnis
+# Inhaltsverzeichnis
 1. [[Ausgangssituation]]
 2. [[Konzept]]
 3. [[Implementierung]]
