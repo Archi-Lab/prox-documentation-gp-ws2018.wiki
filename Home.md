@@ -11,7 +11,7 @@ Eine Beschreibung der Gesamtvision der "Projekt- und Themenbörse des Campus Gum
 6. [[Entscheidungsprotokoll]]
 7. [[Bewertung und Reflexion]]
 8. [[Offene Fragen und Ausblick]]
-9. [[Glossar]]
+9. [[Ubiquituous Language]]
 
 
 ## Example
