@@ -1,7 +1,7 @@
 Dieses Wiki dient als Dokumentation des Guided Projects "Weiterentwicklung der Projektbörse am Campus Gummersbach als Microservice-Architektur" im WS18/19.
 
 # Table of Contents
-1. [Ausgangssituation](#ausgangssituation)
+1. [Ausgangssituation](Ausgangssituation.md)
 2. [Konzept](#konzept)
 3. 
 4. [Teamprozess](#teamprozess)
