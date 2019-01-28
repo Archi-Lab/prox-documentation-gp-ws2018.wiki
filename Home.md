@@ -5,7 +5,7 @@ Eine Beschreibung der Gesamtvision der "Projekt- und Themenbörse des Campus Gum
 # Inhaltsverzeichnis
 1. [[Ausgangssituation]]
 2. [[Vorgehen]]
-2. [[Konzept]]
+2. [[Architektur]]
 3. [[Implementierung]]
 4. [[Infrastruktur]]
 5. [[Teamprozess]]
