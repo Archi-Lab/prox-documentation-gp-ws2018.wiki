@@ -29,6 +29,8 @@ Definitionen:
 
 - **Studiengang** (engl. _Study Course_): Ein Studiengang ist ein durch Studien- und Prüfungsordnung geregeltes Studium eines oder mehrerer Studienfächer, das zu einem bestimmten, berufsqualifizierenden Studienabschluss (Hochschulabschluss) führt. Die zu erbringenden Prüfungsleistungen und der Abschluss werden durch die Prüfungsordnung definiert.
 
+- **Studiengangsplanung** (engl. _Study Course Planning_): ...
+
 - **Studienrichtung** (engl. _Study Direction_): Der Studiengang ist somit der übergeordnete Begriff. Die Studienrichtung ist innerhalb des Studienganges eine mögliche Spezialisierung. Es ist aber auch möglich, dass bestimmte Studiengänge keine Spezialisierungsrichtungen aufweisen. In diesem Fall ist der Studiengang auch die Studienrichtung.
 
 - **Studienverlaufsplan** (engl. _Study Plan_): Der Studienverlaufsplan dient als Empfehlung an die Studierenden für einen sachgerechten Aufbau des Studiums.
