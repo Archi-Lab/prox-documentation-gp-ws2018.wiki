@@ -1,0 +1,1 @@
+In diesem Abschnitt wurden wichtige Entscheidungen zu Architektur, Design und Technologie getroffen. 
