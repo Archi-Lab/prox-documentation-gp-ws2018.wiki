@@ -1,19 +1,20 @@
 In diesem Abschnitt wurden wichtige Entscheidungen zu Architektur, Design und Technologie getroffen.
 
 # Architekturentscheidungen
-Beim konzipieren einer Softwarearchitektur werden nicht-funktionale Anforderungen von wichtigen Stakeholdern wie z. B. Skalierbarkeit, Wartbarkeit, Wiederverwendbarkeit u. ä. in einer Abstraktion auf hoher Ebene eines Systems verwandelt. Auf dieser Ebene befinden sich vor allem technische und geschäftliche Erwartungen. Beantwortet hauptsächlich die Frage von „Was“ für ein System entwickelt werden soll.
+Beim konzipieren einer Softwarearchitektur werden nicht-funktionale Anforderungen von wichtigen Stakeholdern wie z. B. Skalierbarkeit, Wartbarkeit, Wiederverwendbarkeit u. ä. in einer Abstraktion auf hoher Ebene eines Systems verwandelt. Auf dieser Ebene befinden sich vor allem technische und geschäftliche Erwartungen. Beantwortet hauptsächlich die Frage von „was“ für ein System entwickelt werden soll.
 
 ## Layered Architecture
 ## Microservices
 
 
 # Designentscheidungen
-Im Prozess des Softwaredesigns, werden unterschiedliche Muster und Prinzipien auf Codebasis betrachtet. Hierzu gehören Überlegungen im Umfang von Modulen, Klassen, Funktionszweck usw. Als Beispiel soll das [SOLID Prinzip](https://en.wikipedia.org/wiki/SOLID) hier aufgeführt werden. Beantwortet die Frage von „Wie“ die einzelnen Komponenten des Systems entwickelt werden sollen.  
+Im Prozess des Softwaredesigns, werden unterschiedliche Muster und Prinzipien auf Codebasis betrachtet. Hierzu gehören Überlegungen im Umfang von Modulen, Klassen, Funktionszweck usw. Als Beispiel soll das [SOLID Prinzip](https://en.wikipedia.org/wiki/SOLID) hier aufgeführt werden. Beantwortet die Frage von „wie“ die einzelnen Komponenten des Systems entwickelt werden sollen.  
 
 ## Coding-Styleguides
 Für die UI haben wir uns entschieden das [Angular Styleguide](https://angular.io/guide/styleguide) zu verwenden. Für die Domänenobjekte, die in Java unter der IntelliJ IDEA programmiert wurden, wurde folgender [Codestyle](https://github.com/Archi-Lab/ptb-codestyle) verwendet.
 
 # Technologieentscheidungen
+Während der Entscheidung was für ein System und wie das durch Code ausgedrückt wird stattfindet, werden Technologien dafür verwendet um diesen Wertschöpfungsprozess auf Entwickler- und Teamprozess-Ebene zu unterstützen. Diese Technologien sollen das Erledigen von den Aufgaben des Entwicklerteams erleichtern. Diese Beschreibung beschränkt sich hauptsächlich auf der Nutzung von digitalen Technologien. Dieser Abschnitt bewantwortet grundsätzlich die Frage „womit“ das System entwickelt wird.
 
 ## Migration von GitLab auf GitHub
 Ablageort allen Codes der PTB https://fsygs15.gm.fh-koeln.de:8888/groups/PTB
@@ -32,3 +33,6 @@ Um das ganze Projekt zu dokumentieren, haben wir uns entschieden alles auf [GitH
 ## Zeichnen der Diagramme mittels draw.io
 balb bla
 https://www.draw.io/
+
+## Whiteboard für das Verwalten von Teamaufgaben
+....
