@@ -22,7 +22,7 @@ https://gpbuild.archi-lab.io/
 https://discord.gg/JtXRWb7
 
 ## Dokumentation mittels GitHub (Markdown)
-Um das ganze Projekt zu dokumentieren, haben wir uns entschieden alles auf GitHub zu erfassen. Der Vorteil davon ist, das mit der Markdownsprache ohne großen Aufwand „lebendige“ Dokumente erstellt werden können, die kontinuierlich weiter gepflegt werden können. Dazu soll die Projektdokumentation so nah am Code liegen wie möglich. Aus diesem Grund existiert auch das Git Repositorium [PTB Dokumentation](https://github.com/Archi-Lab/ptb-documentation), bei dem mehrere Entwickler kollaborativ und Versions-kontrolliert alles verfassen können.
+Um das ganze Projekt zu dokumentieren, haben wir uns entschieden alles auf [GitHub](https://github.com/) zu erfassen. Der Vorteil davon ist, das mit der Markdownsprache ohne großen Aufwand „lebendige“ Dokumente erstellt werden können, die kontinuierlich, kollaborativ und Versions-kontrolliert weiter gepflegt werden können. Dazu soll die Projektdokumentation so nah am Code liegen wie möglich. Aus diesem Grund existiert auch das Git Repositorium [PTB Dokumentation](https://github.com/Archi-Lab/ptb-documentation).
 
 ## Ablage der Dateien und Ordner auf Google Drive
 bla bla
