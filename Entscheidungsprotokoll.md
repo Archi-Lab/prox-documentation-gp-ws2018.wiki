@@ -14,7 +14,7 @@ Im Prozess des Softwaredesigns, werden unterschiedliche Muster und Prinzipien au
 Für die UI haben wir uns entschieden das [Angular Styleguide](https://angular.io/guide/styleguide) zu verwenden. Für die Domänenobjekte, die in Java unter der IntelliJ IDEA programmiert wurden, wurde folgender [Codestyle](https://github.com/Archi-Lab/ptb-codestyle) verwendet.
 
 # Technologieentscheidungen
-Während der Entscheidung was für ein System und wie das durch Code ausgedrückt wird stattfindet, werden Technologien dafür verwendet um diesen Wertschöpfungsprozess auf Entwickler- und Teamprozess-Ebene zu unterstützen. Diese Technologien sollen das Erledigen von den Aufgaben des Entwicklerteams erleichtern. Diese Beschreibung beschränkt sich hauptsächlich auf der Nutzung von digitalen Technologien. Dieser Abschnitt bewantwortet grundsätzlich die Frage „womit“ das System entwickelt wird.
+Während der Entscheidung was für ein System und wie das durch Code ausgedrückt wird stattfindet, werden Technologien dafür verwendet um diesen Wertschöpfungsprozess auf Entwickler- und Teamprozess-Ebene zu unterstützen. Diese Technologien sollen das Erledigen von den Aufgaben des Entwicklerteams erleichtern. Diese Beschreibung beschränkt sich hauptsächlich auf der Nutzung von digitalen Technologien. Dieser Abschnitt bewantwortet grundsätzlich die Frage „womit“ das System entwickelt werden soll.
 
 ## Migration von GitLab auf GitHub
 Ablageort allen Codes der PTB https://fsygs15.gm.fh-koeln.de:8888/groups/PTB
