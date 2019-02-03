@@ -67,7 +67,7 @@ Dies hat für uns in Bezug auf DDD zwei Probleme zur Folge:
 Ein weiteres Problem, was bei der Implementierung von Entities aufgekommen ist, liegt in der Implementierung der [Java Collections](https://docs.oracle.com/javase/8/docs/api/java/util/Collection.html):
 * Gibt man die Referenz einer Collection bspw. über einen Getter nach außen, so ist es möglich, die Collection zu verändern, indem man darauf Methoden ausführt (add, remove, clear, ...). Um dies zu verhindern, haben wir uns entschieden, für Collections einen Getter zu implementieren, der eine unveränderbare Sicht auf die eigentliche Collection zurückliefert (siehe [Collections](https://docs.oracle.com/javase/8/docs/api/?java/util/Collections.html)) und Business-Methoden für die Operationen zu schreiben, die aus Domänensicht gewünscht sind.
 
-Um unnötigen Boilerplate-Code zu vermeiden wurden Lombok Annotationen verwendet um bspw. Standard-Getter, To-String-Methoden, etc. zu generieren. Hier ist ein generisches Beispiel, wie die Implementierung einer Entity nach unserer Empfehlung aussehen sollte:
+Um unnötigen Boilerplate-Code zu vermeiden wurden Lombok-Annotationen verwendet um bspw. Standard-Getter, To-String-Methoden, etc. zu generieren. Hier ist ein generisches Beispiel, wie die Implementierung einer Entity nach unserer Empfehlung aussehen sollte:
 
 ```java
 @Entity
