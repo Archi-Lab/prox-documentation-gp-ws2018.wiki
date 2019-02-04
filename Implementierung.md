@@ -5,3 +5,8 @@ Die Repositories zu den einzelnen Komponenten befinden sich unter den folgenden 
 * [ptb-web-client](https://github.com/Archi-Lab/ptb-web-client)
 
 # Front-End (Webplattform)
+Lorem Ipsum
+
+***
+
+## Test
