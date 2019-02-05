@@ -36,3 +36,13 @@ https://www.draw.io/
 
 ## Whiteboard für das Verwalten von Teamaufgaben
 ....
+
+## Entwicklung der Weboberfläche mittels Angular
+....
+
+## Containerisierung durch Docker
+....
+
+## Einfache Erzeugung von produktionsreife Applikationen mit Spring Boot
+....
+
