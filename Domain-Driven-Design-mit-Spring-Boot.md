@@ -1,4 +1,4 @@
-Um die Building Blocks von Domain-driven Design (DDD) nach Eric Evans zu implementieren, haben wir kontinuierliche und umfangreiche Recherche zum Thema durchgeführt und aus den gewonnen Erkenntnissen Blueprints entwickelt, um die zukünftige Entwicklung für uns und nachfolgende Studenten zu erleichtern und eine einheitliche Basis zu schaffen.
+Um die Building Blocks von Domain-Driven Design (DDD) nach Eric Evans zu implementieren, haben wir kontinuierliche und umfangreiche Recherche zum Thema durchgeführt und aus den gewonnen Erkenntnissen Blueprints entwickelt, um die zukünftige Entwicklung für uns und nachfolgende Studenten zu erleichtern und eine einheitliche Basis zu schaffen.
 
 Für den Einsatz der Blueprints sind die folgenden Frameworks und Libraries erforderlich:
 * [Spring Boot](http://spring.io/projects/spring-boot)
