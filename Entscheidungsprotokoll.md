@@ -43,6 +43,6 @@ https://www.draw.io/
 ## Containerisierung durch Docker
 ....
 
-## Einfache Erzeugung von produktionsreife Applikationen mit Spring Boot
+## Erzeugung von produktionsreife Applikationen mit Spring Boot
 ....
 
