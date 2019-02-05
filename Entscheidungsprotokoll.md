@@ -3,8 +3,8 @@ In diesem Abschnitt wurden wichtige Entscheidungen zu Architektur, Design und Te
 # Architekturentscheidungen
 Beim konzipieren einer Softwarearchitektur werden nicht-funktionale Anforderungen von wichtigen Stakeholdern wie z. B. Skalierbarkeit, Wartbarkeit, Wiederverwendbarkeit u. ä. in einer Abstraktion auf hoher Ebene eines Systems verwandelt. Auf dieser Ebene befinden sich vor allem technische und geschäftliche Erwartungen. Beantwortet hauptsächlich die Frage von „was“ für ein System entwickelt werden soll.
 
-## Layered Architecture
-## Microservices
+## Schichtenarchitektur
+## Microservice-Architekturstil
 
 
 # Designentscheidungen
