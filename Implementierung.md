@@ -5,7 +5,7 @@ Die Repositories zu den einzelnen Komponenten befinden sich unter den folgenden 
 * [ptb-web-client](https://github.com/Archi-Lab/ptb-web-client)
 
 # Front-End (Webplattform)
-Das Font-End basiert auf die Repository [ptb-web-client](https://github.com/Archi-Lab/ptb-web-client) und ist in der Programmiersprache TypeScript mit Hilfe des Frameworks Angular geschrieben. Zunächst werden in diesem Abschnitt die wesentlichen Frameworks und ihre Rolle im Front-End beschrieben. Anschließend wird die Projektstruktur vorgestellt. Dabei werden die einzelnen Elemente der Komponenten, Ressourcen und Services näher erläutert. Nach Erläuterung der Projektstruktur folgt ein Designabschnitt, der beschreibt, welches Designsystem wir für das Front-End verwenden. Am Ende wird die Webplattform präsentiert und ein Ausblick für die Zukunft gegeben.
+Das Font-End basiert auf die Repository [ptb-web-client](https://github.com/Archi-Lab/ptb-web-client) und ist in der Programmiersprache TypeScript mit Hilfe des Frameworks Angular geschrieben. Zunächst werden in diesem Abschnitt die wesentlichen Frameworks und ihre Rolle im Front-End beschrieben. Anschließend wird die Projektstruktur vorgestellt. Dabei werden die einzelnen Elemente der Komponenten, Ressourcen und Services näher erläutert. Nach Erläuterung der Projektstruktur folgt ein Designabschnitt, der beschreibt, welches Designsystem für das Front-End verwendet wird. Am Ende wird die Webplattform präsentiert und ein Ausblick für die Zukunft gegeben.
 
 
 
