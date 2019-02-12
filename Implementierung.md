@@ -6,11 +6,15 @@ Die Repositories zu den einzelnen Komponenten befinden sich unter den folgenden 
 * [ptb-service-discovery](https://github.com/Archi-Lab/ptb-service-discovery)
 * [ptb-api-gateway](https://github.com/Archi-Lab/ptb-api-gateway)
 
+---
+
 # Backend
 Lorem Ipsum
 
 ## Modul-Service
 Lorem Ipsum ...[ptb-module-service](https://github.com/Archi-Lab/ptb-module-service)
+
+---
 
 # Frontend
 Das Frontend basiert auf das Repository [ptb-web-client](https://github.com/Archi-Lab/ptb-web-client) und ist in der Programmiersprache TypeScript mithilfe des Frameworks Angular geschrieben. Zunächst werden in diesem Abschnitt die wesentlichen Frameworks und ihre Rolle im Frontend beschrieben. Anschließend wird die Projektstruktur vorgestellt. Dabei werden die einzelnen Elemente der Komponenten, Ressourcen und Services näher erläutert. Nach Erläuterung der Projektstruktur folgt ein Designabschnitt, der beschreibt, welches Designsystem für das Frontend verwendet wird. Am Ende wird das Frontend oder die Webplattform präsentiert und ein Ausblick für die Zukunft gegeben.
@@ -75,6 +79,8 @@ Lorem Ipsum
 
 ### Offene Probleme
 Lorem Ipsum
+
+---
 
 # Infrastruktur
 Lorem Ipsum
