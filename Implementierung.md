@@ -20,10 +20,6 @@ Lorem Ipsum ...[ptb-module-service](https://github.com/Archi-Lab/ptb-module-serv
 Das Frontend basiert auf das Repository [ptb-web-client](https://github.com/Archi-Lab/ptb-web-client) und ist in der Programmiersprache TypeScript mithilfe des Frameworks Angular geschrieben. Zunächst werden in diesem Abschnitt die wesentlichen Frameworks und ihre Rolle im Frontend beschrieben. Anschließend wird die Projektstruktur vorgestellt. Dabei werden die einzelnen Elemente der Komponenten, Ressourcen und Services näher erläutert. Nach Erläuterung der Projektstruktur folgt ein Designabschnitt, der beschreibt, welches Designsystem für das Frontend verwendet wird. Am Ende wird das Frontend oder die Webplattform präsentiert und ein Ausblick für die Zukunft gegeben.
 
 
-
-
-***
-
 ## Frameworks
 Lorem Ipsum
 
@@ -33,7 +29,6 @@ Lorem Ipsum
 ### Angular 4 HAL
 Lorem Ipsum
 
-***
 
 ## Struktur
 Lorem Ipsum
@@ -47,7 +42,6 @@ Lorem Ipsum
 ### Services
 Lorem Ipsum
 
-***
 
 ## Design
 Lorem Ipsum
@@ -58,7 +52,6 @@ Lorem Ipsum
 ### Responsive Design
 Lorem Ipsum
 
-***
 
 ## Ergebnis
 Lorem Ipsum
@@ -72,7 +65,6 @@ Lorem Ipsum
 ### Module und Studiengänge
 Lorem Ipsum
 
-***
 
 ## Ausblick
 Lorem Ipsum
