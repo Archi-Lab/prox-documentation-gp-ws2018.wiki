@@ -40,6 +40,8 @@ https://www.draw.io/
 ## Whiteboard für das Verwalten von Teamaufgaben
 ....
 
+![Whiteboard des PTB Teams](https://github.com/Archi-Lab/ptb-documentation/blob/master/images/PTB-Whiteboard.jpg)
+
 ## Entwicklung der Weboberfläche mittels Angular
 ....
 
