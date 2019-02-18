@@ -1,6 +1,6 @@
 ## Inhaltsverzeichnis
 1. [[Ausgangssituation]]
-2. [[Rahmenbedingungen]]
+2. [[Randbedingungen]]
 3. [[Vorgehen]]
 4. [[Architektur]]
 5. [[Implementierung]]
