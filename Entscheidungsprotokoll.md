@@ -22,7 +22,8 @@ Um alle von Git Versions-kontrollierte Code-Artefakte zentral zu lagern, braucht
 Im Laufe des Projekts fiel die Entscheidung vonseiten der Organisation ArchiLab, die ganze Codebasis auf ein komplett öffentliches Git-Repositorium ([GitHub](https://github.com/)) Stück für Stück umzuziehen. Diese Entscheidung hätte bis zum Abschluss unseres Projekts kein direkten Einfluss gehabt, ob wir bei GitLab bleiben oder zu GitHub umziehen. Da wir aber als PTB Team uns vorgenommen hatten die „Projekt- und Themenbörse“ vor vornerein als ein ausgereiftes und wartbares Softwareprojekt zu entwickeln, entschieden wir uns dafür die ganze von uns entwickelte Codebasis auf GitHub zu migrieren. Mit dieser Entscheidung wurde unsere Ansicht verstärkt relevante Software zu produzieren und erfüllte die von unseren Hauptstakeholder aufgestellten Anforderung eines Minimal Viable Product (MVP).
 
 ## Ablage der Dateien und Ordner auf Google Drive
-Zu Anfang des Projekts, war es nötig Dateien und Ordner miteinander im Team zu teilen. Da viele von uns Google Accounts schon hatten, wurde die Entscheidung gefällt alles auf unserem gemeinsamen [Google Drive Ordner](https://drive.google.com/drive/folders/1ddv1JF1-l4N19GFMR10KKWxRdZXkLeAj?usp=sharing) zu speichern.
+Zu Anfang des Projekts, war es nötig Dateien und Ordner miteinander im Team zu teilen. Da viele von uns Google Accounts schon hatten, wurde die Entscheidung gefällt alle Code-unabhängige Artefakte auf unserem gemeinsamen [Google Drive Ordner](https://drive.google.com/drive/folders/1ddv1JF1-l4N19GFMR10KKWxRdZXkLeAj?usp=sharing) zu speichern.
+
 ## Continuous Deployment auf Jenkins
 https://gpbuild.archi-lab.io/
 
