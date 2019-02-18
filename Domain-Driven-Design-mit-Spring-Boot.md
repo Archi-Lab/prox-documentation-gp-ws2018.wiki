@@ -196,6 +196,33 @@ public class SomeNameValidator implements Validator {
 }
 ```
 
-Aus Zeitgründen wurde noch nicht abschließend geklärt, wie die Validierung in Spring letztendlich am sinnvollsten konfiguriert wird. An dieser Stelle sei auf [Spring Boot Documentation - Validation](https://docs.spring.io/spring-boot/docs/2.1.3.RELEASE/reference/htmlsingle/#boot-features-validation) und [Spring Framework Documentation - Validation, Data Binding, and Type Conversion](https://docs.spring.io/spring/docs/5.1.5.RELEASE/spring-framework-reference/core.html#validation) verwiesen
+Aus Zeitgründen wurde noch nicht abschließend geklärt, wie die Validierung in Spring letztendlich am sinnvollsten konfiguriert wird. An dieser Stelle sei auf [Spring Boot Documentation - Validation](https://docs.spring.io/spring-boot/docs/2.1.3.RELEASE/reference/htmlsingle/#boot-features-validation) und [Spring Framework Documentation - Validation, Data Binding, and Type Conversion](https://docs.spring.io/spring/docs/5.1.5.RELEASE/spring-framework-reference/core.html#validation) verwiesen.
 
 ## Repositories
+
+Repositories bilden die Schnittstelle für CRUD-Operationen auf Aggregates. Sie erzeugen aus Sicht eines Software-Entwicklers die Illusion einer In-Memory-Collection. Somit kann man ein Repository eines bestimmten Typs im Code sehr ähnlich verwenden wie eine Liste dieses Typs, ohne sich über die darunterliegende Speichertechnologie (bspw. eine SQL-Datenbank) Gedanken zu machen. Die Komplexität wird an dieser Stelle drastisch reduziert, da der Infrastruktur-Code komplett von der eigentlichen Anwendung (bzw. dem Domain Layer) entkoppelt ist.
+
+Spring Data JPA bietet extrem komfortable [Repository](https://docs.spring.io/spring-data/commons/docs/current/api/org/springframework/data/repository/Repository.html)-Interfaces, die den Entwicklern fast die gesamte Implementierung von Repositories abnehmen. Dazu reicht es bereits aus ein Interface zu definieren, welches eines der Repository-Interfaces (bspw. das [CrudRepository](https://docs.spring.io/spring-data/commons/docs/current/api/org/springframework/data/repository/CrudRepository.html)) erweitert und die generischen Typen durch die Entity-Klasse und den ID-Typen zu ersetzen:
+
+```java
+public interface SomeEntityRepository extends CrudRepository<SomeEntity, UUID> {}
+```
+
+Das führt dazu, dass Spring Boot automatisch eine Bean des jeweiligen Repositories erzeugt, für die dann wie bei jeder anderen Bean auch über Dependency Injection eine Referenz injiziert werden kann, um das Repository an beliebiger Stelle zu verwenden.
+
+```java
+public interface CrudRepository<T, ID> extends Repository<T, ID> {
+  <S extends T> S save(S entity);	
+  <S extends T> Iterable<S> saveAll(Iterable<S> entities);
+  Optional<T> findById(ID id);
+  boolean existsById(ID id);
+  Iterable<T> findAll();
+  Iterable<T> findAllById(Iterable<ID> ids);
+  long count();
+  void deleteById(ID id);
+  void delete(T entity);
+  void deleteAll(Iterable<? extends T> entities);
+  void deleteAll();
+}
+```
+
