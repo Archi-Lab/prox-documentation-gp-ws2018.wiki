@@ -38,7 +38,7 @@ balb bla
 https://www.draw.io/
 
 ## Whiteboard für das Verwalten von Teamaufgaben
-Da die Anzahl der Entwickler (drei Teammitglieder) zu Beginn des Projekts eindeutig war konnten wir schon früh genug entscheiden, wie wir unsere Aufgaben verwalten würden. Wir entschieden uns einen Whiteboard (inkl. Karten und Marker) dafür zu nehmen. Die wichtigsten Anforderungen, die wir damit zu erfüllen versuchten waren die Plansichtbarkeit, Persönliche Kommunikation und Engagement jedes Teammitglieds. Einer der größten Vorteile Aufgaben mit einem Whiteboard zu verwalten, ist die persönliche Zusammenarbeit, die bei kolokalisierten Teams besonders unterstützt wird. Folgende Abbildung zeigt ein Schnappschuss unseres Verwaltungsprozesses:
+Da die Anzahl der Entwickler (drei Teammitglieder) zu Beginn des Projekts eindeutig war, konnten wir schon früh genug entscheiden, wie wir unsere Aufgaben verwalten würden. Wir entschieden uns einen Whiteboard (inkl. Karten und Marker) dafür zu nehmen. Die wichtigsten Anforderungen, die wir damit zu erfüllen versuchten waren die Plansichtbarkeit, Face-2-Face-Kommunikation und Engagement jedes Teammitglieds. Einer der größten Vorteile Aufgaben mit einem Whiteboard zu verwalten, ist die persönliche Zusammenarbeit, die bei kollokierten Teams besonders unterstützt wird. Folgende Abbildung zeigt ein Schnappschuss unseres Verwaltungsprozesses:
 
 ![Whiteboard des PTB Teams](https://github.com/Archi-Lab/ptb-documentation/blob/master/images/PTB-Whiteboard.png)
 
