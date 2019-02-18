@@ -17,7 +17,9 @@ Für die UI haben wir uns entschieden das [Angular Styleguide](https://angular.i
 Während der Entscheidung was für ein System und wie das durch Code ausgedrückt wird stattfindet, werden Technologien dafür verwendet um diesen Wertschöpfungsprozess auf Entwickler- und Teamprozess-Ebene zu unterstützen. Diese Technologien sollen das Erledigen von den Aufgaben des Entwicklerteams erleichtern. Diese Beschreibung beschränkt sich hauptsächlich auf der Nutzung von digitalen Technologien. Dieser Abschnitt bewantwortet grundsätzlich die Frage „womit“ das System entwickelt werden soll.
 
 ## Migration von GitLab auf GitHub
-Ablageort allen Codes der PTB https://fsygs15.gm.fh-koeln.de:8888/groups/PTB
+Um alle von Git Versions-kontrollierte Code-Artefakte zentral zu lagern, brauchten wir einen Ablageort, einen sogenannten „Git Repository“, um diese zu  machen. Zu Anfang des Projekts entschieden wir uns das Repositorium in unsere [GitLab Gruppe PTB](https://fsygs15.gm.fh-koeln.de:8888/groups/PTB) zu verwenden, da diese schon reif in Verwendung war. Dieser Ablageort ist aber der Öffentlichkeit nicht zugänglich, deshalb kann es nur mit Passwort zugegriffen werden.
+
+...
 
 ## Ablage der Dateien und Ordner auf Google Drive
 Zu Anfang des Projekts, war es nötig Dateien und Ordner miteinander im Team zu teilen. Da viele von uns Google Accounts schon hatten, wurde die Entscheidung gefällt alles auf unserem gemeinsamen [Google Drive Ordner](https://drive.google.com/drive/folders/1ddv1JF1-l4N19GFMR10KKWxRdZXkLeAj?usp=sharing) zu speichern.
