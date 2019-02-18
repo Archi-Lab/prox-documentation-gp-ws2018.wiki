@@ -1,7 +1,7 @@
 ## Inhaltsverzeichnis
 1. [[Ausgangssituation]]
 2. [[Vorgehen]]
-*. [[Architektur]]
+3. [[Architektur]]
 3. [[Implementierung]]
 4. [[Infrastruktur]]
 5. [[Teamprozess]]
