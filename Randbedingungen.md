@@ -1,12 +1,12 @@
 Lorem Ipsum bla bla...
 
-# Softwarearchitektur: __Microservices__
+# Softwarearchitektur: _Microservices_
 Lore _ipsum_ ...
 
 # Teamprozess: _Scrum_
 __Lorem__ Ipsum...
 
-# Arbeitstag: _Zwei feste Präsenztermine in der Woche_
+# Arbeitstage: _Zwei feste Präsenztermine in der Woche_
 Lorem Ipsum...
 
 lalalalala
