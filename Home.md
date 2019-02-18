@@ -2,7 +2,7 @@ Dieses Wiki dient als Dokumentation des Guided Projects „Weiterentwicklung der
 
 Eine Beschreibung der Gesamtvision der „Projekt- und Themenbörse Campus Gummersbach (PTB)“ findet sich [hier](https://blogs.gm.fh-koeln.de/bente/forschung-entwicklung/projektboerse-des-campus-gummersbach/).
 
-Alle Repositories der PTB im überblick:
+Alle Repositories der PTB im Überblick:
 
 * [ptb-documentation](https://github.com/Archi-Lab/ptb-documentation)
 * [ptb-postman-collections](https://github.com/Archi-Lab/ptb-postman-collections)
