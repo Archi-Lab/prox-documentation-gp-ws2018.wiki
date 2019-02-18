@@ -25,9 +25,9 @@ Im Laufe des Projekts fiel die Entscheidung vonseiten der Organisation ArchiLab,
 Zu Anfang des Projekts, war es nötig Dateien und Ordner miteinander im Team zu teilen. Da viele von uns Google Accounts schon hatten, wurde die Entscheidung gefällt alle Code-unabhängige Artefakte auf unserem gemeinsamen [Google Drive Ordner](https://drive.google.com/drive/folders/1ddv1JF1-l4N19GFMR10KKWxRdZXkLeAj?usp=sharing) zu speichern.
 
 ## Continuous Deployment auf Jenkins
-Continuous Deployment ist einen Vorgehensmodell Software so zu entwickeln, das bei jedem Push einer Codeänderung zum eigenen Git-Repositorium, die ganze Änderung in Produktion geht. Kurz und prägnant, der Nutzer der Software wird sofort von der Codeänderung im Livesystem mitbekommen. Dies verkürzt die Feedback-Schleifen, die Softwareentwickler dadurch erlangen können, sodass sie schneller auf Kritik und Beschwerden über die Software reagieren können. 
+Continuous Deployment ist ein Vorgehensmodell Software so zu entwickeln, das bei jedem Push einer Codeänderung zum eigenen Git-Repositorium, die ganze Änderung in Produktion geht. Kurz und prägnant, der Nutzer der Software wird sofort von der Codeänderung im Livesystem mitbekommen. Dies verkürzt die Feedback-Schleifen, die Softwareentwickler dadurch erlangen können, sodass sie schneller auf Kritik und Beschwerden über die Software reagieren können. 
 
-https://gpbuild.archi-lab.io/
+Wir haben uns explizit dazu entschieden Jenkins weiterzuverwenden, da die vorherigen Teams, die sich damit beschäftigt haben [Jenkins in einem eigenen Server](https://gpbuild.archi-lab.io/) laufen zu lassen, dies so konfiguriert haben, dass es mit neuen Projekten oder Services problemlos weiter funktioniert. 
 
 ## Kommunikation im Team via Discord
 Face-2-Face Kommunikation war seit Anbeginn unseres Projekts die höchste Priorität. Dies ist aber nicht immer möglich. Für Fälle wo trotzdem so schnell wie möglich in Form von Text-Chat oder Voice-Chat kommuniziert werden sollte, wurde [Discord](https://discordapp.com/) verwendet. Alles lief über unseren [Projekt-dedizierten Kanal](https://discord.gg/JtXRWb7).  
