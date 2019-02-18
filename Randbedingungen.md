@@ -1,6 +1,6 @@
 Lorem Ipsum bla bla...
 
-# Softwarearchitektur: _Microservices_
+# Softwarearchitektur: __Microservices__
 Lore ipsum ...
 
 # Teamprozess: _Scrum_
