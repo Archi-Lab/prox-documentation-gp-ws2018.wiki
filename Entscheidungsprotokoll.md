@@ -33,7 +33,7 @@ Wir haben uns explizit dazu entschieden Jenkins weiterzuverwenden, da die vorher
 Face-2-Face Kommunikation war seit Anbeginn unseres Projekts die höchste Priorität. Dies ist aber nicht immer möglich. Für Fälle wo trotzdem so schnell wie möglich in Form von Text-Chat oder Voice-Chat kommuniziert werden sollte, wurde [Discord](https://discordapp.com/) verwendet. Alles lief über unseren [Projekt-dedizierten Kanal](https://discord.gg/JtXRWb7).  
 
 ## Dokumentation mittels GitHub (Markdown)
-Um das ganze Projekt zu dokumentieren, haben wir uns entschieden alles auf [GitHub](https://github.com/) zu erfassen. Der Vorteil davon ist, das mit der Markdownsprache ohne großen Aufwand „lebendige“ Dokumente erstellt werden können, die kontinuierlich, kollaborativ und Versions-kontrolliert weiter gepflegt werden können. Dazu soll die Projektdokumentation so nah am Code liegen wie möglich. Aus diesem Grund existiert auch das Git Repositorium [PTB Dokumentation](https://github.com/Archi-Lab/ptb-documentation).
+Um das ganze Projekt zu dokumentieren, haben wir uns entschieden alles auf [GitHub](https://github.com/) zu erfassen. Der Vorteil davon ist, das mit dieser sogenannten „GitHub Flavored Markdown“-Sprache ohne großen Aufwand „lebendige“ Dokumente erstellt werden können, die kontinuierlich, kollaborativ und Versions-kontrolliert weiter gepflegt werden können. Dazu soll die Projektdokumentation so nah am Code liegen wie möglich. Aus diesem Grund existiert auch das Git Repositorium [PTB Dokumentation](https://github.com/Archi-Lab/ptb-documentation).
 
 ## Zeichnen der Diagramme mittels draw.io
 balb bla
