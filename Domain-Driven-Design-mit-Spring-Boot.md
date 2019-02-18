@@ -195,3 +195,7 @@ public class SomeNameValidator implements Validator {
   }
 }
 ```
+
+Aus Zeitgründen wurde noch nicht abschließend geklärt, wie die Validierung in Spring letztendlich am sinnvollsten konfiguriert wird. An dieser Stelle sei auf [Spring Boot Documentation - Validation](https://docs.spring.io/spring-boot/docs/2.1.3.RELEASE/reference/htmlsingle/#boot-features-validation) und [Spring Framework Documentation - Validation, Data Binding, and Type Conversion](https://docs.spring.io/spring/docs/5.1.5.RELEASE/spring-framework-reference/core.html#validation) verwiesen
+
+## Repositories
