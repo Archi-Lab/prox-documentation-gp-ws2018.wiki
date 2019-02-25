@@ -3,8 +3,13 @@ In diesem Abschnitt wurden wichtige Entscheidungen zu Architektur, Design und Te
 # Architekturentscheidungen
 Beim konzipieren einer Softwarearchitektur werden nicht-funktionale Anforderungen von wichtigen Stakeholdern wie z. B. Skalierbarkeit, Wartbarkeit, Wiederverwendbarkeit u. ä. in einer Abstraktion auf hoher Ebene eines Systems verwandelt. Auf dieser Ebene befinden sich vor allem technische und geschäftliche Erwartungen. Beantwortet hauptsächlich die Frage von „was“ für ein System entwickelt werden soll.
 
+Hier wurden keine Entscheidungen getroffen, da die Architektur zu Anfang des Projekts schon vorgegeben(TODO Verlinken mit Architekturvorgabe) war. 
+
 # Designentscheidungen
 Im Prozess des Softwaredesigns, werden unterschiedliche Muster und Prinzipien auf Codebasis betrachtet. Hierzu gehören Überlegungen im Umfang von Modulen, Klassen, Funktionszweck usw. Als Beispiel soll das [SOLID Prinzip](https://en.wikipedia.org/wiki/SOLID) hier aufgeführt werden. Beantwortet die Frage von „wie“ die einzelnen Komponenten des Systems entwickelt werden sollen.  
+
+## Alte HoPS-API statt neue verwenden
+Lorem Ipsum
 
 ## Coding-Styleguides
 Für die UI haben wir uns entschieden das [Angular Styleguide](https://angular.io/guide/styleguide) zu verwenden. Für die Domänenobjekte, die in Java unter der IntelliJ IDEA programmiert wurden, wurde folgender [Codestyle](https://github.com/Archi-Lab/ptb-codestyle) verwendet.
