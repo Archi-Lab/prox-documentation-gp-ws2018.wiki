@@ -11,6 +11,10 @@ Im Prozess des Softwaredesigns, werden unterschiedliche Muster und Prinzipien au
 ## Alte HoPS-API statt neue verwenden
 Lorem Ipsum
 
+
+## UUID als eindeutige Identifikation unserer Domänenobjekte
+Lorem Ipsum
+
 ## Coding-Styleguides
 Für die UI haben wir uns entschieden das [Angular Styleguide](https://angular.io/guide/styleguide) zu verwenden. Für die Domänenobjekte, die in Java unter der IntelliJ IDEA programmiert wurden, wurde folgender [Codestyle](https://github.com/Archi-Lab/ptb-codestyle) verwendet.
 
@@ -50,7 +54,7 @@ Da die Anzahl der Entwickler (drei Teammitglieder) zu Beginn des Projekts eindeu
 ....
 
 ## Containerisierung durch Docker
-....
+Moderne Webanwendungen, die einen Microservice-Architekturstil verfolgen, bedürfen eine leichtgewichtige Containerlösung, um möglichst voneinander entkoppelten Microservices (bspw. [Module Service](https://github.com/Archi-Lab/ptb-module-service)) in Betrieb zu nehmen. Diese leichtgewichtige Variante einer Ausführungsumgebung bietet vor allem den Vorteil gegenüber andere Varianten wie z. B. Virtuelle Maschinen, dass es kein komplettes Betriebsystem simulieren muss, um die jeweiligen Anwendungen oder Diensten auszuführen. Wo Virtualisierung den Zweck verfolgt konfliktbehaftete Bibliotheks- oder  Anwendungskomponenten und dabei entstehende Fehlerkaskaden zu vermeiden, bietet Containerisierung den zusätzlichen Vorteil der Ressourcenersparnis. ...
 
 ## Erzeugung von Backend-Applikationen mit Spring Boot
 ....
