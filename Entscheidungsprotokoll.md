@@ -12,7 +12,7 @@ Im Prozess des Softwaredesigns, werden unterschiedliche Muster und Prinzipien au
 Lorem Ipsum
 
 
-## UUID als eindeutige Identifikation unserer Domänenobjekte
+## Eindeutige Identifikation unserer Domänenobjekte mittels UUID
 Lorem Ipsum
 
 ## Coding-Styleguides
