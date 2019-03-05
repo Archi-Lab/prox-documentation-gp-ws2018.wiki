@@ -1,5 +1,6 @@
 ## Inhaltsverzeichnis
-**[[Home]]**
+
+![Home Icon](https://github.com/Archi-Lab/ptb-documentation/blob/master/images/home-icon.png) **[[Home]]**
 1. [[Ausgangssituation]]
 2. [[Randbedingungen]]
 3. [[Vorgehen]]
