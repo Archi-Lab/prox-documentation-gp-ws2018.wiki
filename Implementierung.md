@@ -62,7 +62,12 @@ Im Frontend verwenden wir die folgenden neun Komponenten:
 Der Zugriff auf die einzelnen Komponenten geschieht übers [Routing](https://angular.io/tutorial/toh-pt5). Damit kann über die Webplattform dynamisch navigiert werden. Da project-dialog ein Pop-Up Fenster ist, wird dieser mit Hilfe MatDialog in project-list aufgerufen. Mit dem MatDialog-Service können Pop-Up Fenster mit Material Design-Stilen und -Animationen geöffnet werden. Der Footer wurde erzeugt, besitzt jedoch noch keinen Inhalt. Der Header wird durchgängig auf jeder Seite verwendet.
 
 ### Ressourcen
-Lorem Ipsum
+Die Ressourcen im Frontend spiegeln die Entities im Backend wieder. Das heißt, dass wir im Frontend die Folgenden Ressourcen besitzen:
+* Projekte
+* Studiengänge
+* Module
+
+Projekte und Module bestehen beide aus den Standard-Attributen (Name und Beschreibung inkl. Status bei Projekte). Studiengänge besitzen zusätzlich neben den Standard-Attributen (Name und Akademischer Grad) noch eine Beziehung zu den Modulen. Um die Beziehung zwischen den zwei Entitäten im Frontend abzubilden, wird das Angular 4 HAL Framework verwendet. Das Framework wird grundsätzlich auch für die Spiegelung der Entities auf Ressourcenebene im Frontend verwendet. Das heißt, dass jede erstellte Ressource zunächst einmal vom Angular 4 HAL bereitgestellten Resource-Klasse erbt, da diese Superklasse Methoden zu den Relationen einer Ressource bzw. Entity zur Verfügung stellt. Somit kann beuspielsweise über die Methode getRelationArray() die Beziehung zwischen Studiengänge und Module im Frontend-Ebene ausgedrückt werden. Das heißt, dass beim Aufruf der Methode die Module eines bestimmten Studiengangs zurückgegeben werden können. Im Folgenden ist zusehen, wie das Entity Studiengang im Frontend mit Hilfe des Angular 4 HAL Frameworks implementiert ist.
 
 ### Services
 Lorem Ipsum
