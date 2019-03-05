@@ -78,10 +78,20 @@ Projekte und Module bestehen beide aus den Standard-Attributen (Name und Beschre
 Anhand der beiden oberen Abbildungen kann festgehalten werden, wie eine Entität und dessen Relationen im Frontend mit Hilfe des Angular 4 HAL Frameworks implementiert werden. Die beiden zusätzlichen Attribute studyDirection und parentStudyCourse werden momentan weder im Frontend noch im Backend sinnvoll verwendet.
 
 ### Services
-Lorem Ipsum
+Da im Backend Daten bezüglich Projekte, Studiengänge und Module in drei unterschiedlichen Schnittstellen zur Verfügung stehen, implementierten wir drei Services im Frontend, um darauf zuzugreifen, und zwar:
+* Project-Service
+* Module-Service
+* Study-Course-Service
+
+Für die Implementierung der einzelnen Services verwendeten wir das Angular 4 HAL Framework. Jeder implementierte Service erbt dabei von der Superklasse RestService mit der dazugehörigen Ressource. Im Konstruktor des Services wird lediglich der Konstruktor vom RestService aufgerufen unter Angabe der Schnittstelle und Ressource (siehe untere Abbildung). Die RestService-Klasse stellt dabei eine vielzahl von Methoden bereit, wie beispielsweise CRUD- und Filter-Methoden, auf die mittels des erstellten Services zugegriffen werden kann. Die Implementierung des Study-Course-Service mittels Angular 4 HAL ist in der unteren Abbildung dargestellt.
+
+**Implementierung des Study-Course-Service mittels Angular 4 HAL:**
+![studycourse-service](https://i.imgur.com/XVjNXvU.png)
+
+Eigene Filter-Methoden im Backend werden ebenfalls mit Hilfe Angular 4 HAL im Frontend aufgerufen, wie es bei der obigen dargestellten Methode findByAcademicDegree zusehen ist. Insgesamt besitzen wir im Backend zwei Filter-Methoden, und demnach auch zwei Methoden für den Zugriff im Frontend, und zwar, findByAcademicDegree (Filterung der Studiengänge nach dem Akademischen Grad) und findByStatus (Filterung der Projekte nach deren Status).
 
 ### Kommunikation zwischen den Elementen
-
+komponenten aufgaben oben hinzufügen (filterung)
 
 ## Design
 Lorem Ipsum
