@@ -74,6 +74,9 @@ Lorem Ipsum
 ### Offene Probleme
 Lorem Ipsum
 filterung "contains" mit ddd
+schauen ob angular 4 hal update handler exception
+sidebar
+page dynamisch neu laden statt seite vollständig zu reloaden
 
 ---
 
