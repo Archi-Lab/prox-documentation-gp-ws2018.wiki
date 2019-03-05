@@ -33,7 +33,11 @@ Im Frontend werden hauptsächlich die beiden Frameworks [Angular](https://angula
 
 
 ## Struktur und Kommunikation
-Lorem Ipsum
+Das Frontend besteht hauptsächlich aus den drei Elementen: [Komponenten](https://angular.io/guide/architecture-components), Ressourcen und [Services](https://angular.io/tutorial/toh-pt4). Komponenten repräsentieren und kontrollieren einen festgelegten Bereich der Nutzersicht. Services werden hauptsächlich dazu verwendet, um externe Daten für Ressourcen zu erhalten, damit diese durch die Komponenten in der Nutzersicht angezeigt werden können. Die Komponenten, Ressourcen und Services, die wir bei uns im Frontend verwenden, und deren Kommunikation zueinander werden in den nächsten drei Abschnitten näher behandelt.
+
+Die Projektstruktur des Frontends ist wie folgt aufgebaut:
+* components (Enthält alle Komponenten)
+* * asd
 
 ### Komponenten
 Lorem Ipsum
