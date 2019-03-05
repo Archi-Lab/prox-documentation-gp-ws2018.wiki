@@ -52,7 +52,7 @@ Im Frontend verwenden wir die folgenden neun Komponenten:
 * home (Startseite)
   * Zweck und Aufgabe: Zeigt statische Informationen über die Projekt- und Themenbörse an
 * project-details (Detail-Ansicht der Projekte)
-  * Zweck und Aufgabe: Zeigt statische Informationen über die Projekt- und Themenbörse an
+  * Zweck und Aufgabe:
 * project-dialog (Pop-Up Fenster bei der Projekterstellung)
 * project-list (Projektseite)
 * study-course-details (Detail-Ansicht der Studiengänge)
@@ -129,6 +129,7 @@ schauen ob angular 4 hal update handler exception
 sidebar
 page dynamisch neu laden statt seite vollständig zu reloaden
 hal options getModules()
+
 ---
 
 # Infrastruktur
