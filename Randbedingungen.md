@@ -14,3 +14,10 @@ Bei der Durchführung eines Projekts, hilft es enorm sich auf einem Arbeits- ode
 Vorgabe: **Zwei feste Arbeitstermine in der Woche, an den alle Teammitglieder präsent sein müssen**
 
 lalalalala
+
+
+## Erzeugung von Backend-Applikationen mit Spring Boot
+....
+
+## Entwicklung der Weboberfläche mittels Angular
+...
