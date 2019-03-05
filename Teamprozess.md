@@ -1,4 +1,6 @@
-Um komplexe Produkte, insbesondere bei Software, zu entwickeln, ausliefern und zu erhalten, bedarf es einen Rahmenwerk mit dem Menschen im Team zusammen den höchstmöglichen Wert dieses Produkts erschaffen können. „Scrum“ ist ein solches Wertschöpfungs- wie auch Teamprozess, bei dem in unserem Projekt vorgegangen wurde. 
+Um komplexe Produkte, insbesondere bei Software, zu entwickeln, ausliefern und zu erhalten, bedarf es einen Rahmenwerk mit dem Menschen im Team zusammen den höchstmöglichen Wert dieses Produkts erschaffen können. „[Scrum](https://www.scrumguides.org/)“ ist ein solches Wertschöpfungs- wie auch Teamprozess, bei dem in unserem Projekt vorgegangen wurde. Folgende Abbildung zeigt ein Schnappschuss des Verwaltungsprozesses unserer Aufgaben:
+
+![Whiteboard des PTB Teams](https://github.com/Archi-Lab/ptb-documentation/blob/master/images/PTB-Whiteboard.png)
 
 # Definition of Done
 In Scrum müssen alle Teammitglieder ein gemeinsames Verständnis (Definition of Done) haben wann ein Arbeitspaket als fertig zu betrachten ist. Dies gewährleistet Transparenz. Unser Team hat folgende Definition of Done (DoD) aufgestellt:
