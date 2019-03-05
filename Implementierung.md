@@ -75,7 +75,7 @@ Projekte und Module bestehen beide aus den Standard-Attributen (Name und Beschre
 **JSON-Darstellung der Studiengang Entity:**
 ![studycourse-json](https://i.imgur.com/xao1PMA.png)
 
-Anhand der beiden oberen Abbildungen kann festgehalten werden, wie eine Entität und dessen Relationen im Frontend mit Hilfe des Angular 4 HAL Frameworks implementiert wird. Die beiden zusätzlichen Attribute studyDirection und parentStudyCourse werden momentan weder im Frontend noch im Backend sinnvoll verwendet.
+Anhand der beiden oberen Abbildungen kann festgehalten werden, wie eine Entität und dessen Relationen im Frontend mit Hilfe des Angular 4 HAL Frameworks implementiert werden. Die beiden zusätzlichen Attribute studyDirection und parentStudyCourse werden momentan weder im Frontend noch im Backend sinnvoll verwendet.
 
 ### Services
 Lorem Ipsum
