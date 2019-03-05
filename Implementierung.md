@@ -95,11 +95,15 @@ Um Beispielsweise alle verfügbaren Studiengänge vom Backend in unserem Fronten
 
 1. **Studiengänge aus dem Backend herbeiholen:** Hierfür bietet Angular 4 HAL in seiner RestService-Klasse die Methode getAll() an, die mittels des entsprechenden Services aufgerufen werden kann. In unserem Fall wäre es die StudyCourse-Service, die wir vorher im Konstruktur der study-course-list Komponente laden.
 
-2. **Herbeigeholte Studiengänge in StudyCourse-Resource Array speichern:** Um die herbeigeholten Studiengänge im Frontend zu persistieren, müssen diese Mittels der subscribe-Methode an dem entsprechenden Array zugeordnet werden. Mehr dazu: [Observables & Subscribing](https://angular.io/guide/observables)
+2. **Herbeigeholte Studiengänge in StudyCourse-Ressource Array speichern:** Um die herbeigeholten Studiengänge im Frontend zu persistieren, müssen diese Mittels der subscribe-Methode an dem entsprechenden Array zugeordnet werden. Mehr dazu: [Observables & Subscribing](https://angular.io/guide/observables)
 
 Die beiden oberen Schritte sind in der folgenden Abbildung dargestellt:
 
 ![get-studycourses](https://i.imgur.com/PCYzZHv.png)
+
+3. **Die Inhalte aus dem StudyCourse-Ressource Array in der Nutzersicht anzeigen:** Dafür iterieren wir in der entsprechenden HTML-Datei über die StudyCourse-Ressource Array mittels [*ngFor](https://angular.io/guide/displaying-data) und greifen somit auf die Attribute der einzelnen Studiengänge zu, um sie anzuzeigen. Der Ganze Prozess ist in der folgenden Abbildung dargestellt:
+
+![show-data](https://i.imgur.com/HBBRlTO.png)
 
 ## Design
 Lorem Ipsum
