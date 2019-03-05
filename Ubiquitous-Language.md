@@ -1,4 +1,4 @@
-Damit Entwicklerng und Anwendern sich gegenseitig verstehen, ist es erforderlich eine gemeinsame, strenge Sprache aufzubauen, mit der Mißverständnisse verringert werden. Hier sind alle Begriffe, die zur Domäne gehören aufgefasst.
+Damit Entwickler und Anwender sich gegenseitig verstehen, ist es erforderlich eine gemeinsame, strenge Sprache aufzubauen, mit der Mißverständnisse verringert werden. Hier sind alle Begriffe, die zur Domäne gehören aufgefasst.
 
 Definitionen:
 ------------
