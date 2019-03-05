@@ -91,7 +91,7 @@ Für die Implementierung der einzelnen Services verwendeten wir das Angular 4 HA
 Eigene Filter-Methoden im Backend werden ebenfalls mit Hilfe Angular 4 HAL im Frontend aufgerufen, wie es bei der obigen dargestellten Methode findByAcademicDegree zusehen ist. Insgesamt besitzen wir im Backend zwei Filter-Methoden, und demnach auch zwei Methoden für den Zugriff im Frontend, und zwar, findByAcademicDegree (Filterung der Studiengänge nach dem akademischen Grad) und findByStatus (Filterung der Projekte nach deren Status).
 
 ### Kommunikation zwischen den Elementen
-Um Beispielsweise alle verfügbaren Studiengänge vom Backend in unserem Frontend dynamisch anzuzeigen, müssen die Daten vorher mittels des Study-Course-Service in der entsprechenden study-course-list Komponente geladen, dem StudyCourse-Ressource Array zugeordnet und im HTML hinzugefügt werden. Die Kommunikation zwischen den drei Elementen wird im Folgenden in drei Schritten näher erläutert:
+Um beispielsweise alle verfügbaren Studiengänge vom Backend in unserem Frontend dynamisch anzuzeigen, müssen die Daten vorher mittels des Study-Course-Service in der entsprechenden study-course-list Komponente geladen, dem StudyCourse-Ressource Array zugeordnet und im HTML hinzugefügt werden. Die Kommunikation zwischen den drei Elementen wird im Folgenden in drei Schritten näher erläutert:
 
 1. **Studiengänge aus dem Backend herbeiholen:** Hierfür bietet Angular 4 HAL in seiner RestService-Klasse die Methode getAll() an, die mittels des entsprechenden Services aufgerufen werden kann. In unserem Fall wäre es die StudyCourse-Service, die wir vorher im Konstruktur der study-course-list Komponente laden.
 
