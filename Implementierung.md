@@ -37,7 +37,7 @@ Das Frontend besteht hauptsächlich aus den drei Elementen: [Komponenten](https:
 
 Die Projektstruktur des Frontends ist wie folgt aufgebaut:
 * components (Enthält alle Komponenten)
-** asd
+  * asd
 
 ### Komponenten
 Lorem Ipsum
