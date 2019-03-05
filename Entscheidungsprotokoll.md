@@ -8,6 +8,9 @@ Hier wurden keine Entscheidungen vom Entwicklungsteam getroffen, da die Architek
 # Designentscheidungen
 Im Prozess des Softwaredesigns, werden unterschiedliche Muster und Prinzipien auf Codebasis betrachtet. Hierzu gehören Überlegungen im Umfang von Modulen, Klassen, Funktionszweck usw. Als Beispiel soll das [SOLID Prinzip](https://en.wikipedia.org/wiki/SOLID) hier aufgeführt werden. Beantwortet die Frage von „wie“ die einzelnen Komponenten des Systems entwickelt werden sollen.  
 
+## Komplette Neuentwicklung von Backend und Frontend
+Lore Ipsum
+
 ## Alte HoPS-API statt neue verwenden
 Lorem Ipsum
 
