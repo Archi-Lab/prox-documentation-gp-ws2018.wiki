@@ -26,7 +26,7 @@ Das Frontend basiert auf das Repository [ptb-web-client](https://github.com/Arch
 Im Frontend werden hauptsächlich die beiden Frameworks [Angular](https://angular.io/) und [Angular 4 HAL](https://www.npmjs.com/package/angular4-hal) verwendet. Beide werden in den folgenden zwei Abschnitten näher behandelt.
 
 ### Angular
-[Angular](https://angular.io/) ist ein TypeScript-basiertes Front-End-Webapplikationsframework, die als Rahmenbedingung festgelegt und von der vorherigen Guided Project Gruppe für die Entwicklung der Projekt- und Themenbörse verwendet wurde. Im anbetracht dessen verwendeten wir für die Neuentwicklung der Webplattform weiterhin denselben genannten Framework. Der Grund für die Neuentwicklung der Projekt- und Themenbörse wurde bereits im [Entscheidungsprotokoll](https://github.com/Archi-Lab/ptb-documentation/wiki/Entscheidungsprotokoll) festgehalten. Die genaue Angular Version die wir bei der Entwicklung des Frontends verwendet haben ist 7.1.4.
+[Angular](https://angular.io/) ist ein TypeScript-basiertes Front-End-Webapplikationsframework, die als Rahmenbedingung festgelegt und von der vorherigen Guided Project Gruppe für die Entwicklung der Projekt- und Themenbörse verwendet wurde. Im Anbetracht dessen verwendeten wir für die Neuentwicklung der Webplattform weiterhin dasselbe genannte Framework. Der Grund für die Neuentwicklung der Projekt- und Themenbörse wurde bereits im [Entscheidungsprotokoll](https://github.com/Archi-Lab/ptb-documentation/wiki/Entscheidungsprotokoll) festgehalten. Die genaue Angular Version die wir bei der Entwicklung des Frontends verwendet haben ist 7.1.4, da es sonst bei einer neueren Version zu einer Kompatibilitätsstörung mit Angular 4 HAL kam.
 
 ### Angular 4 HAL
 Lorem Ipsum
