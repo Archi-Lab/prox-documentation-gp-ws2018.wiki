@@ -47,7 +47,6 @@ Die Ordner- bzw. Projektstruktur des Frontends (Verzeichnis /app) ist wie folgt 
   * hal-resources (Enthält alle Resourcen)
   * ...
 
-
 ### Komponenten
 Lorem Ipsum
 
