@@ -7,5 +7,4 @@
 6. [[Teamprozess]]
 7. [[Entscheidungsprotokoll]]
 8. [[Bewertung und Reflexion]]
-9. [[Offene Fragen und Ausblick]]
-10. [[Ubiquitous Language]]
+9. [[Ubiquitous Language]]
