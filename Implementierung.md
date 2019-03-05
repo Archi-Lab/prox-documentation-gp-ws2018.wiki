@@ -19,14 +19,14 @@ Lorem Ipsum ...[ptb-module-service](https://github.com/Archi-Lab/ptb-module-serv
 ---
 
 # Frontend
-Das Frontend basiert auf das Repository [ptb-web-client](https://github.com/Archi-Lab/ptb-web-client) und ist in der Programmiersprache [TypeScript](https://www.typescriptlang.org/) mithilfe des Frameworks [Angular](https://angular.io/) geschrieben. Zunächst werden in diesem Abschnitt die wesentlichen Frameworks und ihre Rolle im Frontend beschrieben. Anschließend wird die Projektstruktur vorgestellt. Dabei werden die einzelnen Elemente der Komponenten, Ressourcen und Services näher erläutert. Nach Erläuterung der Projektstruktur folgt ein Designabschnitt, der beschreibt, welches Designsystem für das Frontend verwendet wird. Am Ende wird das Frontend oder die Webplattform präsentiert und ein Ausblick für die Zukunft gegeben.
+Das Frontend basiert auf das Repository [ptb-web-client](https://github.com/Archi-Lab/ptb-web-client) und ist in der Programmiersprache [TypeScript](https://www.typescriptlang.org/) mithilfe des Frameworks [Angular](https://angular.io/) geschrieben. Zunächst werden in diesem Abschnitt die wesentlichen Frameworks und ihre Rolle im Frontend beschrieben. Anschließend wird die Projektstruktur vorgestellt. Dabei werden die einzelnen Elemente der Komponenten, Ressourcen und Services näher erläutert. Nach Erläuterung der Projektstruktur folgt ein Designabschnitt, der beschreibt, welches Designsystem für das Frontend verwendet wird. Am Ende wird das Frontend bzw. die Webplattform präsentiert und ein Ausblick für die Zukunft gegeben.
 
 
 ## Frameworks
-Lorem Ipsum
+Im Frontend werden hauptsächlich die beiden Frameworks [Angular](https://angular.io/) und [Angular 4 HAL](https://www.npmjs.com/package/angular4-hal) verwendet. Beide werden in den folgenden zwei Abschnitten näher behandelt.
 
 ### Angular
-Lorem Ipsum
+[Angular](https://angular.io/) ist ein TypeScript-basiertes Front-End-Webapplikationsframework, die als Rahmenbedingung festgelegt und von der vorherigen Guided Project Gruppe für die Entwicklung der Projekt- und Themenbörse verwendet wurde. Im anbetracht dessen verwendeten wir für die Neuentwicklung der Webplattform weiterhin denselben genannten Framework. Der Grund für die Neuentwicklung der Projekt- und Themenbörse wurde bereits im [Entscheidungsprotokoll](https://github.com/Archi-Lab/ptb-documentation/wiki/Entscheidungsprotokoll) festgehalten. Die genaue Angular Version die wir bei der Entwicklung des Frontends verwendet haben ist 7.1.4.
 
 ### Angular 4 HAL
 Lorem Ipsum
