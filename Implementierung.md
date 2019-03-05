@@ -36,14 +36,14 @@ Im Frontend werden hauptsächlich die beiden Frameworks [Angular](https://angula
 Das Frontend besteht hauptsächlich aus den drei Elementen: [Komponenten](https://angular.io/guide/architecture-components), Ressourcen und [Services](https://angular.io/tutorial/toh-pt4). Komponenten repräsentieren und kontrollieren einen festgelegten Bereich der Nutzersicht. Services werden hauptsächlich dazu verwendet, um externe Daten für Ressourcen zu erhalten, damit diese durch die Komponenten in der Nutzersicht angezeigt werden können. Die Komponenten, Ressourcen und Services, die wir bei uns im Frontend verwenden, und deren Kommunikation zueinander werden in den nächsten drei Abschnitten näher behandelt.
 
 Die Ordner- bzw. Projektstruktur des Frontends (Verzeichnis /app) ist wie folgt aufgebaut:
-* components (Enthält alle Komponenten)
+* **components** (Enthält alle Komponenten)
   * _Komponente_ (Eine bestimmte Komponente, die aus einem TypeScript-, SCSS-, HTML- und Test-File besteht)
   * ...
-* core (Enthält Kern Komponenten wie bspw. Header und Footer, und Services)
+* **core** (Enthält alle Komponenten, Services und andere Funktionalitäten, von denen in der gesamten App nur eine einzige Instanz (Singleton) existiert)
   * _Kern Komponente_
   * ...
   * services (Enthält alle Services)
-* shared (Enthält Files die von allen Klassen verwendet werden können)
+* **shared** (Enthält alle Komponenten, Direktiven, Pipes und Modelle, die über die gesamte Anwendung hinweg geteilt werden (außer Singletons))
   * hal-resources (Enthält alle Resourcen)
   * ...
 
