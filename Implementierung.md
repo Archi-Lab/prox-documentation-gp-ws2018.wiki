@@ -41,8 +41,8 @@ Die Ordner- bzw. Projektstruktur des Frontends (Verzeichnis /app) ist wie folgt 
   * ...
 * core (Enthält Kern Komponenten wie bspw. Header und Footer, und Services)
   * _Kern Komponente_
-  * services (Enthält alle Services)
   * ...
+  * services (Enthält alle Services)
 * shared (Enthält Files die von allen Klassen verwendet werden können)
   * hal-resources (Enthält alle Resourcen)
   * ...
