@@ -47,7 +47,7 @@ Um alle Diagramme in unserem Projekt zu zeichnen verwendeten wir [draw.io](https
 Da die Anzahl der Entwickler (drei Teammitglieder) zu Beginn des Projekts eindeutig war, konnten wir schon früh genug entscheiden, wie wir unsere Aufgaben verwalten würden. Wir entschieden uns einen Whiteboard (inkl. Karten und Marker) dafür zu nehmen. Die wichtigsten Anforderungen, die wir damit zu erfüllen versuchten waren die Plansichtbarkeit, Face-2-Face-Kommunikation und Engagement jedes Teammitglieds. Einer der größten Vorteile Aufgaben mit einem Whiteboard zu verwalten, ist die persönliche Zusammenarbeit, die bei kollokierten Teams besonders unterstützt wird. Außerdem bot sich das an ein Whiteboard für unsere Teamarbeit zu verwenden, da wir als [Randbedingung](https://github.com/Archi-Lab/ptb-documentation/wiki/Randbedingungen) für das Teamprozess [Scrum](https://www.scrumguides.org/) verwendeten. [Hier](https://github.com/Archi-Lab/ptb-documentation/wiki/Teamprozess) befindet sich eine Abbildung unseres Whiteboards als Verwaltungsprozess unserer Aufgaben.
 
 
-## Entwicklung der Weboberfläche mittels Angular
+## Neuentwicklung der Weboberfläche mittels Angular
 ....
 
 ## Containerisierung durch Docker
