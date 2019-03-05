@@ -8,6 +8,12 @@ Hier wurden keine Entscheidungen vom Entwicklungsteam getroffen, da die Architek
 # Designentscheidungen
 Im Prozess des Softwaredesigns, werden unterschiedliche Muster und Prinzipien auf Codebasis betrachtet. Hierzu gehören Überlegungen im Umfang von Modulen, Klassen, Funktionszweck usw. Als Beispiel soll das [SOLID Prinzip](https://en.wikipedia.org/wiki/SOLID) hier aufgeführt werden. Beantwortet die Frage von „wie“ die einzelnen Komponenten des Systems entwickelt werden sollen.  
 
+## Neuentwicklung der Weboberfläche
+Da wir als Team festgelegt haben, den kompletten Backend-Bereich (Module, Projekte und Studiengänge) neu zu implementieren, haben wir uns demnach auch entschlossen, die Webplattform neu zu entwickeln. Eine Neuentwicklung statt der Anpassung des alten Webplattforms war für uns sinnvoller aufgrund der folgenden drei Aspekte:
+1. Das Angular 4 HAL Framework war aufgrund eines Fehlers seitens Angular 4 HAL nicht Ordnungsgemäß im Frontend hinzugefügt. Der Fehler ist mittlerweile im neuen Frontend behoben.
+2. Die Nutzer-Komponente im Frontend erfüllte keinen Zweck.
+3. Ziel war es zunächst ein MVP für das neue Modul/Studiengang-Backend zu erzeugen und später für das neue Projekt-Backend.
+
 ## Komplette Neuentwicklung von Backend und Frontend
 Lore Ipsum
 
@@ -50,19 +56,11 @@ Um alle Diagramme in unserem Projekt zu zeichnen verwendeten wir [draw.io](https
 Da die Anzahl der Entwickler (drei Teammitglieder) zu Beginn des Projekts eindeutig war, konnten wir schon früh genug entscheiden, wie wir unsere Aufgaben verwalten würden. Wir entschieden uns einen Whiteboard (inkl. Karten und Marker) dafür zu nehmen. Die wichtigsten Anforderungen, die wir damit zu erfüllen versuchten waren die Plansichtbarkeit, Face-2-Face-Kommunikation und Engagement jedes Teammitglieds. Einer der größten Vorteile Aufgaben mit einem Whiteboard zu verwalten, ist die persönliche Zusammenarbeit, die bei kollokierten Teams besonders unterstützt wird. Außerdem bot sich das an ein Whiteboard für unsere Teamarbeit zu verwenden, da wir als [Randbedingung](https://github.com/Archi-Lab/ptb-documentation/wiki/Randbedingungen) für das Teamprozess [Scrum](https://www.scrumguides.org/) verwendeten. [Hier](https://github.com/Archi-Lab/ptb-documentation/wiki/Teamprozess) befindet sich eine Abbildung unseres Whiteboards als Verwaltungsprozess unserer Aufgaben.
 
 
-## Neuentwicklung der Weboberfläche mittels Angular
-Da wir als Team festgelegt haben, den kompletten Backend-Bereich (Module, Projekte und Studiengänge) neu zu implementieren, haben wir uns demnach auch entschlossen, die Webplattform neu zu entwickeln. Eine Neuentwicklung statt der Anpassung des alten Webplattforms war für uns sinnvoller aufgrund der folgenden drei Aspekte:
-1. Das Angular 4 HAL Framework war aufgrund eines Fehlers seitens Angular 4 HAL nicht Ordnungsgemäß im Frontend hinzugefügt. Der Fehler ist mittlerweile im neuen Frontend behoben.
-2. Die Nutzer-Komponente im Frontend erfüllte keinen Zweck.
-3. Ziel war es zunächst ein MVP für das neue Modul/Studiengang-Backend zu erzeugen und später für das neue Projekt-Backend.
-
+## Kommunikation zwischen dem Frontend und Backend mittels Angular 4 HAL Framework
 Angular wurde als Rahmenbedingung für die Entwicklung der Weboberfläche festgelegt. Wir haben uns jedoch für die Kommunikation zwischen dem Frontend und Backend für das Angular 4 HAL Framework entschieden, da es unter anderem viele Methoden bereitstellt und eine einfache Abbildung der Relationen zwischen Entities im Frontend erlaubt.
 
 ## Containerisierung durch Docker
 Moderne Webanwendungen, die einen Microservice-Architekturstil verfolgen, bedürfen eine leichtgewichtige Containerlösung, um möglichst voneinander entkoppelten Microservices (bspw. [Module Service](https://github.com/Archi-Lab/ptb-module-service)) in Betrieb zu nehmen. Diese leichtgewichtige Variante einer Ausführungsumgebung bietet vor allem den Vorteil gegenüber andere Varianten wie z. B. Virtuelle Maschinen, dass es kein komplettes Betriebssystem simulieren muss, um die jeweiligen Anwendungen oder Diensten auszuführen. Während Virtuelle Maschinen die Hardware „virtualisiert“, abstrahieren Container das Betriebssystem. Containers existieren lediglich, um einzelne Anwendungen auszuführen. [Docker](https://www.docker.com/why-docker) gilt als Synonym von Containern, und da es Open-Source ist, konnte wir als Studenten diese Technologie ohne größeren Aufwand nehmen und auf unserem Projekt verwenden. 
-
-## Erzeugung von Backend-Applikationen mit Spring Boot
-....
 
 ## Objekt-orientiertes Programmieren mit Java
 Uns für [Java](https://www.oracle.com/technetwork/java/javase/overview/java8-2100321.html) als Programmiersprache zu entscheiden fiel nicht schwer. Schon seit Anfang unseres Bachelor- und Masterstudiums lernten wir die Konzepte dieser Sprache und wandten es an unterschiedlichen Projekten an. Es ist das de facto Standard für objekt-orientiertes Programmieren, da es schon seit geraumer Zeit im [TIOBE Index](https://www.tiobe.com/tiobe-index/) auf erster Stelle der meist angewendeten Programmiersprachen herrscht. Zusätzlich genießt Java eine erstklassige Unterstützung in den von uns angewendeten [Spring Framework](https://spring.io/), womit produktionsreife Anwendungen komfortabel entwickelt werden können.
