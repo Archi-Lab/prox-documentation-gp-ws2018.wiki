@@ -54,7 +54,7 @@ Da die Anzahl der Entwickler (drei Teammitglieder) zu Beginn des Projekts eindeu
 Da wir als Team festgelegt haben, den kompletten Backend-Bereich (Module, Projekte und Studiengänge) neu zu implementieren, haben wir uns demnach auch entschlossen, die Webplattform neu zu entwickeln. Eine Neuentwicklung statt der Anpassung des alten Webplattforms war für uns sinnvoller aufgrund der folgenden drei Aspekte:
 1. Das Angular 4 HAL Framework war aufgrund eines Fehlers seitens Angular 4 HAL nicht Ordnungsgemäß im Frontend hinzugefügt. Der Fehler ist mittlerweile im neuen Frontend behoben.
 2. Die Nutzer-Komponente im Frontend erfüllte keinen Zweck.
-3. Ziel war es zunächst ein MVP für das Modul/Studiengang-Backend zu erzeugen und später für das Projekt-Backend.
+3. Ziel war es zunächst ein MVP für das neue Modul/Studiengang-Backend zu erzeugen und später für das neue Projekt-Backend.
 
 Angular wurde als Rahmenbedingung für die Entwicklung der Weboberfläche festgelegt. Wir haben uns jedoch für die Kommunikation zwischen dem Frontend und Backend für das Angular 4 HAL Framework entschieden, da es unter anderem viele Methoden bereitstellt und eine einfache Abbildung der Relationen zwischen Entities im Frontend erlaubt.
 
