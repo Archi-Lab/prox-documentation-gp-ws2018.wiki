@@ -50,7 +50,9 @@ Die Ordner- bzw. Projektstruktur des Frontends (Verzeichnis /app) ist wie folgt 
 ### Komponenten
 Im Frontend verwenden wir die folgenden neun Komponenten:
 * home (Startseite)
+  * Zweck und Aufgabe: Zeigt statische Informationen über die Projekt- und Themenbörse an
 * project-details (Detail-Ansicht der Projekte)
+  * Zweck und Aufgabe: Zeigt statische Informationen über die Projekt- und Themenbörse an
 * project-dialog (Pop-Up Fenster bei der Projekterstellung)
 * project-list (Projektseite)
 * study-course-details (Detail-Ansicht der Studiengänge)
@@ -88,10 +90,10 @@ Für die Implementierung der einzelnen Services verwendeten wir das Angular 4 HA
 **Implementierung des Study-Course-Service mittels Angular 4 HAL:**
 ![studycourse-service](https://i.imgur.com/XVjNXvU.png)
 
-Eigene Filter-Methoden im Backend werden ebenfalls mit Hilfe Angular 4 HAL im Frontend aufgerufen, wie es bei der obigen dargestellten Methode findByAcademicDegree zusehen ist. Insgesamt besitzen wir im Backend zwei Filter-Methoden, und demnach auch zwei Methoden für den Zugriff im Frontend, und zwar, findByAcademicDegree (Filterung der Studiengänge nach dem Akademischen Grad) und findByStatus (Filterung der Projekte nach deren Status).
+Eigene Filter-Methoden im Backend werden ebenfalls mit Hilfe Angular 4 HAL im Frontend aufgerufen, wie es bei der obigen dargestellten Methode findByAcademicDegree zusehen ist. Insgesamt besitzen wir im Backend zwei Filter-Methoden, und demnach auch zwei Methoden für den Zugriff im Frontend, und zwar, findByAcademicDegree (Filterung der Studiengänge nach dem akademischen Grad) und findByStatus (Filterung der Projekte nach deren Status).
 
 ### Kommunikation zwischen den Elementen
-komponenten aufgaben oben hinzufügen (filterung)
+
 
 ## Design
 Lorem Ipsum
