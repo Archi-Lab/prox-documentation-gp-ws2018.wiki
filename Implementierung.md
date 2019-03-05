@@ -53,10 +53,10 @@ Im Frontend verwenden wir die folgenden neun Komponenten:
 * **project-details** (Detail-Ansicht der Projekte)
 * **project-dialog** (Pop-Up Fenster bei der Projekterstellung)
 * **project-list** (Projektseite)
-* **study-course-details (Detail-Ansicht der Studiengänge)
-* **study-course-list (Studiengangseite)
-* **footer
-* **header
+* **study-course-details** (Detail-Ansicht der Studiengänge)
+* **study-course-list** (Studiengangseite)
+* **footer**
+* **header**
 * **app** (Vom Angular Framework festgelegte Hauptkomponente)
 
 Der Zugriff auf die einzelnen Komponenten geschieht übers [Routing](https://angular.io/tutorial/toh-pt5). Damit kann über die Webplattform dynamisch navigiert werden. Da project-dialog ein Pop-Up Fenster ist, wird dieser mit Hilfe MatDialog in project-list aufgerufen. Mit dem MatDialog-Service können Pop-Up Fenster mit Material Design-Stilen und -Animationen geöffnet werden. Der Footer wurde erzeugt, besitzt jedoch noch keinen Inhalt. Der Header wird durchgängig auf jeder Seite verwendet. Der Zweck, Nutzen und die Aufgabe der einzelnen Komponenten werden im unteren Abschnitt "Ergebnis" beschrieben.
@@ -104,7 +104,7 @@ Lorem Ipsum
 
 
 ## Ergebnis
-Lorem Ipsum
+Zweck, Nutzen und Aufgabe der Komponenten mit Bilder
 
 ### Startseite
 Lorem Ipsum
