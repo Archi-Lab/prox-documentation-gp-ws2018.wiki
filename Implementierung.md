@@ -37,10 +37,10 @@ Das Frontend besteht hauptsächlich aus den drei Elementen: [Komponenten](https:
 
 Die Ordner- bzw. Projektstruktur des Frontends (Verzeichnis /app) ist wie folgt aufgebaut:
 * components (Enthält alle Komponenten)
-  * <Komponente> (Eine bestimmte Komponente, die aus einem TypeScript-, SCSS-, HTML- und Test-File besteht)
+  * _Komponente_ (Eine bestimmte Komponente, die aus einem TypeScript-, SCSS-, HTML- und Test-File besteht)
   * ...
 * core (Enthält Kern Komponenten wie bspw. Header und Footer, und Services)
-  * <Kern Komponente>
+  * _Kern Komponente_
   * services (Enthält alle Services)
   * ...
 * shared (Enthält Files die von allen Klassen verwendet werden können)
