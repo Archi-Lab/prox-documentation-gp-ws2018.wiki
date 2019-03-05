@@ -51,7 +51,12 @@ Da die Anzahl der Entwickler (drei Teammitglieder) zu Beginn des Projekts eindeu
 
 
 ## Neuentwicklung der Weboberfläche mittels Angular
-....
+Da wir als Team festgelegt haben, den kompletten Backend-Bereich (Module, Projekte und Studiengänge) neu zu implementieren, haben wir uns demnach auch entschlossen, die Webplattform neu zu entwickeln. Eine Neuentwicklung statt der Anpassung des alten Webplattforms war für uns sinnvoller aufgrund der folgenden drei Aspekte:
+1. Das Angular 4 HAL Framework war aufgrund eines Fehlers seitens Angular 4 HAL nicht Ordnungsgemäß im Frontend hinzugefügt. Der Fehler ist mittlerweile im neuen Frontend behoben.
+2. Die Nutzer-Komponente im Frontend erfüllte keinen Zweck.
+3. Ziel war es zunächst ein MVP für das Modul/Studiengang-Backend zu erzeugen und später für das Projekt-Backend.
+
+Angular wurde als Rahmenbedingung für die Entwicklung der Weboberfläche festgelegt. Wir haben uns jedoch für die Kommunikation zwischen dem Frontend und Backend für das Angular 4 HAL Framework entschieden, da es unter anderem viele Methoden bereitstellt und eine einfache Abbildung der Relationen zwischen Entities im Frontend erlaubt.
 
 ## Containerisierung durch Docker
 Moderne Webanwendungen, die einen Microservice-Architekturstil verfolgen, bedürfen eine leichtgewichtige Containerlösung, um möglichst voneinander entkoppelten Microservices (bspw. [Module Service](https://github.com/Archi-Lab/ptb-module-service)) in Betrieb zu nehmen. Diese leichtgewichtige Variante einer Ausführungsumgebung bietet vor allem den Vorteil gegenüber andere Varianten wie z. B. Virtuelle Maschinen, dass es kein komplettes Betriebssystem simulieren muss, um die jeweiligen Anwendungen oder Diensten auszuführen. Während Virtuelle Maschinen die Hardware „virtualisiert“, abstrahieren Container das Betriebssystem. Containers existieren lediglich, um einzelne Anwendungen auszuführen. [Docker](https://www.docker.com/why-docker) gilt als Synonym von Containern, und da es Open-Source ist, konnte wir als Studenten diese Technologie ohne größeren Aufwand nehmen und auf unserem Projekt verwenden. 
