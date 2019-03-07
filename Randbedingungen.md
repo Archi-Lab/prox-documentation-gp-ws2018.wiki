@@ -8,13 +8,14 @@ In einem Hochschulkontext ist es wichtig Softwaresysteme so zu entwickeln, dass 
 # Teamprozess
 Vorgabe: **Scrum**
 
-Bei der Durchführung eines Projekts, hilft es enorm sich auf einem Arbeits- oder Teamprozess zu einigen, um die Produktivität des Teams und die Qualität des Softwareprodukts zu steigern. Zusätzlich mussten Arbeitspakete genau geplant und organisiert werden. In einem [agilen](https://agilemanifesto.org/) Softwareprojekt, können mehrere Vorgehensmodelle wie z. B. „[Scrum](https://www.scrumguides.org/)“ oder „Kanban“ angewendet werden. Im Falle von Scrum, konnte wertvolles Feedback von allen involvierten Stakeholdern in kürzere Feedback-Zyklen gesammelt werden. Unter anderem verhinderte es Blindleistungen und das Entwicklerteam konnte sich iterativ nach jedem Zyklus mit ändernden Anforderungen sich ggf. neu ausrichten. Auf folgender Seite, gehen wir näher darauf ein wie wir Scrum in unserem Projekt handhabten.
+Bei der Durchführung eines Projekts, hilft es enorm sich auf einem Arbeits- oder Teamprozess zu einigen, um die Produktivität des Teams und die Qualität des Softwareprodukts zu steigern. Zusätzlich müssen Arbeitspakete genau geplant und organisiert werden. In einem [agilen](https://agilemanifesto.org/) Softwareprojekt, können mehrere Vorgehensmodelle wie z. B. „[Scrum](https://www.scrumguides.org/)“ oder „Kanban“ angewendet werden. Im Falle von Scrum, kann wertvolles Feedback von allen involvierten Stakeholdern in kürzere Feedback-Zyklen gesammelt werden. Unter anderem verhinderte es Blindleistungen und das Entwicklerteam konnte iterativ nach jedem Zyklus mit ändernden Anforderungen sich ggf. neu ausrichten. Auf folgender Seite, gehen wir näher darauf ein wie wir Scrum in unserem Projekt handhabten.
 
 # Arbeitstage
 Vorgabe: **Zwei feste Arbeitstermine in der Woche, an den alle Teammitglieder präsent sein müssen**
 
-lalalalala
+In einem Projekt komplexer Aufgaben ist es besonders wichtig dabei Information zwischen den Teammitgliedern so effektiv wie möglich kommunizieren zu können. Nach der [Medienreichhaltigskeitstheorie](https://en.wikipedia.org/wiki/Media_richness_theory) (engl. _Media richness theory_), ist Face-to-face-Kommunikation am effektivsten, um solch ein Kommunikationsvorhaben zu optimieren. Deswegen wurde sinnvollerweise vor Start dieses Projekts festgelegt wie viele und welche Tage in der Woche das Entwicklerteam sich treffen würde, um die bevorstehende Arbeit zu leisten. Alle involvierten Parteien einigten sich auf zwei Arbeitstage in der Woche. Die folgende Tabelle zeigt unseren genauen Arbeitstagen:
 
+![Zeitplan](https://github.com/Archi-Lab/ptb-documentation/blob/master/images/Zeitplan.png)
 
 ## Erzeugung von Backend-Applikationen mit Spring Boot
 ....
