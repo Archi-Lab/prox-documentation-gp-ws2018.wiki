@@ -21,7 +21,7 @@ Da wir als Team festgelegt haben, den kompletten Backend-Bereich (Module, Projek
 2. Die Nutzer-Komponente im Frontend erfüllte keinen Zweck.
 3. Ziel war es zunächst ein MVP für das neue Modul/Studiengang-Backend zu erzeugen und später für das neue Projekt-Backend.
 
-## Komplette Neuentwicklung von Backend und Frontend
+## Neuentwicklung der Microservices
 Lore Ipsum
 
 ## Alte HoPS-API statt neue verwenden
