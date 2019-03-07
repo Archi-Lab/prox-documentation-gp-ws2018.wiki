@@ -1,4 +1,4 @@
-Zu Beginn unseres Projekts, wurden Randbedingungen d. h. Eingrenzungen aufgestellt, bei dem Auftragggeber, Product Owner (siehe unten) und Entwicklerteam involviert waren. Drei wichtige Vorgaben wurden hier deutlich: _Softwarearchitektur_, _Teamprozess_ und _Arbeitstage_.
+Zu Beginn unseres Projekts, wurden Randbedingungen d. h. Eingrenzungen aufgestellt, bei dem Auftragggeber, Product Owner, Entwicklerteam und Scrum Master (siehe [Scrum-Rollen](https://github.com/Archi-Lab/ptb-documentation/wiki/Teamprozess)) involviert waren. Drei wichtige Vorgaben wurden hier deutlich: _Softwarearchitektur_, _Teamprozess_ und _Arbeitstage_.
 
 # Softwarearchitektur
 Vorgabe: **Microservice-Architekturstil**
