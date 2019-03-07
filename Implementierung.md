@@ -132,14 +132,31 @@ Bei der Entwicklung des Frontends wurde auf ein [Responsive Design](https://wiki
 Zweck, Nutzen und Aufgabe der Komponenten mit Bilder. dynamische filterung nach name speziell
 
 ### Startseite
-Lorem Ipsum
+
+**Startseite:**
+![startseite](https://i.imgur.com/xNPvvRN.png)
+
+**Sidebar:**
+![sidebar](https://i.imgur.com/kxnPhgL.png)
 
 ### Projekte
-Lorem Ipsum
+
+**Liste aller Projekte:**
+![projektliste](https://i.imgur.com/p1ShMWd.png)
+
+**Detailansicht eines Projekts:**
+![projektdetails](https://i.imgur.com/PKv4Fcd.png)
+
+**Projekterstellung:**
+![projekterstellung](https://i.imgur.com/kFb18gc.png)
 
 ### Module und Studiengänge
-Lorem Ipsum
 
+**Liste aller Studiengänge:**
+![studiengaenge](https://i.imgur.com/UtO3VmB.png)
+
+**Detailansicht eines Studiengangs:**
+![studiengangdetails](https://i.imgur.com/9vyHwMu.png)
 
 ## Ausblick
 Lorem Ipsum
