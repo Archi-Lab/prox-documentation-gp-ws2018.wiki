@@ -1,4 +1,3 @@
-# Infrastruktur
 Lorem Ipsum
 
 ## Service Discovery
