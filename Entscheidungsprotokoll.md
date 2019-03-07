@@ -24,6 +24,9 @@ Lorem Ipsum
 ## Eindeutige Identifikation unserer Domänenobjekte mittels UUID
 Lorem Ipsum
 
+## Frontend-Design anhand von Material Design
+Lorem Ipsum
+
 ## Coding-Styleguides
 Für die UI haben wir uns entschieden das [Angular Styleguide](https://angular.io/guide/styleguide) zu verwenden. Für die Domänenobjekte, die in Java unter der IntelliJ IDEA programmiert wurden, wurde folgender [Codestyle](https://github.com/Archi-Lab/ptb-codestyle) verwendet.
 
