@@ -111,12 +111,15 @@ Die drei genannten Schritte erläutern die Hauptkommunikationsart in unserem Fro
 In diesem Abschnitt wird auf Material- und Responsive Design eingegangen, da wir beide Methodiken in unserem Frontend verwendet haben. Dabei wird nicht jede Einzelheit beschrieben, sondern nur die nennenswerten die zu berücksichtigen sind.
 
 ### Material Design
-Das Design des Frontends basiert fast vollständig auf das [Material Design für Angular](https://material.angular.io/) von Google. Wir haben uns für das Material Design entscheiden, weil diese direkt vom Angular Framework unterstützt wird und uns viel CSS-Arbeit abnimmt. UI-Elemente die nicht auf das Material Design basieren, sind die Titel und Status-Tags (Laufend, Abgeschlossen, Geplant) eines Projekts. Diese wurden selbstständig mittels CSS designed. Zu den besonderen Material Design Komponenten, die wir im Frontend verwendet haben, zählen:
+Das Design des Frontends basiert fast vollständig auf das [Material Design für Angular](https://material.angular.io/) von Google. Wir haben uns für das Material Design entscheiden, weil diese direkt vom Angular Framework unterstützt wird und uns viel CSS-Arbeit abnimmt. UI-Elemente, die nicht auf das Material Design basieren, sind die Titel und Status-Tags (Laufend, Abgeschlossen, Geplant) eines Projekts. Diese wurden selbstständig mittels CSS designed. Zu den besonderen Material Design Komponenten, die wir im Frontend verwendet haben, zählen:
 * [Material Card](https://material.angular.io/components/card/overview)
+Für die Darstellung der Informationen auf jeder Seite (bspw. die Liste aller Projekte oder die Detailansicht eines Studiengangs) des Frontends wurden Material Cards verwendet. Diese boten sich aufgrund derer Zusatzelemente (Title, Subtitle, Content etc.) idealerweise an.
 
 * [Material Form Field](https://material.angular.io/components/form-field/overview) mittels [Reactive Forms](https://angular.io/guide/reactive-formas)
 
 * [Material Dialog](https://material.angular.io/components/dialog/overview)
+
+Weiterhin ist anzumerken, dass einige Material Design Komponenten, wie beispielsweise [Material Buttons](https://material.angular.io/components/button/overview) und Material Cards mittels CSS aufgrund des Aussehens designtechnisch angepasst worden sind.
 
 ### Responsive Design
 Lorem Ipsum
