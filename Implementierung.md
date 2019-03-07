@@ -111,7 +111,7 @@ Die drei genannten Schritte erläutern die Hauptkommunikationsart in unserem Fro
 In diesem Abschnitt wird auf Material- und Responsive Design eingegangen, da wir beide Methodiken in unserem Frontend verwendet haben. Dabei wird nicht jede Einzelheit beschrieben, sondern nur die nennenswerten die zu berücksichtigen sind.
 
 ### Material Design
-Das Design des Frontends basiert fast vollständig auf das [Material Design für Angular](https://material.angular.io/) von Google. Wir haben uns für das Material Design entscheiden, weil diese direkt vom Angular Framework unterstützt wird und uns viel CSS-Arbeit abnimmt. UI-Elemente, die nicht auf das Material Design basieren, sind die Titel und Status-Tags (Laufend, Abgeschlossen, Geplant) eines Projekts. Diese wurden selbstständig mittels CSS designed. Zu den besonderen Material Design Komponenten, die wir im Frontend verwendet haben, zählen:
+Das Design des Frontends basiert fast vollständig auf das [Material Design für Angular](https://material.angular.io/) von Google. Wir haben uns für das Material Design entscheiden, weil diese direkt vom Angular Framework unterstützt wird und uns viel CSS-Arbeit abnimmt. UI-Elemente, die nicht auf das Material Design basieren, sind die Titel, Status-Tags (Laufend, Abgeschlossen, Geplant) eines Projekts und der Header. Diese wurden selbstständig mittels CSS designed. Zu den besonderen Material Design Komponenten, die wir im Frontend verwendet haben, zählen:
 * **[Material Card](https://material.angular.io/components/card/overview):**
 Für die Darstellung der Informationen auf jeder Seite (bspw. die Liste aller Projekte oder die Detailansicht eines Studiengangs) des Frontends wurden Material Cards verwendet. Diese boten sich aufgrund derer Zusatzelemente (Title, Subtitle, Content etc.) idealerweise an.
 
@@ -119,16 +119,18 @@ Für die Darstellung der Informationen auf jeder Seite (bspw. die Liste aller Pr
 Die Dateneingabe bei der Projekterstellung geschieht mittels eines Material Form Fields. Dabei wird der Reactive Form Ansatz von Angular verwendet. Anhand des Ansatzes führen wir die Validierung der Nutzereingaben durch und greifen auf die eingegebenen Daten zu, um daraus ein Projekt zu erstellen. Die Validierung geschieht dabei dynamisch. Das heißt, dass die Form-Felder auf Echtzeit überprüft werden, bevor ein Projekt erstellt werden kann.
 
 * **[Material Dialog](https://material.angular.io/components/dialog/overview):**
-validierung
+Um die Seite bei der Projekterstellung nicht zu wechseln, wird ein Material Dialog für die Darstellung der Projekterstellungs-Komponente (project-dialog) verwendet. Diesem können Argumente, wie Höhe und Breite des Fensters, übergeben werden. In unserem Fall haben wir die Autofokussierung ausgestellt, damit der Abbrechen-Button nicht bei der Öffnung des Fensters automatisch fokussiert wird.
 
 * **[Material Sidenav](https://material.angular.io/components/sidenav/overview):**
+Der Sidebar aus dem Frontend basiert auf die Material Sidenav Komponente.
 
 Weiterhin ist anzumerken, dass einige Material Design Komponenten, wie beispielsweise [Material Buttons](https://material.angular.io/components/button/overview) und Material Cards mittels CSS aufgrund des Aussehens designtechnisch angepasst worden sind.
 
 ### Responsive Design
 Lorem Ipsum
 sidebar
-media types
+media types (cards)
+icon titel
 
 
 
