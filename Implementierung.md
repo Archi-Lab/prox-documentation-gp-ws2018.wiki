@@ -108,13 +108,22 @@ Die beiden oberen Schritte sind in der folgenden Abbildung dargestellt:
 Die drei genannten Schritte erläutern die Hauptkommunikationsart in unserem Frontend zwischen den Komponenten, Ressourcen und Services.
 
 ## Design
-Lorem Ipsum
+In diesem Abschnitt wird auf Material- und Responsive Design eingegangen, da wir beide Methodiken in unserem Frontend verwendet haben. Dabei wird nicht jede Einzelheit beschrieben, sondern nur die nennenswerten die zu berücksichtigen sind.
 
 ### Material Design
-Lorem Ipsum
+Das Design des Frontends basiert fast vollständig auf das [Material Design für Angular](https://material.angular.io/) von Google. Wir haben uns für das Material Design entscheiden, weil diese direkt vom Angular Framework unterstützt wird und uns viel CSS-Arbeit abnimmt. UI-Elemente die nicht auf das Material Design basieren, sind die Titel und Status-Tags (Laufend, Abgeschlossen, Geplant) eines Projekts. Diese wurden selbstständig mittels CSS designed. Zu den besonderen Material Design Komponenten, die wir im Frontend verwendet haben, zählen:
+* [Material Card](https://material.angular.io/components/card/overview)
+
+* [Material Form Field](https://material.angular.io/components/form-field/overview) mittels [Reactive Forms](https://angular.io/guide/reactive-formas)
+
+* [Material Dialog](https://material.angular.io/components/dialog/overview)
 
 ### Responsive Design
 Lorem Ipsum
+sidebar
+media types
+
+
 
 
 ## Ergebnis
