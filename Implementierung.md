@@ -144,6 +144,9 @@ Lorem Ipsum
 ## Ausblick
 Lorem Ipsum
 footer implementieren
+studydirection und parentstudycourse
+eigene modulliste und module von studiengänge darauf verlinken
+je nach änderung des backends frontend weiterhin anpassen
 
 ### Offene Probleme
 Lorem Ipsum
