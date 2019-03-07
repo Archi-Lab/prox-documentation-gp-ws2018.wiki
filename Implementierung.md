@@ -112,12 +112,16 @@ In diesem Abschnitt wird auf Material- und Responsive Design eingegangen, da wir
 
 ### Material Design
 Das Design des Frontends basiert fast vollständig auf das [Material Design für Angular](https://material.angular.io/) von Google. Wir haben uns für das Material Design entscheiden, weil diese direkt vom Angular Framework unterstützt wird und uns viel CSS-Arbeit abnimmt. UI-Elemente, die nicht auf das Material Design basieren, sind die Titel und Status-Tags (Laufend, Abgeschlossen, Geplant) eines Projekts. Diese wurden selbstständig mittels CSS designed. Zu den besonderen Material Design Komponenten, die wir im Frontend verwendet haben, zählen:
-* [Material Card](https://material.angular.io/components/card/overview)
+* **[Material Card](https://material.angular.io/components/card/overview):**
 Für die Darstellung der Informationen auf jeder Seite (bspw. die Liste aller Projekte oder die Detailansicht eines Studiengangs) des Frontends wurden Material Cards verwendet. Diese boten sich aufgrund derer Zusatzelemente (Title, Subtitle, Content etc.) idealerweise an.
 
-* [Material Form Field](https://material.angular.io/components/form-field/overview) mittels [Reactive Forms](https://angular.io/guide/reactive-formas)
+* **[Material Form Field](https://material.angular.io/components/form-field/overview) mittels [Reactive Forms](https://angular.io/guide/reactive-formas):**
+Die Dateneingabe bei der Projekterstellung geschieht mittels eines Material Form Fields. Dabei wird der Reactive Form Ansatz von Angular verwendet. Anhand des Ansatzes führen wir die Validierung der Nutzereingaben durch und greifen auf die eingegebenen Daten zu, um daraus ein Projekt zu erstellen. Die Validierung geschieht dabei dynamisch. Das heißt, dass die Form-Felder auf Echtzeit überprüft werden, bevor ein Projekt erstellt werden kann.
 
-* [Material Dialog](https://material.angular.io/components/dialog/overview)
+* **[Material Dialog](https://material.angular.io/components/dialog/overview):**
+validierung
+
+* **[Material Sidenav](https://material.angular.io/components/sidenav/overview):**
 
 Weiterhin ist anzumerken, dass einige Material Design Komponenten, wie beispielsweise [Material Buttons](https://material.angular.io/components/button/overview) und Material Cards mittels CSS aufgrund des Aussehens designtechnisch angepasst worden sind.
 
@@ -130,7 +134,7 @@ media types
 
 
 ## Ergebnis
-Zweck, Nutzen und Aufgabe der Komponenten mit Bilder
+Zweck, Nutzen und Aufgabe der Komponenten mit Bilder. dynamische filterung nach name speziell
 
 ### Startseite
 Lorem Ipsum
