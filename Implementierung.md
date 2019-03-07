@@ -127,11 +127,14 @@ Der Sidebar aus dem Frontend basiert auf die Material Sidenav Komponente.
 Weiterhin ist anzumerken, dass einige Material Design Komponenten, wie beispielsweise [Material Buttons](https://material.angular.io/components/button/overview) und Material Cards mittels CSS aufgrund des Aussehens designtechnisch angepasst worden sind.
 
 ### Responsive Design
-Lorem Ipsum
-sidebar
+Bei der Entwicklung des Frontends wurde auf das [Responsive Design](https://wiki.selfhtml.org/wiki/HTML/Tutorials/responsive_Webdesign) geachtet. Dabei werden innerhalb einiger Komponenten, wie beispielsweise project-list (Liste aller Projekte) und project-dialog (Projekterstellung) sogenannte [Media Queries](https://wiki.selfhtml.org/wiki/CSS/Media_Queries) in den CSS-Dateien der Komponenten verwendet. Mithilfe Media Queries gestalten wir einige UI-Elemente (bspw. Fontgröße, Material Cards und -Buttons) auf Basis der Fenstergröße (Höhe und Breite) des Endgeräts um. Bei der Entwicklung des Responsive Designs wurde darauf geachtet, dass es insbesondere bei den beiden Webbrowsern [Firefox](https://www.mozilla.org/de/firefox/new/) und [Chrome](https://www.google.com/intl/de_ALL/chrome/) zu keinen Schwierigkeiten und Unterscheidungen kommt. 
+
+welche größen passt es momentan? 
+
+
 media types (cards)
 icon titel
-
+sidebar
 
 
 
