@@ -17,8 +17,12 @@ In einem Projekt komplexer Aufgaben ist es besonders wichtig dabei Information z
 
 ![Zeitplan](https://github.com/Archi-Lab/ptb-documentation/blob/master/images/Zeitplan.png)
 
-## Erzeugung von Backend-Applikationen mit Spring Boot
-....
+# Erzeugung von Backend-Applikationen
+Vorgabe: **Spring Boot**
 
-## Entwicklung der Weboberfläche mittels Angular
-...
+Entwickler sollten im Idealfall so schnell wie möglich damit anfangen Anwendungen zu entwickeln, statt sich mit der Komplexität von Konfigurationsdateien auseinanderzusetzen. Nach dem Softwaredesign-Paradigma „[Konvention vor Konfiguration](https://de.wikipedia.org/wiki/Konvention_vor_Konfiguration)“ wird dieser Aufwand an Konfiguration reduziert, um Applikationen wartbar zu gestalten. Die Entwickler müssten dann nur die Konventionen hinter einen Framework verstehen, um sofort mit dem Entwickeln von Softwarelösungen für Domänenprobleme loszulegen. [Spring](https://spring.io/projects/spring-boot) bietet solch eine eigensinnige Ansicht, um hauptsächlich Java-Applikationen zu erzeugen.
+
+## Entwicklung der Weboberfläche
+Vorgabe: **Angular**
+
+sdf
