@@ -1,11 +1,18 @@
 In diesem Abschnitt wurden wichtige Entscheidungen zu Architektur, Design und Technologie getroffen.
 
-# Architekturentscheidungen
+#### Inhalte auf dieser Seite 
+* [Architekturentscheidungen](#architekturentscheidungen)  
+* [Designentscheidungen](#designentscheidungen)  
+* [Technologieentscheidungen](#technologieentscheidungen)  
+
+***
+
+# Architekturentscheidungen <a name="architekturentscheidungen"/>
 Beim konzipieren einer Softwarearchitektur werden nicht-funktionale Anforderungen von wichtigen Stakeholdern wie z. B. Skalierbarkeit, Wartbarkeit, Wiederverwendbarkeit u. ä. in einer Abstraktion auf hoher Ebene eines Systems verwandelt. Auf dieser Ebene befinden sich vor allem technische und geschäftliche Erwartungen. Beantwortet hauptsächlich die Frage von „was“ für ein System entwickelt werden soll.
 
 Hier wurden keine Entscheidungen vom Entwicklungsteam getroffen, da die Architektur zu Anfang des Projekts schon von unserem Auftraggeber vorgegeben wurde (siehe „[Softwarearchitektur](https://github.com/Archi-Lab/ptb-documentation/wiki/Randbedingungen)“).
 
-# Designentscheidungen
+# Designentscheidungen <a name="designentscheidungen"/>
 Im Prozess des Softwaredesigns, werden unterschiedliche Muster und Prinzipien auf Codebasis betrachtet. Hierzu gehören Überlegungen im Umfang von Modulen, Klassen, Funktionszweck usw. Als Beispiel soll das [SOLID Prinzip](https://en.wikipedia.org/wiki/SOLID) hier aufgeführt werden. Beantwortet die Frage von „wie“ die einzelnen Komponenten des Systems entwickelt werden sollen.  
 
 ## Neuentwicklung der Weboberfläche
@@ -30,7 +37,7 @@ Lorem Ipsum
 ## Coding-Styleguides
 Für die UI haben wir uns entschieden das [Angular Styleguide](https://angular.io/guide/styleguide) zu verwenden. Für die Domänenobjekte, die in Java unter der IntelliJ IDEA programmiert wurden, wurde folgender [Codestyle](https://github.com/Archi-Lab/ptb-codestyle) verwendet.
 
-# Technologieentscheidungen
+# Technologieentscheidungen <a name="technologieentscheidungen"/>
 Während der Entscheidung was für ein System und wie das durch Code ausgedrückt wird stattfindet, werden Technologien dafür verwendet um diesen Wertschöpfungsprozess auf Entwickler- und Teamprozess-Ebene zu unterstützen. Diese Technologien sollen das Erledigen von den Aufgaben des Entwicklerteams erleichtern. Diese Beschreibung beschränkt sich hauptsächlich auf der Nutzung von digitalen Technologien. Dieser Abschnitt bewantwortet grundsätzlich die Frage „womit“ das System entwickelt werden soll.
 
 ## Migration von GitLab auf GitHub
