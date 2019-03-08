@@ -1,4 +1,13 @@
-# Vorhandene Artefakte
+Hier wird die Ausgangssituation erläutert, von dem wir, das Entwicklerteam, starteten. Es werden die _Artefakte_ erläutert, die an uns von der vorherigen Guided Project Gruppe weitergeben wurden. Zusätzlich wird diskutiert was aus _Nutzersicht_ möglich war und was für _Probleme_ wir bei der geplanten Weiterentwicklung begegneten.
+
+#### Inhalte auf dieser Seite 
+* [Vorhandene Artefakte](#vorhandene-artefakte)  
+* [Nutzersicht](#nutzersicht)  
+* [Probleme](#probleme)  
+
+***
+
+# Vorhandene Artefakte <a name="vorhandene-artefakte"/>
 Zu Beginn des Projekts standen folgende Artefakte für die weitere Entwicklung zur Verfügung:
 * Angular Web Application
 * Spring Boot Microservice für Projekte
@@ -12,7 +21,7 @@ Zu Beginn des Projekts standen folgende Artefakte für die weitere Entwicklung z
 
 ***
 
-# Nutzersicht
+# Nutzersicht <a name="nutzersicht"/>
 Aus Nutzersicht stellte sich die Projektbörse folgendermaßen dar:
 * Einstiegspunkt stellte die Übersichtsseite der Projekte dar.
 
@@ -68,7 +77,7 @@ Aus Nutzersicht stellte sich die Projektbörse folgendermaßen dar:
 
 ***
 
-# Probleme
+# Probleme <a name="probleme"/>
 * Projekte können zwar angelegt werden, bestehen aber bis jetzt nur aus einem Titel, einer Beschreibung und einem Status. Sie können nicht mit Modulen oder sonstigen relevanten Informationen (Professoren, Studiengänge, etc.) aus dem HoPS verknüpft werden.
 * Module werden zwar aus dem HoPS via REST geladen, jedoch spiegelt die Implementierung sehr stark das zugrunde liegende Datenbankschema des HoPS wieder. Es existieren Module, Studiengänge und eine Zwischentabelle für die m-zu-n-Beziehung inkl. beschreibendem Attribut der Beziehung)
 * Nutzer inkl. Rollen werden nur in Form von Testdaten statisch angelegt und können in der Webapplikation angezeigt werden. Es wird keinerlei nützliche Funktionalität angeboten, die man von einem Nutzer-/Rollensystem erwarten würde.
