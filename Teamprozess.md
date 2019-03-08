@@ -16,7 +16,7 @@ _das [ADV-Labor](http://www.gm.fh-koeln.de/advlabor/) war zum Zeitpunkt unseres 
 * **Einrichtung für lokale Entwicklung** - 
 _um Lokal im eigenen Rechner entwickeln zu können, ohne Netzwerk-erforderlichen Zugriff haben zu müssen, musste dies dementsprechend eingerichtet werden._
 * **Anti-Corruption Layer anlegen/umsetzen**
-_in einer komplexen Welt verschiedener Systeme, sind die Anforderungen eines Systems unterschiedlich zu den eines anderen. In unseren Fall, musste versucht werden so gut wie möglich mit den Entwicklern der HoPS-API zu klären, wie die Logik dessen System mit unseres zusammenarbeiten könnte. Im Extremfall mussten wir aber eine Schicht zwischen beiden Systemen bilden, um unser System vor unerwünschten Änderungen und Überlaufeffekte zu schützen_
+_in einer komplexen Welt verschiedener Systeme, sind die Anforderungen eines Systems unterschiedlich zu den eines anderen. In unseren Fall, musste versucht werden so gut wie möglich mit den Entwicklern der HoPS-API zu klären, wie die Logik dessen System mit unseres zusammenarbeiten könnte. Im Extremfall mussten wir aber eine Schicht zwischen beiden Systemen bilden, um unser System vor unerwünschten Änderungen und Überlaufeffekte zu schützen._
 * **usw.**
 
 # Sprint Backlog
