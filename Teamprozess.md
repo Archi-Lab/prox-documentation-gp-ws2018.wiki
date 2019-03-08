@@ -3,6 +3,7 @@ Um komplexe Produkte, insbesondere bei Software, zu entwickeln, ausliefern und z
 ![Whiteboard des PTB Teams](https://github.com/Archi-Lab/ptb-documentation/blob/master/images/PTB-Whiteboard.png)
 
 # Product Backlog
+Bei dem Initialtreffen mit Auftraggeber, Product Owner, Entwicklerteam und Scrum Master legten wir grobe Ziele fest, die bei Abschluss des Projekts mit in die Bewertung des Endprodukts fließen würden. Im Anschluss zu diesem Treffen, formulierte das Entwicklerteam zusammen mit Product Owner (Marco Reitano) und Scrum Master (Marc Schmidt) feingranulare Arbeitspakete, die für das gesamte Projekt relevant sein würden. Wichtig hier anzumerken, dass diese anfänglichen Arbeitspakete einen Initialbild der Anforderungen zu Beginn des Projekts darstellten, und während des gesamten Projekts Gegenstand von Änderungen sein würden. Ein „agiler“ Prozess bei der sich die Aufgaben iterativ zu den entwickelnden Anforderungen anpassten.
 
 # Sprint Backlog
 
