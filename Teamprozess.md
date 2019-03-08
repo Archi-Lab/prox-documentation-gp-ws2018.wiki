@@ -3,7 +3,21 @@ Um komplexe Produkte, insbesondere bei Software, zu entwickeln, ausliefern und z
 ![Whiteboard des PTB Teams](https://github.com/Archi-Lab/ptb-documentation/blob/master/images/PTB-Whiteboard.png)
 
 # Product Backlog
-Bei dem Initialtreffen mit Auftraggeber, Product Owner, Entwicklerteam und Scrum Master legten wir grobe Ziele fest, die bei Abschluss des Projekts mit in die Bewertung des Endprodukts fließen würden. Im Anschluss zu diesem Treffen, formulierte das Entwicklerteam zusammen mit Product Owner (Marco Reitano) und Scrum Master (Marc Schmidt) feingranulare Arbeitspakete, die für das gesamte Projekt relevant sein würden. Wichtig hier anzumerken, dass diese anfänglichen Arbeitspakete einen Initialbild der Anforderungen zu Beginn des Projekts darstellten, und während des gesamten Projekts Gegenstand von Änderungen sein würden. Ein „agiler“ Prozess bei der sich die Aufgaben iterativ zu den entwickelnden Anforderungen anpassten.
+Bei dem Initialtreffen mit Auftraggeber, Product Owner, Entwicklerteam und Scrum Master legten wir grobe Ziele fest, die bei Abschluss des Projekts mit in die Bewertung des Endprodukts fließen würden. Im Anschluss zu diesem Treffen, formulierte das Entwicklerteam zusammen mit Product Owner (Marco Reitano) und Scrum Master (Marc Schmidt) feingranulare Arbeitspakete, die für das gesamte Projekt relevant sein würden. Wichtig hier anzumerken, dass diese anfänglichen Arbeitspakete einen Initialbild der Anforderungen zu Beginn des Projekts darstellten, und während des gesamten Projekts Gegenstand von Änderungen sein würden. Ein „agiler“ Prozess bei der sich die Aufgaben iterativ zu den entwickelnden Anforderungen anpassten. Einige Beispiele dieser Arbeitspakete sind:
+
+* **API Governance klären** - 
+_hier musste geklärt werden, wer zuständig für die HoPS-API zuständig ist, um möglichst Zusammenarbeit zwischen unseren Systemen zu optimieren._
+* **Domainmodell für „Module“ anschauen ggf. erstellen** -
+_um einen kohärentes und relevantes „Module-Service“ entwickeln zu können, war es wichtig das bestehende Domänenmodell anzuschauen und weiterzuverfeinern._
+* **Verschiedene Filtermöglichkeiten für Module** - 
+_Module sollten nach verschiedene Kriterien wie z. B. „Professoren“, „Semester“ usw. gefiltert werden können._
+* **Stand Keycloak abfragen** - 
+_das [ADV-Labor](http://www.gm.fh-koeln.de/advlabor/) war zum Zeitpunkt unseres Projektbeginns dabei eine Authentifizierungslösung über Campus-weite Dienste zu entwickeln. Wir mussten lediglich den Status dieser Entwicklung klären, um zu evaluieren, ob wir dieses System mit in unsere PTB-Dienste integrieren konnten._
+* **Einrichtung für lokale Entwicklung** - 
+_um Lokal im eigenen Rechner entwickeln zu können, ohne Netzwerk-erforderlichen Zugriff haben zu müssen, musste dies dementsprechend eingerichtet werden._
+* **Anti-Corruption Layer anlegen/umsetzen**
+_in einer komplexen Welt verschiedener Systeme, sind die Anforderungen eines Systems unterschiedlich zu den eines anderen. In unseren Fall, musste versucht werden so gut wie möglich mit den Entwicklern der HoPS-API zu klären, wie die Logik dessen System mit unseres zusammenarbeiten könnte. Im Extremfall mussten wir aber eine Schicht zwischen beiden Systemen bilden, um unser System vor unerwünschten Änderungen und Überlaufeffekte zu schützen_
+* **usw.**
 
 # Sprint Backlog
 
