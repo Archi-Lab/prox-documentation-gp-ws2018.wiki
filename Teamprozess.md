@@ -20,6 +20,7 @@ _in einer komplexen Welt verschiedener Systeme, sind die Anforderungen eines Sys
 * **usw.**
 
 # Sprint Backlog
+...
 
 # Definition of Done
 In Scrum müssen alle Teammitglieder ein gemeinsames Verständnis (Definition of Done) haben wann ein Arbeitspaket als fertig zu betrachten ist. Dies gewährleistet Transparenz. Unser Team hat folgende Definition of Done (DoD) aufgestellt:
