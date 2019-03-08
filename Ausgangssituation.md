@@ -1,11 +1,11 @@
-Hier wird die Ausgangssituation erläutert, von dem wir, das Entwicklerteam, starteten. Es werden die _Artefakte_ erläutert, die an uns von der vorherigen Guided Project Gruppe weitergeben wurden. Zusätzlich wird diskutiert was aus _Nutzersicht_ möglich war und was für _Probleme_ wir bei der geplanten Weiterentwicklung begegneten.
-
 #### Inhalte auf dieser Seite 
 * [Vorhandene Artefakte](#vorhandene-artefakte)  
 * [Nutzersicht](#nutzersicht)  
 * [Probleme](#probleme)  
 
 ***
+
+Hier wird die Ausgangssituation erläutert, von dem wir, das Entwicklerteam, starteten. Es werden die _Artefakte_ erläutert, die an uns von der vorherigen Guided Project Gruppe weitergeben wurden. Zusätzlich wird diskutiert was aus _Nutzersicht_ möglich war und was für _Probleme_ wir bei der geplanten Weiterentwicklung begegneten.
 
 # Vorhandene Artefakte <a name="vorhandene-artefakte"/>
 Zu Beginn des Projekts standen folgende Artefakte für die weitere Entwicklung zur Verfügung:
