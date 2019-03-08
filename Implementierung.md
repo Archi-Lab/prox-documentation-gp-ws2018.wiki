@@ -129,31 +129,42 @@ Weiterhin ist anzumerken, dass einige Material Design Komponenten, wie beispiels
 Bei der Entwicklung des Frontends wurde auf ein [Responsive Design](https://wiki.selfhtml.org/wiki/HTML/Tutorials/responsive_Webdesign) geachtet. Dabei werden innerhalb einiger Komponenten, wie beispielsweise project-list (Liste aller Projekte) und project-dialog (Projekterstellung) sogenannte [Media Queries](https://wiki.selfhtml.org/wiki/CSS/Media_Queries) in den CSS-Dateien der Komponenten verwendet. Mithilfe Media Queries gestalten wir einige UI-Elemente (bspw. Fontgröße, Material Cards und -Buttons) auf Basis der Fenstergröße (Höhe und Breite) des Endgeräts um, damit diese auch bei unterschiedlichen Fenstergrößen optisch richtig angezeigt werden. Bei der Entwicklung des Responsive Designs wurde darauf geachtet, dass es insbesondere bei den beiden Webbrowsern [Firefox](https://www.mozilla.org/de/firefox/new/) und [Chrome](https://www.google.com/intl/de_ALL/chrome/) zu keinen Schwierigkeiten und Unterscheidungen kommt. Momentan bleibt das Frontend responsive bis zu einer minimalen Fensterbreite von 300px. Für eine verbesserte optische Darstellung ändert sich ebenfalls das Logo zum Icon bei einer kleinen Fenstergröße.
 
 ## Ergebnis
-Zweck, Nutzen und Aufgabe der Komponenten mit Bilder. dynamische filterung nach name speziell
+In diesem Abschnitt wird das Frontend anhand von Bildern vorgestellt. Dabei werden die Funktionalitäten je Komponentenbereich beschrieben.
 
 ### Startseite
+Die Startseite unseres Frontends zeigt momentan nur eine statische Projektbeschreibung an.
 
 **Startseite:**
 ![startseite](https://i.imgur.com/xNPvvRN.png)
+
+Da der Header auf jeder Komponente bzw. Seite im Frontend zusehen ist, kann der Sidebar mittels des Navigationsicons im Header geöffnet werden.
 
 **Sidebar:**
 ![sidebar](https://i.imgur.com/kxnPhgL.png)
 
 ### Projekte
+Auf der Projektseite werden alle Projekte vom Backend angezeigt. Jedes Projekt erhält dabei eine eigene Material Card. Alle Informationen (Bezeichnung, Status) außer die Projektbeschreibung werden in dem entsprechenden Material Card angezeigt. Über den Detail-Button wird auf die Projektdetailansicht navigiert. Zusästzlich können Projekte mit Hilfe des Add-Buttons hinzugefügt werden. Alle Projekte lassen sich durch deren Status und Bezeichnung kombiniert dynamisch filtern.
 
 **Liste aller Projekte:**
 ![projektliste](https://i.imgur.com/p1ShMWd.png)
 
+Auf der Detailansicht eines Projekts werden alle Informationen aus dem Backend bezüglich eines ausgewählten Projekts angezeigt.
+
 **Detailansicht eines Projekts:**
 ![projektdetails](https://i.imgur.com/PKv4Fcd.png)
+
+Bei der Erstellung eines Projekts werden alle benötigten Informationen für ein Projekt vom Nutzer abgefragt, damit diese im Backend angelegt werden können. Nach der Erstellung erhält der Nutzer eine Bestätigung und die Projektliste wird neu geladen. Zusätzlich ist anzumerken, dass die Nutzereingaben bei der Projekterstellung dynamisch validiert werden.
 
 **Projekterstellung:**
 ![projekterstellung](https://i.imgur.com/kFb18gc.png)
 
 ### Module und Studiengänge
+Auf der Studiengangsliste werden alle Studiengänge vom Backend angezeigt. Jeder Studiengang erhält dabei eine eigene Material Card. Alle Informationen (Bezeichnung, Akademischer Grad) außer der zugehörigen Modulliste werden in dem entsprechenden Material Card angezeigt. Über den Module-Button wird auf die Studiengang-Detailansicht navigiert. Alle Studiengänge lassen sich durch deren akademischen Grad und Bezeichnung kombiniert dynamisch filtern.
 
 **Liste aller Studiengänge:**
 ![studiengaenge](https://i.imgur.com/UtO3VmB.png)
+
+Auf der Detailansicht eines Studiengangs werden alle Informationen aus dem Backend bezüglich eines ausgewählten Studiengangs angezeigt.
 
 **Detailansicht eines Studiengangs:**
 ![studiengangdetails](https://i.imgur.com/9vyHwMu.png)
