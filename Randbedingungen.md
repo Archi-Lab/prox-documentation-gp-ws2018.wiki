@@ -1,5 +1,3 @@
-Zu Beginn unseres Projekts, wurden Randbedingungen d. h. Eingrenzungen aufgestellt, bei dem Auftragggeber, Product Owner, Entwicklerteam und Scrum Master (siehe [Scrum-Rollen](https://github.com/Archi-Lab/ptb-documentation/wiki/Teamprozess)) involviert waren. Drei wichtige Vorgaben wurden hier deutlich: _Softwarearchitektur_, _Teamprozess_ und _Arbeitstage_.
-
 #### Inhalte auf dieser Seite 
 * [Softwarearchitektur](#softwarearchitektur)  
 * [Teamprozess](#teamprozess)  
@@ -8,6 +6,8 @@ Zu Beginn unseres Projekts, wurden Randbedingungen d. h. Eingrenzungen aufgestel
 * [Entwicklung der Weboberfläche](#erzeugung-von-backend-applikationen)  
 
 ***
+
+Zu Beginn unseres Projekts, wurden Randbedingungen d. h. Eingrenzungen aufgestellt, bei dem Auftragggeber, Product Owner, Entwicklerteam und Scrum Master (siehe [Scrum-Rollen](https://github.com/Archi-Lab/ptb-documentation/wiki/Teamprozess)) involviert waren. Drei wichtige Vorgaben wurden hier deutlich: _Softwarearchitektur_, _Teamprozess_ und _Arbeitstage_.
 
 # Softwarearchitektur <a name="softwarearchitektur"/>
 Vorgabe: **Microservice-Architekturstil**
