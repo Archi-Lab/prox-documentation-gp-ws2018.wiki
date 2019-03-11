@@ -32,4 +32,16 @@
 `curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X GET https://fhpwww.gm.fh-koeln.de/hops/api/project/gettables.php?table=MODULE`
 
 ### Beispiel einer Antwort
-...
+{...\
+"MODULKUERZEL":"1335",\
+"MODULBEZEICHNUNG":"Fachspezifischer Architekturentwurf",\
+"KUERZEL":"FAE",\
+...\
+"SPRACHE":"deutsch",\
+...\
+"CREDITS":"5",\
+...\
+"AKKREDITIERUNG":"ASIIN",\
+"DATEVERSION": "15-DEC-06",\
+"ZEITSTEMPEL": "18-AUG-15"\
+...}
