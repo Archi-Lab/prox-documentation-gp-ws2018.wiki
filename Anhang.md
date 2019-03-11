@@ -30,3 +30,6 @@
 
 ### Beispiel einer Anfrage
 `curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X GET https://fhpwww.gm.fh-koeln.de/hops/api/project/gettables.php?table=MODULE`
+
+### Beispiel einer Antwort
+...
