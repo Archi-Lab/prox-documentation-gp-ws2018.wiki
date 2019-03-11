@@ -10,6 +10,7 @@
 * "Zeitstempel" --> Änderungsdatum
 * "DATEVERSION" --> Akkreditierungsdatum
 
+### HoPS-Daten
 | HTTP-Verb | Query String Parameter     | Required oder Optional? | Beschreibung                                                                       |
 |-----------|----------------------------|-------------------------|------------------------------------------------------------------------------------|
 | GET       | table=DOZENT               | required                | Welche Dozenten                                                                    |
@@ -26,3 +27,6 @@
 | GET       | table=FACHMODULE           | required                | DB1 Vorlesung, DB2 Tutorium, DB2                                                   |
 | GET       | table=STUDIENGANG          | required                | ...                                                                                |
 | GET       | table=MSTUDIENGANGRICHTUNG | required                | Module andere Studibezeichnung als Fächer (mit anderen Bezeichnungen als Kürzel)   |
+
+### Beispiel einer Anfrage
+`curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X GET https://fhpwww.gm.fh-koeln.de/hops/api/project/gettables.php?table=MODULE`
