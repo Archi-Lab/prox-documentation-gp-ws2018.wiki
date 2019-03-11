@@ -3,7 +3,7 @@
 * [Teamprozess](#teamprozess)  
 * [Arbeitstage](#arbeitstage)  
 * [Erzeugung von Backend-Applikationen](#erzeugung-von-backend-applikationen)  
-* [Entwicklung der Weboberfläche](#erzeugung-von-backend-applikationen)  
+* [Entwicklung der Weboberfläche](#entwicklung-der-weboberflaeche)  
 
 ***
 
@@ -31,7 +31,7 @@ Vorgabe: **Spring Boot**
 
 Entwickler sollten im Idealfall so schnell wie möglich damit anfangen Anwendungen zu entwickeln, statt sich mit der Komplexität von Konfigurationsdateien auseinanderzusetzen. Nach dem Softwaredesign-Paradigma „[Konvention vor Konfiguration](https://de.wikipedia.org/wiki/Konvention_vor_Konfiguration)“ wird dieser Aufwand an Konfiguration reduziert, um Applikationen wartbar zu gestalten. Die Entwickler müssten dann nur die Konventionen hinter einen Framework verstehen, um sofort mit dem Entwickeln von Softwarelösungen für Domänenprobleme loszulegen. [Spring Boot](https://spring.io/projects/spring-boot) bietet solch eine eigensinnige Ansicht, um hauptsächlich Java-Applikationen zu erzeugen. Dieser Framework gehört zum darunterliegenden [Spring Framework](https://spring.io/), dass als [„heißester“ Framework](https://hotframeworks.com/languages/java) für die Java Programmiersprache zählt.
 
-# Entwicklung der Weboberfläche <a name="erzeugung-von-backend-applikationen"/>
+# Entwicklung der Weboberfläche <a name="entwicklung-der-weboberflaeche"/>
 Vorgabe: **Angular**
 
 [Angular](https://angular.io/) ist ein [TypeScript](https://www.typescriptlang.org/)-basiertes Front-End-Webapplikationsframework, die als Rahmenbedingung festgelegt und von der vorherigen Guided Project Gruppe für die Entwicklung der Projekt- und Themenbörse verwendet wurde. Im Anbetracht dessen verwendeten wir für die Neuentwicklung der Webplattform (siehe [Entscheidungsprotokoll](https://github.com/Archi-Lab/ptb-documentation/wiki/Entscheidungsprotokoll#architekturentscheidungen)) weiterhin dasselbe genannte Framework. Die genaue Angular Version die wir bei der Entwicklung des Frontends verwendet haben ist 7.1.4, da es sonst bei einer neueren Version zu einer Kompatibilitätsstörung mit Angular 4 HAL kam. Das Angular Framework wurde als grundlegendes Rahmenwerk für die Entwicklung des Frontends verwendet. Das heißt, dass die Kommunikation zwischen den TypeScript- und HTML-Dateien im Frontend mittels der bereitgestellten Funktionen von Angular geregelt wird. Wie genau Angular bei der Entwicklung eingesetzt wurde, wird im unteren Abschnitt Struktur und Kommunikation verdeutlicht.
