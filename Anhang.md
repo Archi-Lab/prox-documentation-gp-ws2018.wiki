@@ -1,0 +1,24 @@
+# Neue HoPS-Daten
+## Genereller Aufbau der neuen HoPS-API
+**https://fhpwww.gm.fh-koeln.de/hops/api/project/gettables.php**{?table=DOZENT, MODULEDOZENT, RAUM, FACH, STUNDEN, USTUNDE, SEMESTERFACH, FACHBEREICH, MODULECURRICULUM, SEMESTER, MODULE, FACHMODULE, MSTUDIENGANGRICHTUNG, STUDIENGANG}
+
+**Hinweise:**
+* "Zeitstempel" --> Änderungsdatum
+* "DATEVERSION" --> Akkreditierungsdatum
+
+| HTTP-Verb | Query String Parameter     | Required oder Optional? | Beschreibung                                                                       |
+|-----------|----------------------------|-------------------------|------------------------------------------------------------------------------------|
+| GET       | table=DOZENT               | required                | Welche Dozenten                                                                    |
+| GET       | table=MODULEDOZENT         | required                | Welches Dozent welches Module                                                      |
+| GET       | table=RAUM                 | required                | Raumkürzel und ähnliches                                                           |
+| GET       | table=FACH                 | required                | ...                                                                                |
+| GET       | table=STUNDEN              | required                | Stundenplan-Spalte für Zeiten                                                      |
+| GET       | table=USTUNDE              | required                | Unterricht im Stundenplan                                                          |
+| GET       | table=SEMESTERFACH         | required                | Welches Fach in welches Semester                                                   |
+| GET       | table=FACHBEREICH          | required                | Ingenieure, Informatiker                                                           |
+| GET       | table=MODULECURRICULUM     | required                | Studienverlaufsplan. Wann welches Fach in welches Semester für welchen Studiengang |
+| GET       | table=SEMESTER             | required                | 1, 2, 3, ... 8                                                                     |
+| GET       | table=MODULE               | required                | Datenbanken. Übergeordnetes                                                        |
+| GET       | table=FACHMODULE           | required                | DB1 Vorlesung, DB2 Tutorium, DB2                                                   |
+| GET       | table=STUDIENGANG          | required                | ...                                                                                |
+| GET       | table=MSTUDIENGANGRICHTUNG | required                | Module andere Studibezeichnung als Fächer (mit anderen Bezeichnungen als Kürzel)   |
