@@ -1,6 +1,10 @@
-# Neue HoPS-Daten
+# Neue HoPS-API
 ## Genereller Aufbau der neuen HoPS-API
-**https://<i></i>fhpwww.gm.fh-koeln.de/hops/api/project/gettables.php**{?table=DOZENT, MODULEDOZENT, RAUM, FACH, STUNDEN, USTUNDE, SEMESTERFACH, FACHBEREICH, MODULECURRICULUM, SEMESTER, MODULE, FACHMODULE, MSTUDIENGANGRICHTUNG, STUDIENGANG}
+**https://<i></i>fhpwww.gm.fh-koeln.de/hops/api/project/gettables.php**{?table}
+
+**Query String Parameter:** DOZENT, MODULEDOZENT, RAUM, FACH, STUNDEN, USTUNDE, SEMESTERFACH, FACHBEREICH, MODULECURRICULUM, SEMESTER, MODULE, FACHMODULE, MSTUDIENGANGRICHTUNG, STUDIENGANG
+
+**Beispiel:** https://fhpwww.gm.fh-koeln.de/hops/api/project/gettables.php?table=MODULE
 
 **Hinweise:**
 * "Zeitstempel" --> Änderungsdatum
