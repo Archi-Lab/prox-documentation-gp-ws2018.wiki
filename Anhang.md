@@ -4,7 +4,7 @@
 
 **Query String Parameter:** DOZENT, MODULEDOZENT, RAUM, FACH, STUNDEN, USTUNDE, SEMESTERFACH, FACHBEREICH, MODULECURRICULUM, SEMESTER, MODULE, FACHMODULE, MSTUDIENGANGRICHTUNG, STUDIENGANG
 
-**Beispiel:** https://fhpwww.gm.fh-koeln.de/hops/api/project/gettables.php?table=MODULE
+**Beispiel-URL:** https://fhpwww.gm.fh-koeln.de/hops/api/project/gettables.php?table=MODULE
 
 **Hinweise:**
 * "Zeitstempel" --> Änderungsdatum
