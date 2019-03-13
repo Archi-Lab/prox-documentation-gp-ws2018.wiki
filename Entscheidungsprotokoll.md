@@ -31,7 +31,10 @@ Lorem Ipsum
 ## Eindeutige Identifikation unserer Domänenobjekte mittels UUID
 Lorem Ipsum
 
-## Frontend-Design anhand von Material Design
+## Look-and-Feel des Frontends anhand von Material Design gestalten
+Lorem Ipsum
+
+## Automatische Reaktion des Frontends auf verschiedenen Endgeräten mittels Responsive Design
 Lorem Ipsum
 
 ## Coding-Styleguides
