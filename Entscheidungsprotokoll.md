@@ -32,10 +32,10 @@ Lorem Ipsum
 Lorem Ipsum
 
 ## Look-and-Feel des Frontends anhand von Material Design gestalten
-Lorem Ipsum
+Das Design des Frontends basiert fast vollständig auf das [Material Design für Angular](https://material.angular.io/) von Google. Wir haben uns für das Material Design entscheiden, weil diese direkt vom Angular Framework unterstützt wird, uns viel CSS-Arbeit abnimmt und sich ohne viel Aufwand im Code implementieren lässt. Zusätzlich gefällt uns die Designart, da sie sehr professionell wirkt.
 
 ## Frontend reagiert automatisch und unterschiedlich auf verschiedenen Endgeräten mittels Responsive Design
-Lorem Ipsum
+Bei der Entwicklung des Frontends wurde auf ein [Responsive Design](https://wiki.selfhtml.org/wiki/HTML/Tutorials/responsive_Webdesign) geachtet. Uns war es wichtig, dass die Weboberfläche auf jedem Endgerät präsentabel aussieht. Aufgrund dessen hängt die Darstellung einiger UI-Komponenten an die Fenstergröße ab. Das heißt, dass auf Basis der Fenstergröße, sich der Styleart solcher UI-Komponenten in der Weboberfläche ändert, damit sie bei beliebiger Fenstergröße optisch überschaubarer und besser aussieht.
 
 ## Coding-Styleguides
 Für die UI haben wir uns entschieden das [Angular Styleguide](https://angular.io/guide/styleguide) zu verwenden. Für die Domänenobjekte, die in Java unter der IntelliJ IDEA programmiert wurden, wurde folgender [Codestyle](https://github.com/Archi-Lab/ptb-codestyle) verwendet.
