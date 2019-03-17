@@ -5,12 +5,12 @@
 
 ***
 
-In diesem Abschnitt wurden wichtige Entscheidungen zu Architektur, Design und Technologie getroffen.
+In diesem Abschnitt wurden wichtige Entscheidungen zu Design und Technologie getroffen. Zur Architektur wurden keine Entscheidungen vom Entwicklungsteam getroffen, da sie als Randbedingung vorgegeben wurden. Vollständigkeitshalber wird hier aber erklärt was solche Architekturentscheidungen umfassen.
 
 # Architekturentscheidungen <a name="architekturentscheidungen"/>
-Beim konzipieren einer Softwarearchitektur werden nicht-funktionale Anforderungen von wichtigen Stakeholdern wie z. B. Skalierbarkeit, Wartbarkeit, Wiederverwendbarkeit u. ä. in einer Abstraktion auf hoher Ebene eines Systems verwandelt. Auf dieser Ebene befinden sich vor allem technische und geschäftliche Erwartungen. Beantwortet hauptsächlich die Frage von „was“ für ein System entwickelt werden soll.
+Beim Konzipieren einer Softwarearchitektur werden nicht-funktionale Anforderungen von wichtigen Stakeholdern wie z. B. Skalierbarkeit, Wartbarkeit, Wiederverwendbarkeit u. ä. in einer Abstraktion auf hoher Ebene eines Systems verwandelt. Auf dieser Ebene befinden sich vor allem technische und geschäftliche Erwartungen. Beantwortet hauptsächlich die Frage von „was“ für ein System entwickelt werden soll.
 
-Hier wurden keine Entscheidungen vom Entwicklungsteam getroffen, da die Architektur zu Anfang des Projekts schon von unserem Auftraggeber vorgegeben wurde (siehe „[Softwarearchitektur](https://github.com/Archi-Lab/ptb-documentation/wiki/Randbedingungen)“).
+Unter „[Softwarearchitektur](https://github.com/Archi-Lab/ptb-documentation/wiki/Randbedingungen)“ befindet sich die von unserem Auftraggeber vorgegebene Randbedingung.
 
 # Designentscheidungen <a name="designentscheidungen"/>
 Im Prozess des Softwaredesigns, werden unterschiedliche Muster und Prinzipien auf Codebasis betrachtet. Hierzu gehören Überlegungen im Umfang von Modulen, Klassen, Funktionszweck usw. Als Beispiel soll das [SOLID Prinzip](https://en.wikipedia.org/wiki/SOLID) hier aufgeführt werden. Beantwortet die Frage von „wie“ die einzelnen Komponenten des Systems entwickelt werden sollen.  
