@@ -31,7 +31,7 @@ Lorem Ipsum
 ## Eindeutige Identifikation unserer Domänenobjekte mittels UUID
 Lorem Ipsum
 
-## Eine Single-Page-Applikation für alle Microservices
+## Benutzeroberfläche als Single-Page-Applikation für alle Microservices
 Lorem Ipsum
 
 ## Look-and-Feel des Frontends anhand von Material Design gestalten
