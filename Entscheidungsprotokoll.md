@@ -31,6 +31,9 @@ Lorem Ipsum
 ## Eindeutige Identifikation unserer Domänenobjekte mittels UUID
 Lorem Ipsum
 
+## Eine Single-Page-Applikation für alle Microservices
+Lorem Ipsum
+
 ## Look-and-Feel des Frontends anhand von Material Design gestalten
 Das Design des Frontends basiert fast vollständig auf das [Material Design für Angular](https://material.angular.io/) von Google. Wir haben uns für das Material Design entscheiden, weil diese direkt vom Angular Framework unterstützt wird, uns viel CSS-Arbeit abnimmt und sich ohne viel Aufwand im Code implementieren lässt. Zusätzlich gefällt uns die Designart, da sie sehr professionell wirkt.
 
