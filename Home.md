@@ -9,6 +9,6 @@ Alle Repositories der PTB im Überblick:
 * [ptb-codestyle](https://github.com/Archi-Lab/ptb-codestyle)
 * [ptb-module-service](https://github.com/Archi-Lab/ptb-module-service)
 * [ptb-project-service](https://github.com/Archi-Lab/ptb-project-service)
-* [ptb-web-client](https://github.com/Archi-Lab/ptb-web-client)
 * [ptb-service-discovery](https://github.com/Archi-Lab/ptb-service-discovery)
 * [ptb-api-gateway](https://github.com/Archi-Lab/ptb-api-gateway)
+* [ptb-web-client](https://github.com/Archi-Lab/ptb-web-client)
