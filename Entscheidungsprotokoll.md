@@ -32,7 +32,12 @@ Lorem Ipsum
 Lorem Ipsum
 
 ## Benutzeroberfläche als Single-Page-Applikation für alle Microservices
-Lorem Ipsum
+Da wir für die Entwicklung unserer Weboberfläche das Angular Framework verwenden, und [Routing](https://angular.io/guide/router) für die Navigation zwischen den einzelnen Modulen verwenden, wird nicht jede Seite vom Server vollständig neu geladen. Es werden lediglich nur neue Daten gesendet, wenn der Benutzer durch die Module bzw. Seiten der Weboberfläche navigiert. Eine Single-Page-Applikation bietet uns statt herkömlich traditionalle Seiten folgende Vorteile: 
+* Eine SPA Weboberfläche ist und fühlt sich für den Nutzer viel schneller an, da die meisten Ressourcen während der gesamten Anwendungsdauer nur einmal geladen werden. Nur Daten werden hin und her übertragen. Dadurch muss der Nutzer nicht auf den Browser für die erneute Ladung der Weboberfläche warten.
+* Neben der schnelleren Benutzererfahrung verbraucht der Server weniger Ressourcen, da sich der Server auf die Bereitstellung einer effizienten API konzentrieren kann, anstatt Layouts serverseitig zu erstellen.
+* SPAs lassen sich mit Chrome und Firefox problemlos debuggen, da Sie Netzwerkvorgänge überwachen, Seitenelemente und damit verbundene Daten untersuchen können.
+
+Aufgrund der oben genannten Vorteilen entschieden wir uns für die Entwicklung einer Single-Page-Applikation für alle Microservices in der Weboberfläche.
 
 ## Look-and-Feel des Frontends anhand von Material Design gestalten
 Das Design des Frontends basiert fast vollständig auf das [Material Design für Angular](https://material.angular.io/) von Google. Wir haben uns für das Material Design entscheiden, weil diese direkt vom Angular Framework unterstützt wird, uns viel CSS-Arbeit abnimmt und sich ohne viel Aufwand im Code implementieren lässt. Zusätzlich gefällt uns die Designart, da sie sehr professionell wirkt.
