@@ -5,7 +5,7 @@
 
 ***
 
-Hier wird die Ausgangssituation erläutert, von dem wir, das Entwicklungsteam, starteten. Es werden die _Artefakte_ erläutert, die an uns von der vorherigen Guided Project Gruppe weitergeben wurden. Zusätzlich wird diskutiert was aus _Nutzersicht_ möglich war und was für _Probleme_ wir bei der geplanten Weiterentwicklung begegneten.
+Hier wird die Ausgangssituation erläutert, die wir als Entwicklungsteam zu Beginn des Projekts vorfanden. Es werden die _Artefakte_ erläutert, die von der vorherigen Guided Project Gruppe erstellt wurden und auf dessen Basis wir weiterarbeiten sollten. Zusätzlich wird dargestellt, wie die _Nutzersicht_ aussah und welchen _Problemen_ wir bei der geplanten Weiterentwicklung begegneten.
 
 # Vorhandene Artefakte <a name="vorhandene-artefakte"/>
 Zu Beginn des Projekts standen folgende Artefakte für die weitere Entwicklung zur Verfügung:
@@ -78,7 +78,7 @@ Aus Nutzersicht stellte sich die Projektbörse folgendermaßen dar:
 ***
 
 # Probleme <a name="probleme"/>
-* Projekte können zwar angelegt werden, bestehen aber bis jetzt nur aus einem Titel, einer Beschreibung und einem Status. Sie können nicht mit Modulen oder sonstigen relevanten Informationen (Professoren, Studiengänge, etc.) aus dem HoPS verknüpft werden.
-* Module werden zwar aus dem HoPS via REST geladen, jedoch spiegelt die Implementierung sehr stark das zugrunde liegende Datenbankschema des HoPS wieder. Es existieren Module, Studiengänge und eine Zwischentabelle für die m-zu-n-Beziehung inkl. beschreibendem Attribut der Beziehung)
-* Nutzer inkl. Rollen werden nur in Form von Testdaten statisch angelegt und können in der Webapplikation angezeigt werden. Es wird keinerlei nützliche Funktionalität angeboten, die man von einem Nutzer-/Rollensystem erwarten würde.
+* Projekte konnten zwar angelegt werden, bestanden aber nur aus einem Titel, einer Beschreibung und einem Status. Sie konnten nicht mit Modulen oder sonstigen relevanten Informationen (Professoren, Studiengängen, etc.) aus dem HoPS verknüpft werden.
+* Module wurden zwar aus dem HoPS via REST geladen, jedoch spiegelte die Implementierung sehr stark das zugrunde liegende Datenbankschema des HoPS wieder. Es existierten Module, Studiengänge und eine Zwischentabelle für die m-zu-n-Beziehung inkl. beschreibendem Attribut der Beziehung)
+* Nutzer inkl. Rollen wurden nur in Form von Testdaten statisch angelegt und konnten in der Webapplikation angezeigt werden. Es wurde keinerlei nützliche Funktionalität angeboten, die man von einem Nutzer-/Rollensystem erwarten würde.
 * Es wurde sehr viel Infrastruktur- und Utility-Code geschrieben, der sich mithilfe von Spring Boot oder anderen Spring-Projekten deutlich weniger komplex, wartbarer und einheitlicher hätte implementieren lassen.
