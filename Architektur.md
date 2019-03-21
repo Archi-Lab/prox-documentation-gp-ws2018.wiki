@@ -3,4 +3,4 @@ Hier wird die Architektur der Projekt- und Themenbörse erläutert. Wie schon un
 Model-View-Controller...
 
 
-![Architektur der Projekt- und Themenbörse](https://github.com/Archi-Lab/ptb-documentation/blob/master/images/PTB-Architektur.png)
+![Architektur der Projekt- und Themenbörse](https://i.imgur.com/ZSF7XIM.png)
