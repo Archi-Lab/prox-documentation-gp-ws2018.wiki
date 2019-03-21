@@ -5,3 +5,4 @@ Aufgrund des mehrmaligen Krankenhausaufenthalts fehlte Mansoor Rahmati an insges
 Folgenden Aufgaben wurden von Mansoor Rahmati während seiner Nachbearbeitungszeit durchgeführt:
 * Vollständige Reimplementierung der Weboberfläche mit Angular inkl. aller Design Elemente (Frontend) (Abgeschlossen)
 * Vollständige Reimplementierung des Project-Microservices inkl. eines lauffähigen Deployment Pipelines (Backend) (Abgeschlossen)
+* Kommunikation zwischen Frontend und Backend mittels Angular 4 HAL (Abgeschlossen)
