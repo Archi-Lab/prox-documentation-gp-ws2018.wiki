@@ -1,3 +1,15 @@
+#### Inhalte auf dieser Seite 
+* [Backend](#backend)
+    - [Domain-Driven Design mit Spring Boot](#ddd-mit-spring-boot) 
+* [Frontend](#frontend)  
+    - [Frameworks](#frameworks) 
+    - [Struktur und Kommunikation](#struktur-und-kommunikation) 
+    - [Design](#design) 
+    - [Ergebnis](#ergebnis) 
+    - [Ausblick](#ausblick) 
+
+***
+
 In diesem Abschnitt wird die Implementierung der einzelnen Komponenten des „PTB“-Projekts beschrieben.
 
 Die Repositories zu den einzelnen Komponenten befinden sich unter den folgenden Links:
@@ -7,12 +19,11 @@ Die Repositories zu den einzelnen Komponenten befinden sich unter den folgenden 
 * [ptb-api-gateway](https://github.com/Archi-Lab/ptb-api-gateway)
 * [ptb-web-client](https://github.com/Archi-Lab/ptb-web-client)
 
----
 
-# Backend
+# Backend <a name="backend"/>
 Das Backend für die PTB besteht, wie auf der Seite [Architektur](https://github.com/Archi-Lab/ptb-documentation/wiki/Architektur) beschrieben, aus zwei Microservices: Modul-Microservice und Project-Microservice. Beide Microservices verwenden Spring Boot Version 2.1.2.RELEASE und wurden mithilfe des [Spring Initializrs](https://start.spring.io/) erzeugt. Bei der Modellierung der Software wurde [Domain-Driven Design](https://domainlanguage.com/ddd/reference/) (DDD) angewandt. Dabei handelt es sich um einen Design-Ansatz, der ursprünglich von Eric Evans entwickelt wurde und den Fokus sehr stark auf die Fachlichkeit bzw. die Anwendungsdomäne der Software legt und somit eine starke Kollaboration zwischen technischen und fachlichen Experten erfordert. Grundsätzlich werden dabei strategisches und taktisches DDD unterschieden, wobei wir uns größtenteils auf die Implementierung der taktischen DDD-Pattern mithilfe von Spring Boot beschränkt haben.
 
-## Domain-Driven Design mit Spring Boot
+## Domain-Driven Design mit Spring Boot <a name="ddd-mit-spring-boot"/>
 Um die Building Blocks von DDD nach Eric Evans zu implementieren, haben wir kontinuierliche und umfangreiche Recherche zum Thema durchgeführt und aus den gewonnen Erkenntnissen Blueprints entwickelt, um die zukünftige Entwicklung für uns und nachfolgende Studenten zu erleichtern und eine einheitliche Basis für qualitativ hochwertigen Code zu schaffen.
 
 Die Blueprints sollten dabei die folgenden Eigenschaften erfüllen:
@@ -247,10 +258,10 @@ Lorem Ipsum ...[ptb-module-service](https://github.com/Archi-Lab/ptb-module-serv
 ## Project-Service
 ---
 
-# Frontend (Web-Client)
+# Frontend <a name="frontend"/>
 Das Frontend basiert auf das Repository [ptb-web-client](https://github.com/Archi-Lab/ptb-web-client) und ist in der Programmiersprache [TypeScript](https://www.typescriptlang.org/) mithilfe des Frameworks [Angular](https://angular.io/) geschrieben. Zunächst werden in diesem Abschnitt die wesentlichen Frameworks und ihre Rolle im Frontend beschrieben. Anschließend wird die Projektstruktur vorgestellt. Dabei werden die einzelnen Elemente der Komponenten, Ressourcen und Services im Hinblick auf ihre Kommunikation näher erläutert. Nach Erläuterung der Projektstruktur folgt ein Designabschnitt, der beschreibt, welches Designsystem für das Frontend verwendet wird. Am Ende wird das Frontend bzw. die Webplattform präsentiert und ein Ausblick für die Zukunft gegeben. Zusätzlich wird auf offene Probleme eingegangen.
 
-## Frameworks
+## Frameworks <a name="frameworks"/>
 Im Frontend werden hauptsächlich die beiden Frameworks [Angular](https://angular.io/) und [Angular 4 HAL](https://www.npmjs.com/package/angular4-hal) verwendet. Der Grund für die Auswahl ist im [Entscheidungsprotokoll](https://github.com/Archi-Lab/ptb-documentation/wiki/Entscheidungsprotokoll) festgehalten.
 
 ## Struktur und Kommunikation <a name="struktur-und-kommunikation"/>
@@ -328,7 +339,7 @@ Die beiden oberen Schritte sind in der folgenden Abbildung dargestellt:
 
 Die drei genannten Schritte erläutern die Hauptkommunikationsart in unserem Frontend zwischen den Komponenten, Ressourcen und Services.
 
-## Design
+## Design <a name="design"/>
 In diesem Abschnitt wird auf Material- und Responsive Design eingegangen, da wir beide Methodiken in unserem Frontend verwendet haben. Dabei wird nicht jede Einzelheit beschrieben, sondern nur die nennenswerten die zu berücksichtigen sind.
 
 ### Material Design
@@ -350,7 +361,7 @@ Weiterhin ist anzumerken, dass einige Material Design Komponenten, wie beispiels
 ### Responsive Design
 Bei der Entwicklung des Frontends wurde auf ein [Responsive Design](https://wiki.selfhtml.org/wiki/HTML/Tutorials/responsive_Webdesign) geachtet. Der Grund für die Entscheidung eines responsiven Webdesigns ist im [Entscheidungsprotokoll](https://github.com/Archi-Lab/ptb-documentation/wiki/Entscheidungsprotokoll#frontend-reagiert-automatisch-und-unterschiedlich-auf-verschiedenen-endger%C3%A4ten-mittels-responsive-design) festgehalten. Dabei werden innerhalb einiger Komponenten, wie beispielsweise project-list (Liste aller Projekte) und project-dialog (Projekterstellung) sogenannte [Media Queries](https://wiki.selfhtml.org/wiki/CSS/Media_Queries) in den CSS-Dateien der Komponenten verwendet. Mithilfe Media Queries gestalten wir einige UI-Elemente (bspw. Fontgröße, Material Cards und -Buttons) auf Basis der Fenstergröße (Höhe und Breite) des Endgeräts um, damit diese auch bei unterschiedlichen Fenstergrößen optisch richtig angezeigt werden. Bei der Entwicklung des Responsive Designs wurde darauf geachtet, dass es insbesondere bei den beiden Webbrowsern [Firefox](https://www.mozilla.org/de/firefox/new/) und [Chrome](https://www.google.com/intl/de_ALL/chrome/) zu keinen Schwierigkeiten und Unterscheidungen kommt. Momentan bleibt das Frontend responsive bis zu einer minimalen Fensterbreite von 300px. Für eine verbesserte optische Darstellung ändert sich ebenfalls das Logo zum Icon bei einer kleinen Fenstergröße.
 
-## Ergebnis
+## Ergebnis <a name="ergebnis"/>
 In diesem Abschnitt wird das Frontend anhand von Bildern vorgestellt. Dabei werden die Funktionalitäten je Komponentenbereich beschrieben.
 
 ### Startseite
@@ -391,7 +402,7 @@ Auf der Detailansicht eines Studiengangs werden alle Informationen aus dem Backe
 **Detailansicht eines Studiengangs:**
 ![studiengangdetails](https://i.imgur.com/9vyHwMu.png)
 
-## Ausblick
+## Ausblick <a name="ausblick"/>
 Das Frontend zeigt im jetzigen Zustand alle nötigen Informationen und Inhalte aus dem Backend an. Zusätzlich können Informationen im Backend gespeichert werden, wie beispielsweise durch die Erstellung eines Projekts im Frontend. Für die Zukunft kann zunächst der Footer implementiert werden, da die Komponente dafür momentan leer ist. Falls die beiden Attribute studyDirection und parentStudyCourse (Studiengang-Ressource/Entität) im Backend vollständig funktionieren, könnten die Informationen sinngemäß im Frontend angezeigt oder bei der Projekterstellung abgefragt werden. Grundsätzlich müssen die Projekte vollständig noch mit den Studiengängen im Frontend als auch im Backend in Verbindung gebracht werden. Vorteilhaft wäre es auch eine eigene Modul-Komponente zu Erstellen mit einer Modulliste und Moduldetailansicht. Damit könnten dann die einzelnen Module eines Studiengangs auf deren Moduldetailansicht verlinkt werden. Schlussendlich sollte das Frontend bei jeder zukünftigen Backendveränderung sinnvoll mit angepasst werden.
 
 ### Offene Probleme
