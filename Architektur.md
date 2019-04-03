@@ -10,4 +10,4 @@ Als Beipiel nehmen wir die folgende User Story:
 Model-View-Controller...
 
 
-![Architektur der Projekt- und Themenbörse](https://i.imgur.com/ZSF7XIM.png)
+![Architektur der Projekt- und Themenbörse](https://github.com/Archi-Lab/ptb-documentation/blob/master/images/PTB-Architektur-Schritte.png)
