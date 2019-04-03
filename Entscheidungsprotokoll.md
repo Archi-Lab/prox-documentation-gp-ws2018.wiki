@@ -31,7 +31,9 @@ Lorem Ipsum
 ## Eindeutige Identifikation unserer Domänenobjekte mittels UUID
 Lorem Ipsum
 
-## Benutzeroberfläche als Single-Page-Applikation für alle Microservices <a name="single-page-app"/>
+<a name="single-page-app"/>
+
+## Benutzeroberfläche als Single-Page-Applikation für alle Microservices 
 Da wir für die Entwicklung unserer Weboberfläche das Angular Framework verwenden, und [Routing](https://angular.io/guide/router) für die Navigation zwischen den einzelnen Modulen verwenden, wird nicht jede Seite vom Server vollständig neu geladen. Es werden lediglich nur neue Daten gesendet, wenn der Benutzer durch die Module bzw. Seiten der Weboberfläche navigiert. Eine Single-Page-Applikation bietet uns statt herkömmlich traditionelle Seiten folgende Vorteile: 
 * Eine SPA Weboberfläche ist und fühlt sich für den Nutzer viel schneller an, da die meisten Ressourcen während der gesamten Anwendungsdauer nur einmal geladen werden. Nur Daten werden hin und her übertragen. Dadurch muss der Nutzer nicht auf den Browser für die erneute Ladung der Weboberfläche warten.
 * Neben der schnelleren Benutzererfahrung verbraucht der Server weniger Ressourcen, da sich der Server auf die Bereitstellung einer effizienten API konzentrieren kann, anstatt Layouts serverseitig zu erstellen.
