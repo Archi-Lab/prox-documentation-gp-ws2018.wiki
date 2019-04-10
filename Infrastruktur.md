@@ -1,7 +1,7 @@
 Lorem Ipsum
 
 ## Service Discovery
-Lorem Ipsum... [ptb-service-discovery](https://github.com/Archi-Lab/ptb-service-discovery)
+Lorem Ipsum... [prox-service-discovery](https://github.com/Archi-Lab/prox-service-discovery)
 
 ## API Gateway
-Lorem Ipsum... [ptb-api-gateway](https://github.com/Archi-Lab/ptb-api-gateway)
+Lorem Ipsum... [prox-api-gateway](https://github.com/Archi-Lab/prox-api-gateway)

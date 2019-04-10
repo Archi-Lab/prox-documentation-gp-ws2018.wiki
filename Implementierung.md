@@ -10,18 +10,18 @@
 
 ***
 
-In diesem Abschnitt wird die Implementierung der einzelnen Komponenten des „PTB“-Projekts beschrieben.
+In diesem Abschnitt wird die Implementierung der einzelnen Komponenten von ProX beschrieben.
 
 Die Repositories zu den einzelnen Komponenten befinden sich unter den folgenden Links:
-* [ptb-module-service](https://github.com/Archi-Lab/ptb-module-service)
-* [ptb-project-service](https://github.com/Archi-Lab/ptb-project-service)
-* [ptb-service-discovery](https://github.com/Archi-Lab/ptb-service-discovery)
-* [ptb-api-gateway](https://github.com/Archi-Lab/ptb-api-gateway)
-* [ptb-web-client](https://github.com/Archi-Lab/ptb-web-client)
+* [prox-module-service](https://github.com/Archi-Lab/prox-module-service)
+* [prox-project-service](https://github.com/Archi-Lab/prox-project-service)
+* [prox-service-discovery](https://github.com/Archi-Lab/prox-service-discovery)
+* [prox-api-gateway](https://github.com/Archi-Lab/prox-api-gateway)
+* [prox-web-client](https://github.com/Archi-Lab/prox-web-client)
 
 
 # Backend <a name="backend"/>
-Das Backend für die PTB besteht, wie auf der Seite [Architektur](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/wiki/Architektur) beschrieben, aus zwei Microservices: Modul-Microservice und Project-Microservice. Beide Microservices verwenden Spring Boot Version 2.1.2.RELEASE und wurden mithilfe des [Spring Initializrs](https://start.spring.io/) erzeugt. Bei der Modellierung der Software wurde [Domain-Driven Design](https://domainlanguage.com/ddd/reference/) (DDD) angewandt. Dabei handelt es sich um einen Design-Ansatz, der ursprünglich von Eric Evans entwickelt wurde und den Fokus sehr stark auf die Fachlichkeit bzw. die Anwendungsdomäne der Software legt und somit eine starke Kollaboration zwischen technischen und fachlichen Experten erfordert. Grundsätzlich werden dabei strategisches und taktisches DDD unterschieden, wobei wir uns größtenteils auf die Implementierung der taktischen DDD-Pattern mithilfe von Spring Boot beschränkt haben.
+Das Backend für die ProX besteht, wie auf der Seite [Architektur](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/wiki/Architektur) beschrieben, aus zwei Microservices: Modul-Microservice und Project-Microservice. Beide Microservices verwenden Spring Boot Version 2.1.2.RELEASE und wurden mithilfe des [Spring Initializrs](https://start.spring.io/) erzeugt. Bei der Modellierung der Software wurde [Domain-Driven Design](https://domainlanguage.com/ddd/reference/) (DDD) angewandt. Dabei handelt es sich um einen Design-Ansatz, der ursprünglich von Eric Evans entwickelt wurde und den Fokus sehr stark auf die Fachlichkeit bzw. die Anwendungsdomäne der Software legt und somit eine starke Kollaboration zwischen technischen und fachlichen Experten erfordert. Grundsätzlich werden dabei strategisches und taktisches DDD unterschieden, wobei wir uns größtenteils auf die Implementierung der taktischen DDD-Pattern mithilfe von Spring Boot beschränkt haben.
 
 ## Domain-Driven Design mit Spring Boot <a name="ddd-mit-spring-boot"/>
 Um die Building Blocks von DDD nach Eric Evans zu implementieren, haben wir kontinuierliche und umfangreiche Recherche zum Thema durchgeführt und aus den gewonnen Erkenntnissen Blueprints entwickelt, um die zukünftige Entwicklung für uns und nachfolgende Studenten zu erleichtern und eine einheitliche Basis für qualitativ hochwertigen Code zu schaffen.
@@ -253,13 +253,13 @@ public interface CrudRepository<T, ID> extends Repository<T, ID> {
 ```
 
 ## Modul-Service
-Lorem Ipsum ...[ptb-module-service](https://github.com/Archi-Lab/ptb-module-service)
+Lorem Ipsum ...[prox-module-service](https://github.com/Archi-Lab/prox-module-service)
 
 ## Project-Service
 ---
 
 # Frontend <a name="frontend"/>
-Das Frontend basiert auf das Repository [ptb-web-client](https://github.com/Archi-Lab/ptb-web-client) und ist in der Programmiersprache [TypeScript](https://www.typescriptlang.org/) mithilfe des Frameworks [Angular](https://angular.io/) geschrieben. Zunächst werden in diesem Abschnitt die wesentlichen Frameworks und ihre Rolle im Frontend beschrieben. Anschließend wird die Projektstruktur vorgestellt. Dabei werden die einzelnen Elemente der Komponenten, Ressourcen und Services im Hinblick auf ihre Kommunikation näher erläutert. Nach Erläuterung der Projektstruktur folgt ein Designabschnitt, der beschreibt, welches Designsystem für das Frontend verwendet wird. Am Ende wird das Frontend bzw. die Webplattform präsentiert und ein Ausblick für die Zukunft gegeben. Zusätzlich wird auf offene Probleme eingegangen.
+Das Frontend basiert auf das Repository [prox-web-client](https://github.com/Archi-Lab/prox-web-client) und ist in der Programmiersprache [TypeScript](https://www.typescriptlang.org/) mithilfe des Frameworks [Angular](https://angular.io/) geschrieben. Zunächst werden in diesem Abschnitt die wesentlichen Frameworks und ihre Rolle im Frontend beschrieben. Anschließend wird die Projektstruktur vorgestellt. Dabei werden die einzelnen Elemente der Komponenten, Ressourcen und Services im Hinblick auf ihre Kommunikation näher erläutert. Nach Erläuterung der Projektstruktur folgt ein Designabschnitt, der beschreibt, welches Designsystem für das Frontend verwendet wird. Am Ende wird das Frontend bzw. die Webplattform präsentiert und ein Ausblick für die Zukunft gegeben. Zusätzlich wird auf offene Probleme eingegangen.
 
 ## Frameworks <a name="frameworks"/>
 Im Frontend werden hauptsächlich die beiden Frameworks [Angular](https://angular.io/) und [Angular 4 HAL](https://www.npmjs.com/package/angular4-hal) verwendet. Der Grund für die Auswahl ist im [Entscheidungsprotokoll](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/wiki/Entscheidungsprotokoll) festgehalten.
