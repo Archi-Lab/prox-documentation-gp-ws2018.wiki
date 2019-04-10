@@ -7,7 +7,7 @@
 
 Um komplexe Produkte, insbesondere bei Software, zu entwickeln, ausliefern und zu erhalten, bedarf es einen Rahmenwerk mit dem Menschen im Team zusammen den höchstmöglichen Wert dieses Produkts erschaffen können. „[Scrum](https://www.scrumguides.org/)“ ist ein solches Wertschöpfungs- wie auch Teamprozess, bei dem in unserem Projekt vorgegangen wurde. Hier wird nicht näher darauf eingegangen was Scrum ist, sondern lediglich wie wir anhand des Whiteboards Scrum anwendeten. Folgende Abbildung zeigt ein Schnappschuss des Verwaltungsprozesses unserer Aufgaben:
 
-![Whiteboard des PTB Teams](https://github.com/Archi-Lab/ptb-documentation/blob/master/images/PTB-Whiteboard.png)
+![Whiteboard des PTB Teams](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/blob/master/images/PTB-Whiteboard.png)
 
 # Product Backlog <a name="product-backlog"/>
 Bei dem Initialtreffen mit Auftraggeber, Product Owner, Entwicklerteam und Scrum Master legten wir grobe Ziele fest, die bei Abschluss des Projekts mit in die Bewertung des Endprodukts fließen würden. Im Anschluss zu diesem Treffen, formulierte das Entwicklerteam zusammen mit Product Owner (Marco Reitano) und Scrum Master (Marc Schmidt) feingranulare Arbeitspakete, die für das gesamte Projekt relevant sein würden. Wichtig hier anzumerken, dass diese anfänglichen Arbeitspakete einen Initialbild der Anforderungen zu Beginn des Projekts darstellten, und während des gesamten Projekts Gegenstand von Änderungen sein würden. Ein „agiler“ Prozess bei der sich die Aufgaben iterativ zu den entwickelnden Anforderungen anpassten. Einige Beispiele dieser Arbeitspakete sind:

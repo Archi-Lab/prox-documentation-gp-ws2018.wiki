@@ -4,7 +4,7 @@ Eine Beschreibung der Gesamtvision der „Projekt- und Themenbörse Campus Gumme
 
 Alle Repositories der PTB im Überblick:
 
-* [ptb-documentation](https://github.com/Archi-Lab/ptb-documentation)
+* [prox-documentation-gp-ws2018](https://github.com/Archi-Lab/prox-documentation-gp-ws2018)
 * [ptb-postman-collections](https://github.com/Archi-Lab/ptb-postman-collections)
 * [ptb-codestyle](https://github.com/Archi-Lab/ptb-codestyle)
 * [ptb-module-service](https://github.com/Archi-Lab/ptb-module-service)
