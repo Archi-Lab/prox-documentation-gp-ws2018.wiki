@@ -2,11 +2,9 @@
 
 * [Komponenten der Architektur](#komponenten)
 * [Kommunikation der Komponenten](#kommunikation)
-* [Probleme](#probleme)
-* [Initialtreffen](#initialtreffen)
-* [Erste Version des Product Backlogs](#first-backlog)
 
 ***
+
 Hier wird die Architektur von Prox beschrieben. Wie schon unter [Randbedingungen](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/wiki/Randbedingungen#softwarearchitektur) erläutert wurde, basiert unsere Softwarearchitektur auf Microservices, also lose gekoppelten Komponenten, die leichtgewichtig miteinander kommunizieren. Der leichtgewichtige Austausch von Daten innerhalb unseres verteilten Systems erfolgt mittels einer [REST-API](https://www.restapitutorial.com/). Durch die Wahl dieser Architektur kann jede Komponente unabhängig entwickelt und skaliert werden. Die Benutzeroberfläche wurde jedoch als „Monolith“ konzipiert, die in Form einer Webanwendung den zentralen Einstiegspunkt (das Frontend) für die Nutzung aller Backend-Microservices dient (siehe [Entscheidungsprotokoll](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/wiki/Entscheidungsprotokoll#single-page-app)).
 
 # Komponenten der Architektur <a name="komponenten"/>
