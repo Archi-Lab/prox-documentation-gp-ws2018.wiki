@@ -13,7 +13,7 @@ Hier wird die Ausgangssituation erläutert, die wir als Entwicklungsteam zu Begi
 # Vorhandene Artefakte <a name="vorhandene-artefakte"/>
 
 Zu Beginn des Projekts standen folgende Artefakte für die weitere Entwicklung zur Verfügung:
-* Angular Web Application
+* Angular Web Applikation
 * Spring Boot Microservice für Projekte
 * Spring Boot Microservice für Module
 * Spring Boot Microservice für Nutzer
