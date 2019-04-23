@@ -21,9 +21,11 @@ Die Repositories zu den einzelnen Komponenten befinden sich unter den folgenden 
 
 
 # Backend <a name="backend"/>
-Das Backend für die Prox besteht, wie auf der Seite [Architektur](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/wiki/Architektur) beschrieben, aus zwei Microservices: Modul-Microservice und Project-Microservice. Beide Microservices verwenden Spring Boot Version 2.1.2.RELEASE und wurden mithilfe des [Spring Initializrs](https://start.spring.io/) erzeugt. Bei der Modellierung der Software wurde [Domain-Driven Design](https://domainlanguage.com/ddd/reference/) (DDD) angewandt. Dabei handelt es sich um einen Design-Ansatz, der ursprünglich von Eric Evans entwickelt wurde und den Fokus sehr stark auf die Fachlichkeit bzw. die Anwendungsdomäne der Software legt und somit eine starke Kollaboration zwischen technischen und fachlichen Experten erfordert. Grundsätzlich werden dabei strategisches und taktisches DDD unterschieden, wobei wir uns größtenteils auf die Implementierung der taktischen DDD-Pattern mithilfe von Spring Boot beschränkt haben.
+
+Das Backend für Prox besteht, wie auf der Seite [Architektur](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/wiki/Architektur) beschrieben, unter anderem aus zwei Microservices: Modul-Microservice und Project-Microservice. Beide Microservices verwenden Spring Boot Version 2.1.2.RELEASE und wurden mithilfe des [Spring Initializrs](https://start.spring.io/) erzeugt. Bei der Modellierung der Software wurde [Domain-Driven Design](https://domainlanguage.com/ddd/reference/) (DDD) angewandt. Dabei handelt es sich um einen Design-Ansatz, der ursprünglich von Eric Evans entwickelt wurde und den Fokus sehr stark auf die Fachlichkeit bzw. die Anwendungsdomäne der Software legt und somit eine starke Kollaboration zwischen technischen und fachlichen Experten erfordert. Grundsätzlich werden dabei strategisches und taktisches DDD unterschieden, wobei wir uns größtenteils auf die Implementierung der taktischen DDD-Pattern mithilfe von Spring Boot beschränkt haben.
 
 ## Domain-Driven Design mit Spring Boot <a name="ddd-mit-spring-boot"/>
+
 Um die Building Blocks von DDD nach Eric Evans zu implementieren, haben wir kontinuierliche und umfangreiche Recherche zum Thema durchgeführt und aus den gewonnen Erkenntnissen Blueprints entwickelt, um die zukünftige Entwicklung für uns und nachfolgende Studenten zu erleichtern und eine einheitliche Basis für qualitativ hochwertigen Code zu schaffen.
 
 Die Blueprints sollten dabei die folgenden Eigenschaften erfüllen:
@@ -253,10 +255,14 @@ public interface CrudRepository<T, ID> extends Repository<T, ID> {
 ```
 
 ## Modul-Service
-Lorem Ipsum ...[prox-module-service](https://github.com/Archi-Lab/prox-module-service/tree/gp-ws2018)
+
+Das Repository für den Modul-Service befindet sich unter: [prox-module-service](https://github.com/Archi-Lab/prox-module-service/tree/gp-ws2018). Eine Besonderheit des Modul-Service liegt in der starken Kopplung mit dem [HoPS der TH Köln](http://advbs06.gm.fh-koeln.de:8080/hops/stundenplan/). Da sich die Kommunikation mit den zuständigen Ansprechpartnern äußerst ineffizient gestaltet hat, haben wir uns dazu entschieden, einen Anticorruption Layer zu implementieren, der als isolierende Schicht zwischen unserem Modul-Service und der REST-API des HoPS liegt, um unser Domänenmodell möglichst stark von Änderungen oder Problemen der Schnittstelle zu entkoppeln. Jeglicher HoPS-relevanter Quellcode befindet sich in einem eigenen Java-Package. Dort befindet sich unter anderem eine Klasse "ImportRunner", die dafür sorgt, dass beim Starten des Service automatisch ein einmaliger Import der Studiengang- und Modul-Daten des HoPS durchgeführt wird. Die Import-Methoden könnten aber jederzeit auch anderweitig ausgeführt werden, bspw. als regelmäßiges Event (siehe [@Scheduled](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Scheduled.html)).
+
+Da sich im Laufe der Zeit unterschiedliche Fehler bei der Verwendung der HoPS-API ergeben haben, die weder dokumentiert, noch sinnvoll interpretierbar waren, haben wir zusätzlich einen Fallback-Mechanismus in die Import-Logik eingebaut, der im Fehlerfall die Daten aus manuell erzeugten JSON-Dateien importiert, die mit im Source-Code-Repository untergebracht wurden. Dies war nötig, da wir noch keine richtige Datenbank-Anbindung implementiert haben, sondern bis dato lediglich eine In-Memory-Datenbank verwendet haben, dessen Daten somit nicht persistent waren.
 
 ## Project-Service
----
+
+Das Repository für den Project-Service befindet sich unter: [prox-project-service](https://github.com/Archi-Lab/prox-project-service/tree/gp-ws2018).
 
 # Frontend <a name="frontend"/>
 Das Frontend basiert auf das Repository [prox-web-client](https://github.com/Archi-Lab/prox-web-client/tree/gp-ws2018) und ist in der Programmiersprache [TypeScript](https://www.typescriptlang.org/) mithilfe des Frameworks [Angular](https://angular.io/) geschrieben. Zunächst werden in diesem Abschnitt die wesentlichen Frameworks und ihre Rolle im Frontend beschrieben. Anschließend wird die Projektstruktur vorgestellt. Dabei werden die einzelnen Elemente der Komponenten, Ressourcen und Services im Hinblick auf ihre Kommunikation näher erläutert. Nach Erläuterung der Projektstruktur folgt ein Designabschnitt, der beschreibt, welches Designsystem für das Frontend verwendet wird. Am Ende wird das Frontend bzw. die Webplattform präsentiert und ein Ausblick für die Zukunft gegeben. Zusätzlich wird auf offene Probleme eingegangen.
