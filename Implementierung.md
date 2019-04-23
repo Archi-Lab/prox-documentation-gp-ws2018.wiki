@@ -270,11 +270,11 @@ Das Repository für den Project-Service befindet sich unter: [prox-project-servi
 
 ## Service-Discovery <a name="service-discovery"/>
 
-Das Repository für die Service-Discovery befindet sich unter: [prox-service-dicovery](https://github.com/Archi-Lab/prox-service-discovery/tree/gp-ws2018)
+Das Repository für die Service-Discovery befindet sich unter: [prox-service-dicovery](https://github.com/Archi-Lab/prox-service-discovery/tree/gp-ws2018). Es handelt sich dabei um einen Netflix Eureka Server, der mit Standard-Parametern nach der [Spring Cloud Netflix Dokumentation](https://cloud.spring.io/spring-cloud-static/spring-cloud-netflix/2.1.0.RELEASE/single/spring-cloud-netflix.html#spring-cloud-eureka-server) konfiguriert wurde und keine Besonderheiten aufweist.
 
 ## API-Gateway <a name="api-gateway"/>
 
-Das Repository für das API-Gateway befindet sich unter: [prox-api-gateway](https://github.com/Archi-Lab/prox-api-gateway/tree/gp-ws2018)
+Das Repository für das API-Gateway befindet sich unter: [prox-api-gateway](https://github.com/Archi-Lab/prox-api-gateway/tree/gp-ws2018). Es handelt sich dabei um einen Netflix Zuul Server, der mit Standard-Parametern nach der [Spring Cloud Netflix Dokumentation](https://cloud.spring.io/spring-cloud-static/spring-cloud-netflix/2.1.0.RELEASE/single/spring-cloud-netflix.html#_router_and_filter_zuul) konfiguriert wurde. Hier wurden Routen für die einzelnen REST-Pfade der Backend-Microservices konfiguriert. Wichtig hierbei waren die Einstellungen für den Umgang mit HTTP-Headern: "zuul.addProxyHeaders=false" und "zuul.add-host-header=true". Die erste Einstellung sorgt dafür, dass das API-Gateway unsichtbar agiert, da es damit keinen X-Forwarded-Host-Header verwendet um die Nachricht als weitergeleitet zu kennzeichnen. Die zweite Option sorgt dafür, dass der Host-Header an der weitergeleiteten Nachricht verbleibt und nicht entfernt wird.
 
 # Frontend <a name="frontend"/>
 
