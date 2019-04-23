@@ -1,6 +1,10 @@
 #### Inhalte auf dieser Seite 
 * [Backend](#backend)
-    - [Domain-Driven Design mit Spring Boot](#ddd-mit-spring-boot) 
+    - [Domain-Driven Design mit Spring Boot](#ddd-mit-spring-boot)
+    - [Modul-Service](#module-service)
+    - [Project-Service](#project-service)
+    - [Service-Discovery](#service-discovery)
+    - [API-Gateway](#api-gateway)
 * [Frontend](#frontend)  
     - [Frameworks](#frameworks) 
     - [Struktur und Kommunikation](#struktur-und-kommunikation) 
@@ -254,17 +258,26 @@ public interface CrudRepository<T, ID> extends Repository<T, ID> {
 }
 ```
 
-## Modul-Service
+## Modul-Service <a name="modul-service"/>
 
 Das Repository für den Modul-Service befindet sich unter: [prox-module-service](https://github.com/Archi-Lab/prox-module-service/tree/gp-ws2018). Es handelt sich um einen Microservice zum Import und zur Bereitstellung von Informationen über Studiengänge des Campus Gummersbach der TH Köln, sowie deren Modulen. Eine Besonderheit des Modul-Service liegt in der starken Kopplung mit dem [HoPS der TH Köln](http://advbs06.gm.fh-koeln.de:8080/hops/stundenplan/), wo die zu importierenden Informationen zentral verwaltet werden. Da sich die Kommunikation mit den zuständigen Ansprechpartnern äußerst ineffizient gestaltet hat, haben wir uns dazu entschieden, einen Anticorruption Layer zu implementieren, der als isolierende Schicht zwischen unserem Modul-Service und der REST-API des HoPS liegt, um unser Domänenmodell möglichst stark von Änderungen oder Problemen der Schnittstelle zu entkoppeln. Jeglicher HoPS-relevanter Quellcode befindet sich in einem eigenen Java-Package. Dort befindet sich unter anderem eine Klasse "ImportRunner", die dafür sorgt, dass beim Starten des Service automatisch ein einmaliger Import der Studiengang- und Modul-Daten des HoPS durchgeführt wird. Die Import-Methoden könnten aber jederzeit auch anderweitig ausgeführt werden, bspw. als regelmäßiges Event (siehe [@Scheduled](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/scheduling/annotation/Scheduled.html)).
 
 Da sich im Laufe der Zeit unterschiedliche Fehler bei der Verwendung der HoPS-API ergeben haben, die weder dokumentiert, noch sinnvoll interpretierbar waren, haben wir zusätzlich einen Fallback-Mechanismus in die Import-Logik eingebaut, der im Fehlerfall die Daten aus manuell erzeugten JSON-Dateien importiert, die mit im Source-Code-Repository untergebracht wurden. Dies war nötig, da wir noch keine richtige Datenbank-Anbindung implementiert haben, sondern bis dato lediglich eine In-Memory-Datenbank verwendet haben, dessen Daten somit nicht persistent waren.
 
-## Project-Service
+## Project-Service <a name="project-service"/>
 
 Das Repository für den Project-Service befindet sich unter: [prox-project-service](https://github.com/Archi-Lab/prox-project-service/tree/gp-ws2018). Es handelt sich um einen simplen Microservice zur Verwaltung von Projekten, der keine großen Besonderheiten aufweist.
 
+## Service-Discovery <a name="service-discovery"/>
+
+Das Repository für die Service-Discovery befindet sich unter: [prox-service-dicovery](https://github.com/Archi-Lab/prox-service-discovery/tree/gp-ws2018)
+
+## API-Gateway <a name="api-gateway"/>
+
+Das Repository für das API-Gateway befindet sich unter: [prox-api-gateway](https://github.com/Archi-Lab/prox-api-gateway/tree/gp-ws2018)
+
 # Frontend <a name="frontend"/>
+
 Das Repository für das Frontend befindet sich unter: [prox-web-client](https://github.com/Archi-Lab/prox-web-client/tree/gp-ws2018). Es wurde in der Programmiersprache [TypeScript](https://www.typescriptlang.org/) mithilfe des Frameworks [Angular](https://angular.io/) entwickelt. Zunächst werden in diesem Abschnitt die wesentlichen Frameworks und ihre Rolle im Frontend beschrieben. Anschließend wird die Projektstruktur vorgestellt. Dabei werden die einzelnen Elemente der Komponenten, Ressourcen und Services im Hinblick auf ihre Kommunikation näher erläutert. Nach Erläuterung der Projektstruktur folgt ein Designabschnitt, der beschreibt, welches Designsystem für das Frontend verwendet wird. Am Ende wird das Frontend bzw. die Webplattform präsentiert und ein Ausblick für die Zukunft gegeben. Zusätzlich wird auf offene Probleme eingegangen.
 
 ## Frameworks <a name="frameworks"/>
