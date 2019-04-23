@@ -13,3 +13,10 @@ Alle Repositories von Prox im Überblick:
 * [prox-service-discovery](https://github.com/Archi-Lab/prox-service-discovery/tree/gp-ws2018)
 * [prox-api-gateway](https://github.com/Archi-Lab/prox-api-gateway/tree/gp-ws2018)
 * [prox-web-client](https://github.com/Archi-Lab/prox-web-client/tree/gp-ws2018)
+
+Inhaltsverzeichnis:
+
+* [](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/wiki/Ausgangssituation)
+* []()
+* []()
+* []()
