@@ -7,6 +7,7 @@ Alle Repositories von Prox im Überblick:
 * [prox-documentation-gp-ws2018](https://github.com/Archi-Lab/prox-documentation-gp-ws2018)
 * [prox-postman-collections](https://github.com/Archi-Lab/prox-postman-collections)
 * [prox-codestyle](https://github.com/Archi-Lab/prox-codestyle)
+* [prox-hops-backup](https://github.com/Archi-Lab/prox-hops-backup)
 * [prox-module-service](https://github.com/Archi-Lab/prox-module-service/tree/gp-ws2018)
 * [prox-project-service](https://github.com/Archi-Lab/prox-project-service/tree/gp-ws2018)
 * [prox-service-discovery](https://github.com/Archi-Lab/prox-service-discovery/tree/gp-ws2018)
