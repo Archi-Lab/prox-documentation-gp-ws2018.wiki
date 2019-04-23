@@ -12,9 +12,9 @@ Zu Beginn des Projekts standen folgende Artefakte für die weitere Entwicklung z
 * Angular Web Application
 * Spring Boot Microservice für Projekte
 * Spring Boot Microservice für Module
-* Spring Boot Microservice für User
-* Spring Boot Service Discovery (Eureka)
-* Spring Boot API Gateway (Zuul)
+* Spring Boot Microservice für Nutzer
+* Spring Boot Service Discovery (Netflix Eureka)
+* Spring Boot API Gateway (Netflix Zuul)
 * HoPS REST API
 * Jenkins Server
 * Confluence Dokumentation
