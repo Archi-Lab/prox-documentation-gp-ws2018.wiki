@@ -24,4 +24,4 @@ _„Als Student möchte ich die geplante Projekte des Studiengangs Informatik un
 6. Die Daten werden an die Webapplikation weitergeleitet.
 7. Informationen kommen beim Nutzer an.
 
-![Architektur von Prox](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/blob/master/images/PTB-Architektur-Schritte.png)
+![Architektur von Prox](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/blob/master/images/PTB-Architektur.png)
