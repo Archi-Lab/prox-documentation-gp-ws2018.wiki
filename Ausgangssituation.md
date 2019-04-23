@@ -1,7 +1,7 @@
-#### Inhalte auf dieser Seite 
+#### Inhalte auf dieser Seite
 
-* [Vorhandene Artefakte](#vorhandene-artefakte)  
-* [Nutzersicht](#nutzersicht)  
+* [Vorhandene Artefakte](#vorhandene-artefakte)
+* [Nutzersicht](#nutzersicht)
 * [Probleme](#probleme)
 * [Initialtreffen](#initialtreffen)
 * [Erste Version des Product Backlogs](#first-backlog)
