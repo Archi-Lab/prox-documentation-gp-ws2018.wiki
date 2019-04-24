@@ -421,4 +421,5 @@ Auf der Detailansicht eines Studiengangs werden alle Informationen aus dem Backe
 **Detailansicht eines Studiengangs:**
 ![studiengangdetails](https://i.imgur.com/9vyHwMu.png)
 
+## Ausblick <a name="ausblick"/>
 Unter dem Kapitel [Bewertung und Reflexion](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/wiki/Bewertung-und-Reflexion) wird ein Ausblick über das Frontend gegeben. Ebenfalls werden in dem genannten Kapitel offene Probleme beschrieben, die bei einer weiterführenden Entwicklung beachtet werden sollten.
