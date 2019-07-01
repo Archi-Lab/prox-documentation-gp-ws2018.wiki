@@ -48,18 +48,6 @@ drei Aspekte:
 3. Ziel war es zunächst ein MVP für das neue Modul/Studiengang-Backend zu
    erzeugen und später für das neue Projekt-Backend.
 
-## Neuentwicklung der Microservices
-
-Lore Ipsum
-
-## Alte HoPS-API statt neue verwenden
-
-Lorem Ipsum
-
-## Eindeutige Identifikation unserer Domänenobjekte mittels UUID
-
-Lorem Ipsum
-
 <a name="single-page-app"/>
 
 ## Benutzeroberfläche als Single-Page-Applikation für alle Microservices
