@@ -1,18 +1,25 @@
 # Neue HoPS-API
+
 ## Genereller Aufbau der neuen HoPS-API
+
 **https://<i></i>fhpwww.gm.fh-koeln.de/hops/api/project/gettables.php**{?table}
 
-**Query String Parameter:** DOZENT, MODULEDOZENT, RAUM, FACH, STUNDEN, USTUNDE, SEMESTERFACH, FACHBEREICH, MODULECURRICULUM, SEMESTER, MODULE, FACHMODULE, MSTUDIENGANGRICHTUNG, STUDIENGANG
+**Query String Parameter:** DOZENT, MODULEDOZENT, RAUM, FACH, STUNDEN, USTUNDE,
+SEMESTERFACH, FACHBEREICH, MODULECURRICULUM, SEMESTER, MODULE, FACHMODULE,
+MSTUDIENGANGRICHTUNG, STUDIENGANG
 
-**Beispiel-URL:** https://fhpwww.gm.fh-koeln.de/hops/api/project/gettables.php?table=MODULE
+**Beispiel-URL:**
+https://fhpwww.gm.fh-koeln.de/hops/api/project/gettables.php?table=MODULE
 
 **Hinweise:**
-* "Zeitstempel" --> Änderungsdatum
-* "DATEVERSION" --> Akkreditierungsdatum
+
+- "Zeitstempel" --> Änderungsdatum
+- "DATEVERSION" --> Akkreditierungsdatum
 
 ### HoPS-Daten
+
 | HTTP-Verb | Query String Parameter     | Required oder Optional? | Beschreibung                                                                       |
-|-----------|----------------------------|-------------------------|------------------------------------------------------------------------------------|
+| --------- | -------------------------- | ----------------------- | ---------------------------------------------------------------------------------- |
 | GET       | table=DOZENT               | required                | Welche Dozenten                                                                    |
 | GET       | table=MODULEDOZENT         | required                | Welches Dozent welches Module                                                      |
 | GET       | table=RAUM                 | required                | Raumkürzel und ähnliches                                                           |
@@ -29,9 +36,11 @@
 | GET       | table=MSTUDIENGANGRICHTUNG | required                | Module andere Studibezeichnung als Fächer (mit anderen Bezeichnungen als Kürzel)   |
 
 ### Beispiel einer Anfrage
+
 `curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X GET https://fhpwww.gm.fh-koeln.de/hops/api/project/gettables.php?table=MODULE`
 
 ### Beispiel einer Antwort
+
 {...\
 "MODULKUERZEL":"1335",\
 "MODULBEZEICHNUNG":"Fachspezifischer Architekturentwurf",\
