@@ -1,10 +1,25 @@
+#### Inhalte auf dieser Seite
+
+* [Gesamt](#gesamt)
+* [Backend](#backend)
+* [Frontend](#frontend)
+
+***
+
+# Gesamt
+
+Insgesamt kann man festhalten, dass wir bei der Weiterentwicklung der Projektbörse in Sachen Funktionalität für den Endnutzer leider nur sehr schleppend vorangekommen sind. Wir worden von sehr vielen Problemen aufgehalten, insbesondere der Anbindung des HoPS, der Konfiguration der Infrastruktur und der allgemeinen Code-Qualität (insbesondere Paketstruktur der Projekte, Benennung, Uneinheitlichkeit der Services untereinandern, etc.). Wir haben es uns zur Aufgabe gemacht, in Absprache mit unserem Product Owner, die Zahl der Mängel, die die Weiterentwicklung erschweren bzw. die Services unwartbar machen, auf ein Minimum zu reduzieren, um alle Services in einem sauberen und nachvollziehbaren Zustand zu hinterlassen.
+
 # Backend
-Lorem Ipsum amina
+
+Der größte Schwachpunkt im Backend stellt unserer Meinung die Tatsache dar, dass Projekte immernoch nicht mit entsprechenden Modulen verknüpft werden können. Somit sind die beiden Microservices für Module und Projekte völlig entkoppelt und erfüllen ihren Zweck nur sehr unvollständig. Dennoch halten wir den von uns erzeugten Zustand für einen riesigen Fortschritt, insbesondere in den Punkten Wartbarkeit und Veränderbarkeit, nicht zuletzt, da wir beim Redesign großen Wert auf die korrekte Verwendung von Domain-Driven design gelegt haben.
 
 # Frontend
+
 Das Frontend zeigt im jetzigen Zustand alle nötigen Informationen und Inhalte aus dem Backend an. Zusätzlich können Informationen im Backend gespeichert werden, wie beispielsweise durch die Erstellung eines Projekts im Frontend. Für die Zukunft kann zunächst der Footer implementiert werden, da die Komponente dafür momentan leer ist. Falls die beiden Attribute studyDirection und parentStudyCourse (Studiengang-Ressource/Entität) im Backend vollständig funktionieren, könnten die Informationen sinngemäß im Frontend angezeigt oder bei der Projekterstellung abgefragt werden. Grundsätzlich müssen die Projekte vollständig noch mit den Studiengängen im Frontend als auch im Backend in Verbindung gebracht werden. Vorteilhaft wäre es auch eine eigene Modul-Komponente zu Erstellen mit einer Modulliste und Moduldetailansicht. Damit könnten dann die einzelnen Module eines Studiengangs auf deren Moduldetailansicht verlinkt werden. Schlussendlich sollte das Frontend bei jeder zukünftigen Backendveränderung sinnvoll mit angepasst werden.
 
 ## Offene Probleme
+
 Bei der Frontendentwicklung gab es einige Probleme, die noch offen bzw. noch nicht behoben worden sind. Zu diesen Problemen zählen:
 
 * Bei der jetzigen ausgewählten Angular und Angular 4 HAL Kombination tretten keine Schwierigkeiten auf. Es sollte jedoch überprüft werden, ob die neuste Angular 4 HAL Version mit der neusten Angular Version funktioniert, da es bei den Versionen 7.7.0 (Angular 4 HAL) und 7.2.0+ (Angular) zu einer Exception kam (Types have separate declarations of a private property 'handler').
