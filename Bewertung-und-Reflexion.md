@@ -10,7 +10,7 @@
 
 Insgesamt kann man festhalten, dass wir bei der Weiterentwicklung der
 Projektbörse in Sachen Funktionalität für den Endnutzer leider nur sehr
-schleppend vorangekommen sind. Wir worden von sehr vielen Problemen aufgehalten,
+schleppend vorangekommen sind. Wir wurden von sehr vielen Problemen aufgehalten,
 insbesondere der Anbindung des HoPS, der Konfiguration der Infrastruktur und der
 allgemeinen Code-Qualität (insbesondere Paketstruktur der Projekte, Benennung,
 Uneinheitlichkeit der Services untereinandern, etc.). Wir haben es uns zur
