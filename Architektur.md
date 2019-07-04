@@ -44,7 +44,7 @@ betroffenen Microservice (Schritt 4). Im Anschluss werden die Daten auf dem
 selben Weg zurück an die Webapplikation und somit zum Nutzer geleitet (Schritte
 5-7).
 
-![Architektur von Prox](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/blob/master/images/PTB-Architektur-Neu.png)
+![Architektur von Prox](images/ptb-architecture.png)
 
 Als Beispiel folgt eine exemplarische Erklärung der folgenden User Story:
 

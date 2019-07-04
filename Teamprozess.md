@@ -15,7 +15,7 @@ darauf eingegangen was Scrum ist, sondern lediglich wie wir anhand des
 Whiteboards Scrum anwendeten. Folgende Abbildung zeigt ein Schnappschuss des
 Verwaltungsprozesses unserer Aufgaben:
 
-![Whiteboard des Prox Teams](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/blob/master/images/PTB-Whiteboard.png)
+![Whiteboard des Prox Teams](images/ptb-whiteboard.png)
 
 # Product Backlog <a name="product-backlog"/>
 

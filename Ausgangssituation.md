@@ -40,55 +40,55 @@ Aus Nutzersicht stellte sich die Projektbörse folgendermaßen dar:
 
 - Einstiegspunkt stellte die Übersichtsseite der Projekte dar.
 
-![Projektübersicht](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/blob/master/ausgangspunkt/ptb-projects.png)
+![Projektübersicht](images/ptb-projects.png)
 
 ---
 
 - Hier konnte man einzelne Projekte ausklappen um deren Beschreibung zu lesen.
 
-![Projektübersicht - ausgeklappt](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/blob/master/ausgangspunkt/ptb-projects-expanded.png)
+![Projektübersicht - ausgeklappt](images/ptb-projects-expanded.png)
 
 ---
 
 - Man konnte eine Detailansicht einzelner Projekte öffnen.
 
-![Projektdetails](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/blob/master/ausgangspunkt/ptb-projects-details.png)
+![Projektdetails](images/ptb-projects-details.png)
 
 ---
 
 - Man konnte neue Projekte erstellen.
 
-![Projekterstellung](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/blob/master/ausgangspunkt/ptb-projects-create.png)
+![Projekterstellung](images/ptb-projects-create.png)
 
 ---
 
 - Es gab eine Übersichtsseite für Module.
 
-![Modulübersicht](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/blob/master/ausgangspunkt/ptb-modules.png)
+![Modulübersicht](images/ptb-modules.png)
 
 ---
 
 - Es existierte eine triviale Filtermöglichkeit der Module nach Studiengang.
 
-![Modulfilterung](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/blob/master/ausgangspunkt/ptb-modules-filter.png)
+![Modulfilterung](images/ptb-modules-filter.png)
 
 ---
 
 - Man konnte eine Detailansicht einzelner Module öffnen.
 
-![Moduldetails](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/blob/master/ausgangspunkt/ptb-modules-detail.png)
+![Moduldetails](images/ptb-modules-detail.png)
 
 ---
 
 - Man konnte eine Übersicht über eine statische Menge von Nutzern einsehen.
 
-![Nutzerübersicht](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/blob/master/ausgangspunkt/ptb-users.png)
+![Nutzerübersicht](images/ptb-users.png)
 
 ---
 
 - Man konnte Nutzer nach Rollen filtern.
 
-![Nutzerfilterung](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/blob/master/ausgangspunkt/ptb-users-filter.png)
+![Nutzerfilterung](images/ptb-users-filter.png)
 
 ---
 

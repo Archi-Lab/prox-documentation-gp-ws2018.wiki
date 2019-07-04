@@ -67,7 +67,7 @@ Entwicklungsteam wöchtentlich treffen würde, um die bevorstehende Arbeit zu
 leisten. Alle involvierten Parteien einigten sich auf zwei Arbeitstage je Woche.
 Die folgende Tabelle zeigt unseren genauen Arbeitstagen:
 
-![Zeitplan](https://github.com/Archi-Lab/prox-documentation-gp-ws2018/blob/master/images/Zeitplan.png)
+![Zeitplan](images/ptb-schedule.png)
 
 # Erzeugung von Backend-Applikationen <a name="erzeugung-von-backend-applikationen"/>
 
